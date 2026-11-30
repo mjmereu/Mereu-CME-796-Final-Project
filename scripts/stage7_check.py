@@ -1,6 +1,6 @@
 # Stage 7 consistency checks: workbook vs CSVs; final_summary.md numbers replayed against the WORKBOOK; unsourced numerals in the summary;
 # limitations_notes.md and notebook stored outputs vs table values; stale status lines.
-import sys, re, json; sys.path.insert(0, 'scripts')
+import sys, re, json, os, tempfile; sys.path.insert(0, 'scripts')
 import numpy as np, pandas as pd, nbformat
 from decimal import Decimal, ROUND_HALF_UP
 from stage7_common import *
@@ -75,7 +75,7 @@ t13 = W('MAIN_step13_paired_tests'); q2t = t13[(t13.Q == 'Q2')]; P(f"   'n_nonze
 mr = W('MAIN_q2_per_country'); P(f"   'persistence per-country accuracy exactly 1.000 for 66%': {(mr[(mr.design=='Expanding')&(mr.model=='Persistence')].Acc==1).mean()*100:.1f}%")
 P(f"   'about 17 test rows per country (median 17, mean 16.8)': median {t13[(t13.Q=='Q2')&(t13.design=='Expanding')].median_rows_per_country.iloc[0]}")
 # ---- B. replay summary numbers against the workbook
-REG = json.load(open('/tmp/claude-0/-home-user-Mereu-CME-796-Final-Project/db1b87d9-dc80-5a6e-b37e-47830224f927/scratchpad/stage7_reg.json'))
+REG = json.load(open(os.path.join(tempfile.gettempdir(), 'cme796_stage7_reg.json')))
 mis = 0
 for r in REG:
     d = WB[r['sheet']].drop(columns='row_label')
@@ -89,7 +89,7 @@ for r in REG:
     if t != r['text']: mis += 1; P(f"- replay mismatch {r['sheet']} {r['flt']} {r['col']}: summary {r['text']} vs workbook {t}")
 P(f'B. final_summary.md: {len(REG)} numbers replayed against the workbook, {mis} mismatches.')
 # ---- C. unsourced numerals in the summary
-marked = open('/tmp/claude-0/-home-user-Mereu-CME-796-Final-Project/db1b87d9-dc80-5a6e-b37e-47830224f927/scratchpad/stage7_marked_body.txt').read()
+marked = open(os.path.join(tempfile.gettempdir(), 'cme796_stage7_marked_body.txt')).read()
 final = open('results/final_summary.md').read(); body_final = final.split('## Appendix A')[0].rstrip('\n')
 P(f"   final_summary.md body equals the generated body with markers removed: {re.sub('[⟦⟧]', '', marked).rstrip(chr(10)) == body_final}")
 plain = re.sub(r'⟦[^⟧]*⟧', '', marked); plain = re.sub(r'\[S\d+\]', '', plain); plain = '\n'.join(l for l in plain.split('\n') if not l.startswith('#'))

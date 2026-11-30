@@ -1,6 +1,6 @@
 # Builds results/final_summary.md. Every number is pulled from a saved table via V() (a lookup) or C() (a short expression on one table);
 # each call is recorded so Appendix A names the table, filter and column, and stage7_check.py can replay it against the workbook.
-import sys, json; sys.path.insert(0, 'scripts')
+import sys, json, os; sys.path.insert(0, 'scripts')
 import numpy as np, pandas as pd
 from stage7_common import *
 F = load_frames(); REG = []; TAGS = []; cur = [None]
@@ -273,9 +273,9 @@ for tag in TAGS:
         if line not in seen: ap.append(line); seen.add(line)
     ap.append('')
 import re
-MARK = '/tmp/claude-0/-home-user-Mereu-CME-796-Final-Project/db1b87d9-dc80-5a6e-b37e-47830224f927/scratchpad/stage7_marked_body.txt'
+import tempfile; TMPD = tempfile.gettempdir(); MARK = os.path.join(TMPD, 'cme796_stage7_marked_body.txt')
 open(MARK, 'w').write(body)
 body = re.sub('[\u27e6\u27e7]', '', body)
 open('results/final_summary.md', 'w').write(body + '\n' + '\n'.join(ap) + '\n')
-json.dump(REG, open('/tmp/claude-0/-home-user-Mereu-CME-796-Final-Project/db1b87d9-dc80-5a6e-b37e-47830224f927/scratchpad/stage7_reg.json', 'w'), default=str)
+json.dump(REG, open(os.path.join(TMPD, 'cme796_stage7_reg.json'), 'w'), default=str)
 print('summary written;', len(REG), 'registered numbers;', len(TAGS), 'tags; body chars', len(body))
