@@ -1,0 +1,12 @@
+feature,importance,importance_sd_repeats,repro_abs_diff
+energy_per_gdp,0.09457831325301198,0.030840784906434243,0.0
+energy_per_capita,-0.026807228915662683,0.004558056009163134,0.0
+gdp,-0.001204819277108482,0.003354074917367483,0.0
+population,0.05632530120481923,0.012923757802966833,0.0
+nuclear_share_elec,0.0,0.0,0.0
+energy_cons_change_pct,0.0,0.0,0.0
+fossil_cons_change_pct,0.0,0.0,0.0
+coal_cons_change_pct,-0.0024096385542168976,0.001807228915662673,0.0
+gas_cons_change_pct,-0.0006024096385542244,0.0012048192771084488,0.0
+oil_cons_change_pct,0.0,0.0,0.0
+nuclear_cons_change_pct,0.0,0.0,0.0

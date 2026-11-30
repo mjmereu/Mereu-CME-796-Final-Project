@@ -1,0 +1,31 @@
+,,,,Acc,Acc,F1,F1
+,,,,mean,std,mean,std
+design,Set,model,subset,,,,
+Expanding,-,Persistence,all rows,0.925,0.014,0.925,0.014
+Expanding,-,Persistence,seen countries only,0.923,0.014,0.923,0.015
+Expanding,A (leaky),Logit,all rows,0.858,0.035,0.872,0.027
+Expanding,A (leaky),Logit,seen countries only,0.857,0.035,0.871,0.027
+Expanding,A (leaky),RF,all rows,0.739,0.045,0.765,0.036
+Expanding,A (leaky),RF,seen countries only,0.74,0.051,0.766,0.043
+Expanding,A (leaky),XGB,all rows,0.8,0.042,0.813,0.032
+Expanding,A (leaky),XGB,seen countries only,0.802,0.04,0.816,0.032
+Expanding,B,Logit,all rows,0.553,0.043,0.645,0.059
+Expanding,B,Logit,seen countries only,0.554,0.045,0.647,0.064
+Expanding,B,RF,all rows,0.675,0.021,0.701,0.034
+Expanding,B,RF,seen countries only,0.678,0.02,0.704,0.034
+Expanding,B,XGB,all rows,0.679,0.013,0.708,0.02
+Expanding,B,XGB,seen countries only,0.681,0.01,0.711,0.02
+Rolling,-,Persistence,all rows,0.929,0.009,0.929,0.009
+Rolling,-,Persistence,seen countries only,0.927,0.009,0.928,0.009
+Rolling,A (leaky),Logit,all rows,0.86,0.061,0.875,0.048
+Rolling,A (leaky),Logit,seen countries only,0.858,0.063,0.875,0.048
+Rolling,A (leaky),RF,all rows,0.754,0.082,0.777,0.066
+Rolling,A (leaky),RF,seen countries only,0.755,0.081,0.778,0.066
+Rolling,A (leaky),XGB,all rows,0.787,0.049,0.806,0.038
+Rolling,A (leaky),XGB,seen countries only,0.788,0.048,0.807,0.04
+Rolling,B,Logit,all rows,0.595,0.03,0.657,0.048
+Rolling,B,Logit,seen countries only,0.6,0.031,0.661,0.053
+Rolling,B,RF,all rows,0.69,0.015,0.716,0.019
+Rolling,B,RF,seen countries only,0.693,0.021,0.719,0.025
+Rolling,B,XGB,all rows,0.698,0.025,0.723,0.023
+Rolling,B,XGB,seen countries only,0.702,0.025,0.727,0.024

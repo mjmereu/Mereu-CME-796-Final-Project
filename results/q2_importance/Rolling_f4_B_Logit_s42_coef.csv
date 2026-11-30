@@ -1,0 +1,15 @@
+feature,std_coef
+energy_per_gdp,1.1531054902237499
+energy_per_capita,-4.91517167181708
+gdp,7.858742629462308
+population,-9.300772641401633
+nuclear_share_elec,-0.2091377128972414
+energy_cons_change_pct,0.17120950311137173
+fossil_cons_change_pct,-0.2865979749795477
+coal_cons_change_pct,0.48373967384098354
+gas_cons_change_pct,-0.1355313039391976
+oil_cons_change_pct,0.16985477952089326
+nuclear_cons_change_pct,0.03167053336263613
+missingindicator_nuclear_share_elec,-0.03181782277541374
+missingindicator_coal_cons_change_pct,10.953411994405334
+missingindicator_nuclear_cons_change_pct,-0.47597094169316273

@@ -1,0 +1,953 @@
+design,Set,model,country,Acc,n
+Expanding,-,Persistence,Algeria,1.0,17.0
+Expanding,-,Persistence,Argentina,0.9412,17.0
+Expanding,-,Persistence,Australia,0.8824,17.0
+Expanding,-,Persistence,Austria,1.0,17.0
+Expanding,-,Persistence,Azerbaijan,0.8824,17.0
+Expanding,-,Persistence,Bangladesh,1.0,17.0
+Expanding,-,Persistence,Belarus,1.0,17.0
+Expanding,-,Persistence,Belgium,1.0,17.0
+Expanding,-,Persistence,Brazil,1.0,17.0
+Expanding,-,Persistence,Bulgaria,0.5294,17.0
+Expanding,-,Persistence,Canada,1.0,17.0
+Expanding,-,Persistence,Chile,1.0,17.0
+Expanding,-,Persistence,China,0.8235,17.0
+Expanding,-,Persistence,Colombia,1.0,17.0
+Expanding,-,Persistence,Croatia,1.0,17.0
+Expanding,-,Persistence,Czechia,1.0,17.0
+Expanding,-,Persistence,Denmark,1.0,17.0
+Expanding,-,Persistence,Ecuador,1.0,17.0
+Expanding,-,Persistence,Egypt,0.7059,17.0
+Expanding,-,Persistence,Estonia,0.8235,17.0
+Expanding,-,Persistence,Finland,1.0,17.0
+Expanding,-,Persistence,France,0.8824,17.0
+Expanding,-,Persistence,Germany,0.7059,17.0
+Expanding,-,Persistence,Greece,0.7059,17.0
+Expanding,-,Persistence,Hong Kong,1.0,10.0
+Expanding,-,Persistence,Hungary,1.0,17.0
+Expanding,-,Persistence,India,0.5882,17.0
+Expanding,-,Persistence,Indonesia,1.0,17.0
+Expanding,-,Persistence,Iran,1.0,17.0
+Expanding,-,Persistence,Ireland,0.7059,17.0
+Expanding,-,Persistence,Israel,1.0,17.0
+Expanding,-,Persistence,Italy,1.0,17.0
+Expanding,-,Persistence,Japan,0.9412,17.0
+Expanding,-,Persistence,Kazakhstan,0.8824,17.0
+Expanding,-,Persistence,Latvia,1.0,17.0
+Expanding,-,Persistence,Lithuania,0.7647,17.0
+Expanding,-,Persistence,Luxembourg,1.0,17.0
+Expanding,-,Persistence,Malaysia,1.0,17.0
+Expanding,-,Persistence,Mexico,0.8235,17.0
+Expanding,-,Persistence,Morocco,1.0,17.0
+Expanding,-,Persistence,Netherlands,0.9412,17.0
+Expanding,-,Persistence,New Zealand,1.0,17.0
+Expanding,-,Persistence,North Macedonia,1.0,17.0
+Expanding,-,Persistence,Norway,1.0,17.0
+Expanding,-,Persistence,Pakistan,0.7647,17.0
+Expanding,-,Persistence,Peru,1.0,17.0
+Expanding,-,Persistence,Philippines,0.9412,17.0
+Expanding,-,Persistence,Poland,1.0,17.0
+Expanding,-,Persistence,Portugal,1.0,17.0
+Expanding,-,Persistence,Romania,1.0,17.0
+Expanding,-,Persistence,Russia,0.7059,17.0
+Expanding,-,Persistence,Slovakia,0.7059,17.0
+Expanding,-,Persistence,Slovenia,1.0,17.0
+Expanding,-,Persistence,South Africa,1.0,17.0
+Expanding,-,Persistence,South Korea,1.0,17.0
+Expanding,-,Persistence,Spain,1.0,17.0
+Expanding,-,Persistence,Sweden,1.0,17.0
+Expanding,-,Persistence,Switzerland,1.0,17.0
+Expanding,-,Persistence,Taiwan,1.0,17.0
+Expanding,-,Persistence,Thailand,1.0,17.0
+Expanding,-,Persistence,Trinidad and Tobago,1.0,8.0
+Expanding,-,Persistence,Turkey,1.0,17.0
+Expanding,-,Persistence,Ukraine,1.0,17.0
+Expanding,-,Persistence,United Kingdom,0.7059,17.0
+Expanding,-,Persistence,United States,0.7647,17.0
+Expanding,-,Persistence,Uzbekistan,1.0,17.0
+Expanding,-,Persistence,Venezuela,1.0,17.0
+Expanding,-,Persistence,Vietnam,1.0,17.0
+Expanding,A (leaky),Logit,Algeria,1.0,17.0
+Expanding,A (leaky),Logit,Argentina,0.9412,17.0
+Expanding,A (leaky),Logit,Australia,0.7647,17.0
+Expanding,A (leaky),Logit,Austria,1.0,17.0
+Expanding,A (leaky),Logit,Azerbaijan,0.8824,17.0
+Expanding,A (leaky),Logit,Bangladesh,1.0,17.0
+Expanding,A (leaky),Logit,Belarus,1.0,17.0
+Expanding,A (leaky),Logit,Belgium,0.9412,17.0
+Expanding,A (leaky),Logit,Brazil,1.0,17.0
+Expanding,A (leaky),Logit,Bulgaria,0.3529,17.0
+Expanding,A (leaky),Logit,Canada,1.0,17.0
+Expanding,A (leaky),Logit,Chile,1.0,17.0
+Expanding,A (leaky),Logit,China,0.9412,17.0
+Expanding,A (leaky),Logit,Colombia,1.0,17.0
+Expanding,A (leaky),Logit,Croatia,1.0,17.0
+Expanding,A (leaky),Logit,Czechia,0.6471,17.0
+Expanding,A (leaky),Logit,Denmark,1.0,17.0
+Expanding,A (leaky),Logit,Ecuador,1.0,17.0
+Expanding,A (leaky),Logit,Egypt,0.8824,17.0
+Expanding,A (leaky),Logit,Estonia,0.8235,17.0
+Expanding,A (leaky),Logit,Finland,1.0,17.0
+Expanding,A (leaky),Logit,France,0.9412,17.0
+Expanding,A (leaky),Logit,Germany,0.9412,17.0
+Expanding,A (leaky),Logit,Greece,0.7647,17.0
+Expanding,A (leaky),Logit,Hong Kong,1.0,10.0
+Expanding,A (leaky),Logit,Hungary,1.0,17.0
+Expanding,A (leaky),Logit,India,0.1765,17.0
+Expanding,A (leaky),Logit,Indonesia,1.0,17.0
+Expanding,A (leaky),Logit,Iran,0.9412,17.0
+Expanding,A (leaky),Logit,Ireland,0.7647,17.0
+Expanding,A (leaky),Logit,Israel,1.0,17.0
+Expanding,A (leaky),Logit,Italy,1.0,17.0
+Expanding,A (leaky),Logit,Japan,0.1765,17.0
+Expanding,A (leaky),Logit,Kazakhstan,1.0,17.0
+Expanding,A (leaky),Logit,Latvia,1.0,17.0
+Expanding,A (leaky),Logit,Lithuania,0.4706,17.0
+Expanding,A (leaky),Logit,Luxembourg,0.7647,17.0
+Expanding,A (leaky),Logit,Malaysia,1.0,17.0
+Expanding,A (leaky),Logit,Mexico,0.4706,17.0
+Expanding,A (leaky),Logit,Morocco,0.6471,17.0
+Expanding,A (leaky),Logit,Netherlands,0.9412,17.0
+Expanding,A (leaky),Logit,New Zealand,1.0,17.0
+Expanding,A (leaky),Logit,North Macedonia,0.8235,17.0
+Expanding,A (leaky),Logit,Norway,1.0,17.0
+Expanding,A (leaky),Logit,Pakistan,0.6471,17.0
+Expanding,A (leaky),Logit,Peru,1.0,17.0
+Expanding,A (leaky),Logit,Philippines,0.8235,17.0
+Expanding,A (leaky),Logit,Poland,0.6471,17.0
+Expanding,A (leaky),Logit,Portugal,1.0,17.0
+Expanding,A (leaky),Logit,Romania,1.0,17.0
+Expanding,A (leaky),Logit,Russia,0.4706,17.0
+Expanding,A (leaky),Logit,Slovakia,0.7647,17.0
+Expanding,A (leaky),Logit,Slovenia,1.0,17.0
+Expanding,A (leaky),Logit,South Africa,1.0,17.0
+Expanding,A (leaky),Logit,South Korea,1.0,17.0
+Expanding,A (leaky),Logit,Spain,1.0,17.0
+Expanding,A (leaky),Logit,Sweden,1.0,17.0
+Expanding,A (leaky),Logit,Switzerland,1.0,17.0
+Expanding,A (leaky),Logit,Taiwan,1.0,17.0
+Expanding,A (leaky),Logit,Thailand,1.0,17.0
+Expanding,A (leaky),Logit,Trinidad and Tobago,1.0,8.0
+Expanding,A (leaky),Logit,Turkey,1.0,17.0
+Expanding,A (leaky),Logit,Ukraine,1.0,17.0
+Expanding,A (leaky),Logit,United Kingdom,0.8824,17.0
+Expanding,A (leaky),Logit,United States,0.0,17.0
+Expanding,A (leaky),Logit,Uzbekistan,0.8824,17.0
+Expanding,A (leaky),Logit,Venezuela,1.0,17.0
+Expanding,A (leaky),Logit,Vietnam,0.9412,17.0
+Expanding,A (leaky),RF,Algeria,0.4118,17.0
+Expanding,A (leaky),RF,Argentina,0.8824,17.0
+Expanding,A (leaky),RF,Australia,0.8118,17.0
+Expanding,A (leaky),RF,Austria,1.0,17.0
+Expanding,A (leaky),RF,Azerbaijan,0.6706,17.0
+Expanding,A (leaky),RF,Bangladesh,0.8824,17.0
+Expanding,A (leaky),RF,Belarus,0.8235,17.0
+Expanding,A (leaky),RF,Belgium,0.3529,17.0
+Expanding,A (leaky),RF,Brazil,1.0,17.0
+Expanding,A (leaky),RF,Bulgaria,0.5882,17.0
+Expanding,A (leaky),RF,Canada,1.0,17.0
+Expanding,A (leaky),RF,Chile,1.0,17.0
+Expanding,A (leaky),RF,China,0.5294,17.0
+Expanding,A (leaky),RF,Colombia,0.8706,17.0
+Expanding,A (leaky),RF,Croatia,0.8118,17.0
+Expanding,A (leaky),RF,Czechia,1.0,17.0
+Expanding,A (leaky),RF,Denmark,0.9412,17.0
+Expanding,A (leaky),RF,Ecuador,1.0,17.0
+Expanding,A (leaky),RF,Egypt,0.4118,17.0
+Expanding,A (leaky),RF,Estonia,0.8118,17.0
+Expanding,A (leaky),RF,Finland,0.9765,17.0
+Expanding,A (leaky),RF,France,0.9412,17.0
+Expanding,A (leaky),RF,Germany,0.9059,17.0
+Expanding,A (leaky),RF,Greece,0.7647,17.0
+Expanding,A (leaky),RF,Hong Kong,0.06,10.0
+Expanding,A (leaky),RF,Hungary,0.1882,17.0
+Expanding,A (leaky),RF,India,0.3294,17.0
+Expanding,A (leaky),RF,Indonesia,0.5294,17.0
+Expanding,A (leaky),RF,Iran,0.9882,17.0
+Expanding,A (leaky),RF,Ireland,0.5412,17.0
+Expanding,A (leaky),RF,Israel,0.5529,17.0
+Expanding,A (leaky),RF,Italy,0.9412,17.0
+Expanding,A (leaky),RF,Japan,0.4,17.0
+Expanding,A (leaky),RF,Kazakhstan,1.0,17.0
+Expanding,A (leaky),RF,Latvia,0.7647,17.0
+Expanding,A (leaky),RF,Lithuania,0.2824,17.0
+Expanding,A (leaky),RF,Luxembourg,0.5882,17.0
+Expanding,A (leaky),RF,Malaysia,0.8824,17.0
+Expanding,A (leaky),RF,Mexico,0.1176,17.0
+Expanding,A (leaky),RF,Morocco,0.6,17.0
+Expanding,A (leaky),RF,Netherlands,0.8471,17.0
+Expanding,A (leaky),RF,New Zealand,1.0,17.0
+Expanding,A (leaky),RF,North Macedonia,0.9765,17.0
+Expanding,A (leaky),RF,Norway,0.9412,17.0
+Expanding,A (leaky),RF,Pakistan,0.6471,17.0
+Expanding,A (leaky),RF,Peru,0.8824,17.0
+Expanding,A (leaky),RF,Philippines,0.1412,17.0
+Expanding,A (leaky),RF,Poland,0.5529,17.0
+Expanding,A (leaky),RF,Portugal,1.0,17.0
+Expanding,A (leaky),RF,Romania,0.6118,17.0
+Expanding,A (leaky),RF,Russia,0.5059,17.0
+Expanding,A (leaky),RF,Slovakia,0.7647,17.0
+Expanding,A (leaky),RF,Slovenia,0.9882,17.0
+Expanding,A (leaky),RF,South Africa,1.0,17.0
+Expanding,A (leaky),RF,South Korea,1.0,17.0
+Expanding,A (leaky),RF,Spain,1.0,17.0
+Expanding,A (leaky),RF,Sweden,1.0,17.0
+Expanding,A (leaky),RF,Switzerland,0.8941,17.0
+Expanding,A (leaky),RF,Taiwan,0.7176,17.0
+Expanding,A (leaky),RF,Thailand,0.5294,17.0
+Expanding,A (leaky),RF,Trinidad and Tobago,1.0,8.0
+Expanding,A (leaky),RF,Turkey,0.6706,17.0
+Expanding,A (leaky),RF,Ukraine,1.0,17.0
+Expanding,A (leaky),RF,United Kingdom,0.4706,17.0
+Expanding,A (leaky),RF,United States,0.6471,17.0
+Expanding,A (leaky),RF,Uzbekistan,0.8353,17.0
+Expanding,A (leaky),RF,Venezuela,0.3882,17.0
+Expanding,A (leaky),RF,Vietnam,0.7882,17.0
+Expanding,A (leaky),XGB,Algeria,0.4588,17.0
+Expanding,A (leaky),XGB,Argentina,0.8471,17.0
+Expanding,A (leaky),XGB,Australia,0.8824,17.0
+Expanding,A (leaky),XGB,Austria,1.0,17.0
+Expanding,A (leaky),XGB,Azerbaijan,0.8941,17.0
+Expanding,A (leaky),XGB,Bangladesh,0.9176,17.0
+Expanding,A (leaky),XGB,Belarus,0.8588,17.0
+Expanding,A (leaky),XGB,Belgium,0.6235,17.0
+Expanding,A (leaky),XGB,Brazil,1.0,17.0
+Expanding,A (leaky),XGB,Bulgaria,0.6118,17.0
+Expanding,A (leaky),XGB,Canada,1.0,17.0
+Expanding,A (leaky),XGB,Chile,1.0,17.0
+Expanding,A (leaky),XGB,China,0.5647,17.0
+Expanding,A (leaky),XGB,Colombia,1.0,17.0
+Expanding,A (leaky),XGB,Croatia,0.9647,17.0
+Expanding,A (leaky),XGB,Czechia,0.9765,17.0
+Expanding,A (leaky),XGB,Denmark,0.9059,17.0
+Expanding,A (leaky),XGB,Ecuador,1.0,17.0
+Expanding,A (leaky),XGB,Egypt,0.4706,17.0
+Expanding,A (leaky),XGB,Estonia,0.8235,17.0
+Expanding,A (leaky),XGB,Finland,0.9647,17.0
+Expanding,A (leaky),XGB,France,0.9412,17.0
+Expanding,A (leaky),XGB,Germany,0.7647,17.0
+Expanding,A (leaky),XGB,Greece,0.8588,17.0
+Expanding,A (leaky),XGB,Hong Kong,0.66,10.0
+Expanding,A (leaky),XGB,Hungary,0.3294,17.0
+Expanding,A (leaky),XGB,India,0.3529,17.0
+Expanding,A (leaky),XGB,Indonesia,0.7294,17.0
+Expanding,A (leaky),XGB,Iran,0.9882,17.0
+Expanding,A (leaky),XGB,Ireland,0.5765,17.0
+Expanding,A (leaky),XGB,Israel,0.9412,17.0
+Expanding,A (leaky),XGB,Italy,0.9294,17.0
+Expanding,A (leaky),XGB,Japan,0.2706,17.0
+Expanding,A (leaky),XGB,Kazakhstan,0.9882,17.0
+Expanding,A (leaky),XGB,Latvia,0.9294,17.0
+Expanding,A (leaky),XGB,Lithuania,0.3176,17.0
+Expanding,A (leaky),XGB,Luxembourg,0.5882,17.0
+Expanding,A (leaky),XGB,Malaysia,0.7882,17.0
+Expanding,A (leaky),XGB,Mexico,0.4706,17.0
+Expanding,A (leaky),XGB,Morocco,0.7882,17.0
+Expanding,A (leaky),XGB,Netherlands,0.9294,17.0
+Expanding,A (leaky),XGB,New Zealand,1.0,17.0
+Expanding,A (leaky),XGB,North Macedonia,0.8,17.0
+Expanding,A (leaky),XGB,Norway,1.0,17.0
+Expanding,A (leaky),XGB,Pakistan,0.7882,17.0
+Expanding,A (leaky),XGB,Peru,1.0,17.0
+Expanding,A (leaky),XGB,Philippines,0.1176,17.0
+Expanding,A (leaky),XGB,Poland,0.7647,17.0
+Expanding,A (leaky),XGB,Portugal,0.9294,17.0
+Expanding,A (leaky),XGB,Romania,0.8235,17.0
+Expanding,A (leaky),XGB,Russia,0.4941,17.0
+Expanding,A (leaky),XGB,Slovakia,0.6588,17.0
+Expanding,A (leaky),XGB,Slovenia,1.0,17.0
+Expanding,A (leaky),XGB,South Africa,1.0,17.0
+Expanding,A (leaky),XGB,South Korea,1.0,17.0
+Expanding,A (leaky),XGB,Spain,1.0,17.0
+Expanding,A (leaky),XGB,Sweden,1.0,17.0
+Expanding,A (leaky),XGB,Switzerland,1.0,17.0
+Expanding,A (leaky),XGB,Taiwan,0.9765,17.0
+Expanding,A (leaky),XGB,Thailand,0.6353,17.0
+Expanding,A (leaky),XGB,Trinidad and Tobago,1.0,8.0
+Expanding,A (leaky),XGB,Turkey,0.6235,17.0
+Expanding,A (leaky),XGB,Ukraine,1.0,17.0
+Expanding,A (leaky),XGB,United Kingdom,0.5059,17.0
+Expanding,A (leaky),XGB,United States,0.8588,17.0
+Expanding,A (leaky),XGB,Uzbekistan,0.7294,17.0
+Expanding,A (leaky),XGB,Venezuela,1.0,17.0
+Expanding,A (leaky),XGB,Vietnam,0.7882,17.0
+Expanding,B,Logit,Algeria,0.0,17.0
+Expanding,B,Logit,Argentina,0.9412,17.0
+Expanding,B,Logit,Australia,0.1176,17.0
+Expanding,B,Logit,Austria,0.8824,17.0
+Expanding,B,Logit,Azerbaijan,0.2941,17.0
+Expanding,B,Logit,Bangladesh,0.0,17.0
+Expanding,B,Logit,Belarus,0.5882,17.0
+Expanding,B,Logit,Belgium,0.4118,17.0
+Expanding,B,Logit,Brazil,1.0,17.0
+Expanding,B,Logit,Bulgaria,0.5882,17.0
+Expanding,B,Logit,Canada,0.0588,17.0
+Expanding,B,Logit,Chile,0.9412,17.0
+Expanding,B,Logit,China,0.6471,17.0
+Expanding,B,Logit,Colombia,1.0,17.0
+Expanding,B,Logit,Croatia,0.7059,17.0
+Expanding,B,Logit,Czechia,0.2941,17.0
+Expanding,B,Logit,Denmark,1.0,17.0
+Expanding,B,Logit,Ecuador,0.9412,17.0
+Expanding,B,Logit,Egypt,0.0,17.0
+Expanding,B,Logit,Estonia,0.8235,17.0
+Expanding,B,Logit,Finland,0.6471,17.0
+Expanding,B,Logit,France,0.9412,17.0
+Expanding,B,Logit,Germany,1.0,17.0
+Expanding,B,Logit,Greece,0.7059,17.0
+Expanding,B,Logit,Hong Kong,0.0,10.0
+Expanding,B,Logit,Hungary,0.0588,17.0
+Expanding,B,Logit,India,0.2941,17.0
+Expanding,B,Logit,Indonesia,0.0,17.0
+Expanding,B,Logit,Iran,0.5882,17.0
+Expanding,B,Logit,Ireland,0.8235,17.0
+Expanding,B,Logit,Israel,0.2941,17.0
+Expanding,B,Logit,Italy,1.0,17.0
+Expanding,B,Logit,Japan,0.0,17.0
+Expanding,B,Logit,Kazakhstan,0.8824,17.0
+Expanding,B,Logit,Latvia,0.6471,17.0
+Expanding,B,Logit,Lithuania,0.5882,17.0
+Expanding,B,Logit,Luxembourg,0.4118,17.0
+Expanding,B,Logit,Malaysia,1.0,17.0
+Expanding,B,Logit,Mexico,0.0588,17.0
+Expanding,B,Logit,Morocco,0.0588,17.0
+Expanding,B,Logit,Netherlands,0.0588,17.0
+Expanding,B,Logit,New Zealand,0.7059,17.0
+Expanding,B,Logit,North Macedonia,0.6471,17.0
+Expanding,B,Logit,Norway,0.7059,17.0
+Expanding,B,Logit,Pakistan,0.6471,17.0
+Expanding,B,Logit,Peru,1.0,17.0
+Expanding,B,Logit,Philippines,0.8235,17.0
+Expanding,B,Logit,Poland,0.0588,17.0
+Expanding,B,Logit,Portugal,1.0,17.0
+Expanding,B,Logit,Romania,0.8824,17.0
+Expanding,B,Logit,Russia,0.6471,17.0
+Expanding,B,Logit,Slovakia,0.2941,17.0
+Expanding,B,Logit,Slovenia,0.7059,17.0
+Expanding,B,Logit,South Africa,0.4706,17.0
+Expanding,B,Logit,South Korea,0.0,17.0
+Expanding,B,Logit,Spain,1.0,17.0
+Expanding,B,Logit,Sweden,0.8235,17.0
+Expanding,B,Logit,Switzerland,1.0,17.0
+Expanding,B,Logit,Taiwan,0.0,17.0
+Expanding,B,Logit,Thailand,0.0,17.0
+Expanding,B,Logit,Trinidad and Tobago,1.0,8.0
+Expanding,B,Logit,Turkey,1.0,17.0
+Expanding,B,Logit,Ukraine,0.9412,17.0
+Expanding,B,Logit,United Kingdom,0.4706,17.0
+Expanding,B,Logit,United States,0.1176,17.0
+Expanding,B,Logit,Uzbekistan,0.9412,17.0
+Expanding,B,Logit,Venezuela,0.2941,17.0
+Expanding,B,Logit,Vietnam,0.6471,17.0
+Expanding,B,RF,Algeria,0.0,17.0
+Expanding,B,RF,Argentina,0.9412,17.0
+Expanding,B,RF,Australia,0.5176,17.0
+Expanding,B,RF,Austria,1.0,17.0
+Expanding,B,RF,Azerbaijan,0.3647,17.0
+Expanding,B,RF,Bangladesh,0.9412,17.0
+Expanding,B,RF,Belarus,1.0,17.0
+Expanding,B,RF,Belgium,1.0,17.0
+Expanding,B,RF,Brazil,0.9882,17.0
+Expanding,B,RF,Bulgaria,0.5882,17.0
+Expanding,B,RF,Canada,0.9412,17.0
+Expanding,B,RF,Chile,1.0,17.0
+Expanding,B,RF,China,0.4118,17.0
+Expanding,B,RF,Colombia,0.4118,17.0
+Expanding,B,RF,Croatia,0.5647,17.0
+Expanding,B,RF,Czechia,1.0,17.0
+Expanding,B,RF,Denmark,0.9412,17.0
+Expanding,B,RF,Ecuador,1.0,17.0
+Expanding,B,RF,Egypt,0.0706,17.0
+Expanding,B,RF,Estonia,0.5529,17.0
+Expanding,B,RF,Finland,0.9882,17.0
+Expanding,B,RF,France,0.8941,17.0
+Expanding,B,RF,Germany,0.9647,17.0
+Expanding,B,RF,Greece,0.7059,17.0
+Expanding,B,RF,Hong Kong,0.0,10.0
+Expanding,B,RF,Hungary,0.3765,17.0
+Expanding,B,RF,India,0.3647,17.0
+Expanding,B,RF,Indonesia,0.4353,17.0
+Expanding,B,RF,Iran,0.9882,17.0
+Expanding,B,RF,Ireland,0.6353,17.0
+Expanding,B,RF,Israel,0.0,17.0
+Expanding,B,RF,Italy,0.9882,17.0
+Expanding,B,RF,Japan,0.3412,17.0
+Expanding,B,RF,Kazakhstan,1.0,17.0
+Expanding,B,RF,Latvia,0.5412,17.0
+Expanding,B,RF,Lithuania,0.4824,17.0
+Expanding,B,RF,Luxembourg,0.8353,17.0
+Expanding,B,RF,Malaysia,1.0,17.0
+Expanding,B,RF,Mexico,0.0824,17.0
+Expanding,B,RF,Morocco,0.6,17.0
+Expanding,B,RF,Netherlands,0.7176,17.0
+Expanding,B,RF,New Zealand,0.9529,17.0
+Expanding,B,RF,North Macedonia,0.6588,17.0
+Expanding,B,RF,Norway,0.8,17.0
+Expanding,B,RF,Pakistan,0.7059,17.0
+Expanding,B,RF,Peru,0.3882,17.0
+Expanding,B,RF,Philippines,0.1294,17.0
+Expanding,B,RF,Poland,0.4353,17.0
+Expanding,B,RF,Portugal,1.0,17.0
+Expanding,B,RF,Romania,0.6235,17.0
+Expanding,B,RF,Russia,0.5882,17.0
+Expanding,B,RF,Slovakia,0.6,17.0
+Expanding,B,RF,Slovenia,0.6471,17.0
+Expanding,B,RF,South Africa,1.0,17.0
+Expanding,B,RF,South Korea,1.0,17.0
+Expanding,B,RF,Spain,1.0,17.0
+Expanding,B,RF,Sweden,0.4941,17.0
+Expanding,B,RF,Switzerland,0.7176,17.0
+Expanding,B,RF,Taiwan,0.5176,17.0
+Expanding,B,RF,Thailand,0.0,17.0
+Expanding,B,RF,Trinidad and Tobago,0.975,8.0
+Expanding,B,RF,Turkey,0.9529,17.0
+Expanding,B,RF,Ukraine,1.0,17.0
+Expanding,B,RF,United Kingdom,0.4824,17.0
+Expanding,B,RF,United States,0.8235,17.0
+Expanding,B,RF,Uzbekistan,1.0,17.0
+Expanding,B,RF,Venezuela,0.0588,17.0
+Expanding,B,RF,Vietnam,0.8118,17.0
+Expanding,B,XGB,Algeria,0.0,17.0
+Expanding,B,XGB,Argentina,0.9412,17.0
+Expanding,B,XGB,Australia,0.5412,17.0
+Expanding,B,XGB,Austria,1.0,17.0
+Expanding,B,XGB,Azerbaijan,0.3176,17.0
+Expanding,B,XGB,Bangladesh,0.8941,17.0
+Expanding,B,XGB,Belarus,0.9176,17.0
+Expanding,B,XGB,Belgium,1.0,17.0
+Expanding,B,XGB,Brazil,1.0,17.0
+Expanding,B,XGB,Bulgaria,0.5765,17.0
+Expanding,B,XGB,Canada,1.0,17.0
+Expanding,B,XGB,Chile,1.0,17.0
+Expanding,B,XGB,China,0.2471,17.0
+Expanding,B,XGB,Colombia,0.4588,17.0
+Expanding,B,XGB,Croatia,0.6353,17.0
+Expanding,B,XGB,Czechia,1.0,17.0
+Expanding,B,XGB,Denmark,0.9176,17.0
+Expanding,B,XGB,Ecuador,1.0,17.0
+Expanding,B,XGB,Egypt,0.0824,17.0
+Expanding,B,XGB,Estonia,0.7765,17.0
+Expanding,B,XGB,Finland,0.9412,17.0
+Expanding,B,XGB,France,0.9412,17.0
+Expanding,B,XGB,Germany,0.9882,17.0
+Expanding,B,XGB,Greece,0.7059,17.0
+Expanding,B,XGB,Hong Kong,0.0,10.0
+Expanding,B,XGB,Hungary,0.4,17.0
+Expanding,B,XGB,India,0.2941,17.0
+Expanding,B,XGB,Indonesia,0.5647,17.0
+Expanding,B,XGB,Iran,1.0,17.0
+Expanding,B,XGB,Ireland,0.4235,17.0
+Expanding,B,XGB,Israel,0.1059,17.0
+Expanding,B,XGB,Italy,0.9412,17.0
+Expanding,B,XGB,Japan,0.0235,17.0
+Expanding,B,XGB,Kazakhstan,1.0,17.0
+Expanding,B,XGB,Latvia,0.8118,17.0
+Expanding,B,XGB,Lithuania,0.4235,17.0
+Expanding,B,XGB,Luxembourg,0.8941,17.0
+Expanding,B,XGB,Malaysia,1.0,17.0
+Expanding,B,XGB,Mexico,0.0588,17.0
+Expanding,B,XGB,Morocco,0.6,17.0
+Expanding,B,XGB,Netherlands,0.6706,17.0
+Expanding,B,XGB,New Zealand,0.8588,17.0
+Expanding,B,XGB,North Macedonia,0.8471,17.0
+Expanding,B,XGB,Norway,0.9529,17.0
+Expanding,B,XGB,Pakistan,0.6706,17.0
+Expanding,B,XGB,Peru,0.4,17.0
+Expanding,B,XGB,Philippines,0.1294,17.0
+Expanding,B,XGB,Poland,0.5059,17.0
+Expanding,B,XGB,Portugal,1.0,17.0
+Expanding,B,XGB,Romania,0.7647,17.0
+Expanding,B,XGB,Russia,0.7059,17.0
+Expanding,B,XGB,Slovakia,0.4824,17.0
+Expanding,B,XGB,Slovenia,0.8,17.0
+Expanding,B,XGB,South Africa,1.0,17.0
+Expanding,B,XGB,South Korea,0.9765,17.0
+Expanding,B,XGB,Spain,1.0,17.0
+Expanding,B,XGB,Sweden,0.6588,17.0
+Expanding,B,XGB,Switzerland,0.6118,17.0
+Expanding,B,XGB,Taiwan,0.5059,17.0
+Expanding,B,XGB,Thailand,0.0,17.0
+Expanding,B,XGB,Trinidad and Tobago,0.85,8.0
+Expanding,B,XGB,Turkey,0.9882,17.0
+Expanding,B,XGB,Ukraine,1.0,17.0
+Expanding,B,XGB,United Kingdom,0.5176,17.0
+Expanding,B,XGB,United States,0.7176,17.0
+Expanding,B,XGB,Uzbekistan,1.0,17.0
+Expanding,B,XGB,Venezuela,0.0353,17.0
+Expanding,B,XGB,Vietnam,0.8118,17.0
+Rolling,-,Persistence,Algeria,1.0,18.0
+Rolling,-,Persistence,Argentina,0.9444,18.0
+Rolling,-,Persistence,Australia,0.8889,18.0
+Rolling,-,Persistence,Austria,1.0,18.0
+Rolling,-,Persistence,Azerbaijan,0.8889,18.0
+Rolling,-,Persistence,Bangladesh,1.0,18.0
+Rolling,-,Persistence,Belarus,1.0,18.0
+Rolling,-,Persistence,Belgium,1.0,18.0
+Rolling,-,Persistence,Brazil,1.0,18.0
+Rolling,-,Persistence,Bulgaria,0.5556,18.0
+Rolling,-,Persistence,Canada,1.0,18.0
+Rolling,-,Persistence,Chile,1.0,18.0
+Rolling,-,Persistence,China,0.7778,18.0
+Rolling,-,Persistence,Colombia,1.0,18.0
+Rolling,-,Persistence,Croatia,1.0,18.0
+Rolling,-,Persistence,Czechia,1.0,18.0
+Rolling,-,Persistence,Denmark,1.0,18.0
+Rolling,-,Persistence,Ecuador,1.0,18.0
+Rolling,-,Persistence,Egypt,0.7222,18.0
+Rolling,-,Persistence,Estonia,0.8333,18.0
+Rolling,-,Persistence,Finland,1.0,18.0
+Rolling,-,Persistence,France,0.8889,18.0
+Rolling,-,Persistence,Germany,0.7222,18.0
+Rolling,-,Persistence,Greece,0.7222,18.0
+Rolling,-,Persistence,Hong Kong,1.0,10.0
+Rolling,-,Persistence,Hungary,1.0,18.0
+Rolling,-,Persistence,India,0.6111,18.0
+Rolling,-,Persistence,Indonesia,1.0,18.0
+Rolling,-,Persistence,Iran,1.0,18.0
+Rolling,-,Persistence,Ireland,0.7222,18.0
+Rolling,-,Persistence,Israel,1.0,18.0
+Rolling,-,Persistence,Italy,1.0,18.0
+Rolling,-,Persistence,Japan,0.9444,18.0
+Rolling,-,Persistence,Kazakhstan,0.8889,18.0
+Rolling,-,Persistence,Latvia,1.0,18.0
+Rolling,-,Persistence,Lithuania,0.7778,18.0
+Rolling,-,Persistence,Luxembourg,1.0,18.0
+Rolling,-,Persistence,Malaysia,1.0,18.0
+Rolling,-,Persistence,Mexico,0.7778,18.0
+Rolling,-,Persistence,Morocco,1.0,18.0
+Rolling,-,Persistence,Netherlands,0.9444,18.0
+Rolling,-,Persistence,New Zealand,1.0,18.0
+Rolling,-,Persistence,North Macedonia,1.0,18.0
+Rolling,-,Persistence,Norway,1.0,18.0
+Rolling,-,Persistence,Pakistan,0.7778,18.0
+Rolling,-,Persistence,Peru,1.0,18.0
+Rolling,-,Persistence,Philippines,0.9444,18.0
+Rolling,-,Persistence,Poland,1.0,18.0
+Rolling,-,Persistence,Portugal,1.0,18.0
+Rolling,-,Persistence,Romania,1.0,18.0
+Rolling,-,Persistence,Russia,0.7222,18.0
+Rolling,-,Persistence,Slovakia,0.7222,18.0
+Rolling,-,Persistence,Slovenia,1.0,18.0
+Rolling,-,Persistence,South Africa,1.0,18.0
+Rolling,-,Persistence,South Korea,1.0,18.0
+Rolling,-,Persistence,Spain,1.0,18.0
+Rolling,-,Persistence,Sweden,1.0,18.0
+Rolling,-,Persistence,Switzerland,1.0,18.0
+Rolling,-,Persistence,Taiwan,1.0,18.0
+Rolling,-,Persistence,Thailand,1.0,18.0
+Rolling,-,Persistence,Trinidad and Tobago,1.0,8.0
+Rolling,-,Persistence,Turkey,1.0,18.0
+Rolling,-,Persistence,Ukraine,1.0,18.0
+Rolling,-,Persistence,United Kingdom,0.7222,18.0
+Rolling,-,Persistence,United States,0.7778,18.0
+Rolling,-,Persistence,Uzbekistan,1.0,18.0
+Rolling,-,Persistence,Venezuela,1.0,18.0
+Rolling,-,Persistence,Vietnam,1.0,18.0
+Rolling,A (leaky),Logit,Algeria,1.0,18.0
+Rolling,A (leaky),Logit,Argentina,0.9444,18.0
+Rolling,A (leaky),Logit,Australia,0.7778,18.0
+Rolling,A (leaky),Logit,Austria,1.0,18.0
+Rolling,A (leaky),Logit,Azerbaijan,0.8889,18.0
+Rolling,A (leaky),Logit,Bangladesh,1.0,18.0
+Rolling,A (leaky),Logit,Belarus,1.0,18.0
+Rolling,A (leaky),Logit,Belgium,0.7778,18.0
+Rolling,A (leaky),Logit,Brazil,1.0,18.0
+Rolling,A (leaky),Logit,Bulgaria,0.3333,18.0
+Rolling,A (leaky),Logit,Canada,1.0,18.0
+Rolling,A (leaky),Logit,Chile,1.0,18.0
+Rolling,A (leaky),Logit,China,0.9444,18.0
+Rolling,A (leaky),Logit,Colombia,1.0,18.0
+Rolling,A (leaky),Logit,Croatia,1.0,18.0
+Rolling,A (leaky),Logit,Czechia,0.6111,18.0
+Rolling,A (leaky),Logit,Denmark,1.0,18.0
+Rolling,A (leaky),Logit,Ecuador,1.0,18.0
+Rolling,A (leaky),Logit,Egypt,0.8333,18.0
+Rolling,A (leaky),Logit,Estonia,0.8333,18.0
+Rolling,A (leaky),Logit,Finland,1.0,18.0
+Rolling,A (leaky),Logit,France,0.9444,18.0
+Rolling,A (leaky),Logit,Germany,0.8889,18.0
+Rolling,A (leaky),Logit,Greece,0.8333,18.0
+Rolling,A (leaky),Logit,Hong Kong,1.0,10.0
+Rolling,A (leaky),Logit,Hungary,0.6667,18.0
+Rolling,A (leaky),Logit,India,0.2778,18.0
+Rolling,A (leaky),Logit,Indonesia,1.0,18.0
+Rolling,A (leaky),Logit,Iran,0.9444,18.0
+Rolling,A (leaky),Logit,Ireland,0.8333,18.0
+Rolling,A (leaky),Logit,Israel,1.0,18.0
+Rolling,A (leaky),Logit,Italy,1.0,18.0
+Rolling,A (leaky),Logit,Japan,0.3889,18.0
+Rolling,A (leaky),Logit,Kazakhstan,1.0,18.0
+Rolling,A (leaky),Logit,Latvia,1.0,18.0
+Rolling,A (leaky),Logit,Lithuania,0.5,18.0
+Rolling,A (leaky),Logit,Luxembourg,0.6111,18.0
+Rolling,A (leaky),Logit,Malaysia,1.0,18.0
+Rolling,A (leaky),Logit,Mexico,0.5,18.0
+Rolling,A (leaky),Logit,Morocco,0.5,18.0
+Rolling,A (leaky),Logit,Netherlands,0.8333,18.0
+Rolling,A (leaky),Logit,New Zealand,1.0,18.0
+Rolling,A (leaky),Logit,North Macedonia,0.8889,18.0
+Rolling,A (leaky),Logit,Norway,1.0,18.0
+Rolling,A (leaky),Logit,Pakistan,0.6667,18.0
+Rolling,A (leaky),Logit,Peru,1.0,18.0
+Rolling,A (leaky),Logit,Philippines,0.8333,18.0
+Rolling,A (leaky),Logit,Poland,0.6667,18.0
+Rolling,A (leaky),Logit,Portugal,1.0,18.0
+Rolling,A (leaky),Logit,Romania,1.0,18.0
+Rolling,A (leaky),Logit,Russia,0.7222,18.0
+Rolling,A (leaky),Logit,Slovakia,0.6111,18.0
+Rolling,A (leaky),Logit,Slovenia,1.0,18.0
+Rolling,A (leaky),Logit,South Africa,1.0,18.0
+Rolling,A (leaky),Logit,South Korea,1.0,18.0
+Rolling,A (leaky),Logit,Spain,1.0,18.0
+Rolling,A (leaky),Logit,Sweden,1.0,18.0
+Rolling,A (leaky),Logit,Switzerland,1.0,18.0
+Rolling,A (leaky),Logit,Taiwan,1.0,18.0
+Rolling,A (leaky),Logit,Thailand,1.0,18.0
+Rolling,A (leaky),Logit,Trinidad and Tobago,1.0,8.0
+Rolling,A (leaky),Logit,Turkey,1.0,18.0
+Rolling,A (leaky),Logit,Ukraine,1.0,18.0
+Rolling,A (leaky),Logit,United Kingdom,0.9444,18.0
+Rolling,A (leaky),Logit,United States,0.2222,18.0
+Rolling,A (leaky),Logit,Uzbekistan,0.8889,18.0
+Rolling,A (leaky),Logit,Venezuela,1.0,18.0
+Rolling,A (leaky),Logit,Vietnam,1.0,18.0
+Rolling,A (leaky),RF,Algeria,0.4444,18.0
+Rolling,A (leaky),RF,Argentina,0.7444,18.0
+Rolling,A (leaky),RF,Australia,0.8667,18.0
+Rolling,A (leaky),RF,Austria,1.0,18.0
+Rolling,A (leaky),RF,Azerbaijan,0.7333,18.0
+Rolling,A (leaky),RF,Bangladesh,0.8667,18.0
+Rolling,A (leaky),RF,Belarus,0.6667,18.0
+Rolling,A (leaky),RF,Belgium,0.3444,18.0
+Rolling,A (leaky),RF,Brazil,1.0,18.0
+Rolling,A (leaky),RF,Bulgaria,0.5556,18.0
+Rolling,A (leaky),RF,Canada,1.0,18.0
+Rolling,A (leaky),RF,Chile,0.9667,18.0
+Rolling,A (leaky),RF,China,0.4111,18.0
+Rolling,A (leaky),RF,Colombia,0.7889,18.0
+Rolling,A (leaky),RF,Croatia,0.9889,18.0
+Rolling,A (leaky),RF,Czechia,0.8333,18.0
+Rolling,A (leaky),RF,Denmark,0.9222,18.0
+Rolling,A (leaky),RF,Ecuador,0.7222,18.0
+Rolling,A (leaky),RF,Egypt,0.5,18.0
+Rolling,A (leaky),RF,Estonia,0.8333,18.0
+Rolling,A (leaky),RF,Finland,0.9556,18.0
+Rolling,A (leaky),RF,France,0.9444,18.0
+Rolling,A (leaky),RF,Germany,0.8889,18.0
+Rolling,A (leaky),RF,Greece,0.8,18.0
+Rolling,A (leaky),RF,Hong Kong,0.28,10.0
+Rolling,A (leaky),RF,Hungary,0.2444,18.0
+Rolling,A (leaky),RF,India,0.4,18.0
+Rolling,A (leaky),RF,Indonesia,0.4556,18.0
+Rolling,A (leaky),RF,Iran,0.9778,18.0
+Rolling,A (leaky),RF,Ireland,0.4222,18.0
+Rolling,A (leaky),RF,Israel,0.6778,18.0
+Rolling,A (leaky),RF,Italy,0.9333,18.0
+Rolling,A (leaky),RF,Japan,0.3222,18.0
+Rolling,A (leaky),RF,Kazakhstan,1.0,18.0
+Rolling,A (leaky),RF,Latvia,1.0,18.0
+Rolling,A (leaky),RF,Lithuania,0.2111,18.0
+Rolling,A (leaky),RF,Luxembourg,0.5778,18.0
+Rolling,A (leaky),RF,Malaysia,0.9,18.0
+Rolling,A (leaky),RF,Mexico,0.3333,18.0
+Rolling,A (leaky),RF,Morocco,0.6444,18.0
+Rolling,A (leaky),RF,Netherlands,0.9333,18.0
+Rolling,A (leaky),RF,New Zealand,1.0,18.0
+Rolling,A (leaky),RF,North Macedonia,0.9333,18.0
+Rolling,A (leaky),RF,Norway,1.0,18.0
+Rolling,A (leaky),RF,Pakistan,0.6667,18.0
+Rolling,A (leaky),RF,Peru,0.7,18.0
+Rolling,A (leaky),RF,Philippines,0.5667,18.0
+Rolling,A (leaky),RF,Poland,0.7889,18.0
+Rolling,A (leaky),RF,Portugal,0.9889,18.0
+Rolling,A (leaky),RF,Romania,0.5556,18.0
+Rolling,A (leaky),RF,Russia,0.6111,18.0
+Rolling,A (leaky),RF,Slovakia,0.7778,18.0
+Rolling,A (leaky),RF,Slovenia,0.9444,18.0
+Rolling,A (leaky),RF,South Africa,1.0,18.0
+Rolling,A (leaky),RF,South Korea,1.0,18.0
+Rolling,A (leaky),RF,Spain,1.0,18.0
+Rolling,A (leaky),RF,Sweden,1.0,18.0
+Rolling,A (leaky),RF,Switzerland,0.8444,18.0
+Rolling,A (leaky),RF,Taiwan,1.0,18.0
+Rolling,A (leaky),RF,Thailand,0.4556,18.0
+Rolling,A (leaky),RF,Trinidad and Tobago,1.0,8.0
+Rolling,A (leaky),RF,Turkey,0.9667,18.0
+Rolling,A (leaky),RF,Ukraine,1.0,18.0
+Rolling,A (leaky),RF,United Kingdom,0.2444,18.0
+Rolling,A (leaky),RF,United States,0.6111,18.0
+Rolling,A (leaky),RF,Uzbekistan,0.8889,18.0
+Rolling,A (leaky),RF,Venezuela,0.4111,18.0
+Rolling,A (leaky),RF,Vietnam,0.8333,18.0
+Rolling,A (leaky),XGB,Algeria,0.4333,18.0
+Rolling,A (leaky),XGB,Argentina,0.8333,18.0
+Rolling,A (leaky),XGB,Australia,0.8889,18.0
+Rolling,A (leaky),XGB,Austria,1.0,18.0
+Rolling,A (leaky),XGB,Azerbaijan,0.8778,18.0
+Rolling,A (leaky),XGB,Bangladesh,0.9444,18.0
+Rolling,A (leaky),XGB,Belarus,0.9111,18.0
+Rolling,A (leaky),XGB,Belgium,0.7111,18.0
+Rolling,A (leaky),XGB,Brazil,1.0,18.0
+Rolling,A (leaky),XGB,Bulgaria,0.5556,18.0
+Rolling,A (leaky),XGB,Canada,1.0,18.0
+Rolling,A (leaky),XGB,Chile,1.0,18.0
+Rolling,A (leaky),XGB,China,0.4667,18.0
+Rolling,A (leaky),XGB,Colombia,1.0,18.0
+Rolling,A (leaky),XGB,Croatia,0.9667,18.0
+Rolling,A (leaky),XGB,Czechia,0.8,18.0
+Rolling,A (leaky),XGB,Denmark,0.8778,18.0
+Rolling,A (leaky),XGB,Ecuador,0.9333,18.0
+Rolling,A (leaky),XGB,Egypt,0.5111,18.0
+Rolling,A (leaky),XGB,Estonia,0.8444,18.0
+Rolling,A (leaky),XGB,Finland,0.9556,18.0
+Rolling,A (leaky),XGB,France,0.9444,18.0
+Rolling,A (leaky),XGB,Germany,0.7444,18.0
+Rolling,A (leaky),XGB,Greece,0.8667,18.0
+Rolling,A (leaky),XGB,Hong Kong,0.44,10.0
+Rolling,A (leaky),XGB,Hungary,0.3111,18.0
+Rolling,A (leaky),XGB,India,0.3333,18.0
+Rolling,A (leaky),XGB,Indonesia,0.6444,18.0
+Rolling,A (leaky),XGB,Iran,0.9889,18.0
+Rolling,A (leaky),XGB,Ireland,0.7,18.0
+Rolling,A (leaky),XGB,Israel,0.9333,18.0
+Rolling,A (leaky),XGB,Italy,0.9333,18.0
+Rolling,A (leaky),XGB,Japan,0.4444,18.0
+Rolling,A (leaky),XGB,Kazakhstan,0.9889,18.0
+Rolling,A (leaky),XGB,Latvia,1.0,18.0
+Rolling,A (leaky),XGB,Lithuania,0.2222,18.0
+Rolling,A (leaky),XGB,Luxembourg,0.6,18.0
+Rolling,A (leaky),XGB,Malaysia,0.7667,18.0
+Rolling,A (leaky),XGB,Mexico,0.2333,18.0
+Rolling,A (leaky),XGB,Morocco,0.5333,18.0
+Rolling,A (leaky),XGB,Netherlands,0.9111,18.0
+Rolling,A (leaky),XGB,New Zealand,1.0,18.0
+Rolling,A (leaky),XGB,North Macedonia,0.9333,18.0
+Rolling,A (leaky),XGB,Norway,1.0,18.0
+Rolling,A (leaky),XGB,Pakistan,0.6889,18.0
+Rolling,A (leaky),XGB,Peru,1.0,18.0
+Rolling,A (leaky),XGB,Philippines,0.4556,18.0
+Rolling,A (leaky),XGB,Poland,0.9111,18.0
+Rolling,A (leaky),XGB,Portugal,0.8889,18.0
+Rolling,A (leaky),XGB,Romania,0.7889,18.0
+Rolling,A (leaky),XGB,Russia,0.6111,18.0
+Rolling,A (leaky),XGB,Slovakia,0.7444,18.0
+Rolling,A (leaky),XGB,Slovenia,0.9778,18.0
+Rolling,A (leaky),XGB,South Africa,1.0,18.0
+Rolling,A (leaky),XGB,South Korea,1.0,18.0
+Rolling,A (leaky),XGB,Spain,0.9889,18.0
+Rolling,A (leaky),XGB,Sweden,1.0,18.0
+Rolling,A (leaky),XGB,Switzerland,1.0,18.0
+Rolling,A (leaky),XGB,Taiwan,0.9889,18.0
+Rolling,A (leaky),XGB,Thailand,0.4444,18.0
+Rolling,A (leaky),XGB,Trinidad and Tobago,1.0,8.0
+Rolling,A (leaky),XGB,Turkey,0.7556,18.0
+Rolling,A (leaky),XGB,Ukraine,0.9333,18.0
+Rolling,A (leaky),XGB,United Kingdom,0.2556,18.0
+Rolling,A (leaky),XGB,United States,0.7444,18.0
+Rolling,A (leaky),XGB,Uzbekistan,0.8556,18.0
+Rolling,A (leaky),XGB,Venezuela,0.7333,18.0
+Rolling,A (leaky),XGB,Vietnam,0.8222,18.0
+Rolling,B,Logit,Algeria,0.1667,18.0
+Rolling,B,Logit,Argentina,0.9444,18.0
+Rolling,B,Logit,Australia,0.5,18.0
+Rolling,B,Logit,Austria,0.8889,18.0
+Rolling,B,Logit,Azerbaijan,0.3889,18.0
+Rolling,B,Logit,Bangladesh,0.0,18.0
+Rolling,B,Logit,Belarus,0.8889,18.0
+Rolling,B,Logit,Belgium,0.6111,18.0
+Rolling,B,Logit,Brazil,1.0,18.0
+Rolling,B,Logit,Bulgaria,0.6667,18.0
+Rolling,B,Logit,Canada,0.0556,18.0
+Rolling,B,Logit,Chile,0.9444,18.0
+Rolling,B,Logit,China,0.2222,18.0
+Rolling,B,Logit,Colombia,1.0,18.0
+Rolling,B,Logit,Croatia,0.7222,18.0
+Rolling,B,Logit,Czechia,0.3333,18.0
+Rolling,B,Logit,Denmark,1.0,18.0
+Rolling,B,Logit,Ecuador,0.7778,18.0
+Rolling,B,Logit,Egypt,0.1111,18.0
+Rolling,B,Logit,Estonia,0.5,18.0
+Rolling,B,Logit,Finland,0.6667,18.0
+Rolling,B,Logit,France,0.6111,18.0
+Rolling,B,Logit,Germany,0.9444,18.0
+Rolling,B,Logit,Greece,0.8333,18.0
+Rolling,B,Logit,Hong Kong,0.0,10.0
+Rolling,B,Logit,Hungary,0.1111,18.0
+Rolling,B,Logit,India,0.4444,18.0
+Rolling,B,Logit,Indonesia,0.0556,18.0
+Rolling,B,Logit,Iran,0.8333,18.0
+Rolling,B,Logit,Ireland,0.8333,18.0
+Rolling,B,Logit,Israel,0.2222,18.0
+Rolling,B,Logit,Italy,1.0,18.0
+Rolling,B,Logit,Japan,0.1667,18.0
+Rolling,B,Logit,Kazakhstan,0.7778,18.0
+Rolling,B,Logit,Latvia,0.6667,18.0
+Rolling,B,Logit,Lithuania,0.5,18.0
+Rolling,B,Logit,Luxembourg,0.2778,18.0
+Rolling,B,Logit,Malaysia,0.8333,18.0
+Rolling,B,Logit,Mexico,0.1111,18.0
+Rolling,B,Logit,Morocco,0.0,18.0
+Rolling,B,Logit,Netherlands,0.0556,18.0
+Rolling,B,Logit,New Zealand,0.5556,18.0
+Rolling,B,Logit,North Macedonia,0.7222,18.0
+Rolling,B,Logit,Norway,0.5556,18.0
+Rolling,B,Logit,Pakistan,0.6667,18.0
+Rolling,B,Logit,Peru,1.0,18.0
+Rolling,B,Logit,Philippines,0.8333,18.0
+Rolling,B,Logit,Poland,0.3889,18.0
+Rolling,B,Logit,Portugal,1.0,18.0
+Rolling,B,Logit,Romania,0.8889,18.0
+Rolling,B,Logit,Russia,0.7778,18.0
+Rolling,B,Logit,Slovakia,0.2778,18.0
+Rolling,B,Logit,Slovenia,0.7222,18.0
+Rolling,B,Logit,South Africa,0.8333,18.0
+Rolling,B,Logit,South Korea,0.6667,18.0
+Rolling,B,Logit,Spain,1.0,18.0
+Rolling,B,Logit,Sweden,0.7778,18.0
+Rolling,B,Logit,Switzerland,1.0,18.0
+Rolling,B,Logit,Taiwan,0.0,18.0
+Rolling,B,Logit,Thailand,0.6667,18.0
+Rolling,B,Logit,Trinidad and Tobago,0.625,8.0
+Rolling,B,Logit,Turkey,0.9444,18.0
+Rolling,B,Logit,Ukraine,1.0,18.0
+Rolling,B,Logit,United Kingdom,0.4444,18.0
+Rolling,B,Logit,United States,0.5,18.0
+Rolling,B,Logit,Uzbekistan,1.0,18.0
+Rolling,B,Logit,Venezuela,0.1667,18.0
+Rolling,B,Logit,Vietnam,0.5556,18.0
+Rolling,B,RF,Algeria,0.0111,18.0
+Rolling,B,RF,Argentina,0.9444,18.0
+Rolling,B,RF,Australia,0.7889,18.0
+Rolling,B,RF,Austria,1.0,18.0
+Rolling,B,RF,Azerbaijan,0.3444,18.0
+Rolling,B,RF,Bangladesh,0.9,18.0
+Rolling,B,RF,Belarus,1.0,18.0
+Rolling,B,RF,Belgium,0.9333,18.0
+Rolling,B,RF,Brazil,0.9889,18.0
+Rolling,B,RF,Bulgaria,0.5556,18.0
+Rolling,B,RF,Canada,0.7,18.0
+Rolling,B,RF,Chile,1.0,18.0
+Rolling,B,RF,China,0.3444,18.0
+Rolling,B,RF,Colombia,0.5778,18.0
+Rolling,B,RF,Croatia,0.7889,18.0
+Rolling,B,RF,Czechia,1.0,18.0
+Rolling,B,RF,Denmark,0.8556,18.0
+Rolling,B,RF,Ecuador,1.0,18.0
+Rolling,B,RF,Egypt,0.1556,18.0
+Rolling,B,RF,Estonia,0.5,18.0
+Rolling,B,RF,Finland,1.0,18.0
+Rolling,B,RF,France,0.9444,18.0
+Rolling,B,RF,Germany,0.9333,18.0
+Rolling,B,RF,Greece,0.6111,18.0
+Rolling,B,RF,Hong Kong,0.0,10.0
+Rolling,B,RF,Hungary,0.4,18.0
+Rolling,B,RF,India,0.5333,18.0
+Rolling,B,RF,Indonesia,0.4333,18.0
+Rolling,B,RF,Iran,1.0,18.0
+Rolling,B,RF,Ireland,0.7667,18.0
+Rolling,B,RF,Israel,0.0,18.0
+Rolling,B,RF,Italy,1.0,18.0
+Rolling,B,RF,Japan,0.0111,18.0
+Rolling,B,RF,Kazakhstan,1.0,18.0
+Rolling,B,RF,Latvia,0.6667,18.0
+Rolling,B,RF,Lithuania,0.2333,18.0
+Rolling,B,RF,Luxembourg,0.6889,18.0
+Rolling,B,RF,Malaysia,1.0,18.0
+Rolling,B,RF,Mexico,0.0556,18.0
+Rolling,B,RF,Morocco,0.4889,18.0
+Rolling,B,RF,Netherlands,0.6222,18.0
+Rolling,B,RF,New Zealand,1.0,18.0
+Rolling,B,RF,North Macedonia,0.7667,18.0
+Rolling,B,RF,Norway,0.9333,18.0
+Rolling,B,RF,Pakistan,0.7222,18.0
+Rolling,B,RF,Peru,0.5889,18.0
+Rolling,B,RF,Philippines,0.2333,18.0
+Rolling,B,RF,Poland,0.5556,18.0
+Rolling,B,RF,Portugal,1.0,18.0
+Rolling,B,RF,Romania,0.5556,18.0
+Rolling,B,RF,Russia,0.7667,18.0
+Rolling,B,RF,Slovakia,0.7778,18.0
+Rolling,B,RF,Slovenia,0.8667,18.0
+Rolling,B,RF,South Africa,1.0,18.0
+Rolling,B,RF,South Korea,1.0,18.0
+Rolling,B,RF,Spain,1.0,18.0
+Rolling,B,RF,Sweden,0.2667,18.0
+Rolling,B,RF,Switzerland,0.8889,18.0
+Rolling,B,RF,Taiwan,0.9444,18.0
+Rolling,B,RF,Thailand,0.2889,18.0
+Rolling,B,RF,Trinidad and Tobago,0.8,8.0
+Rolling,B,RF,Turkey,0.9778,18.0
+Rolling,B,RF,Ukraine,1.0,18.0
+Rolling,B,RF,United Kingdom,0.4444,18.0
+Rolling,B,RF,United States,0.8333,18.0
+Rolling,B,RF,Uzbekistan,1.0,18.0
+Rolling,B,RF,Venezuela,0.1111,18.0
+Rolling,B,RF,Vietnam,0.6889,18.0
+Rolling,B,XGB,Algeria,0.0,18.0
+Rolling,B,XGB,Argentina,0.9111,18.0
+Rolling,B,XGB,Australia,0.7333,18.0
+Rolling,B,XGB,Austria,1.0,18.0
+Rolling,B,XGB,Azerbaijan,0.3333,18.0
+Rolling,B,XGB,Bangladesh,0.8111,18.0
+Rolling,B,XGB,Belarus,0.9667,18.0
+Rolling,B,XGB,Belgium,0.8889,18.0
+Rolling,B,XGB,Brazil,1.0,18.0
+Rolling,B,XGB,Bulgaria,0.5444,18.0
+Rolling,B,XGB,Canada,0.7111,18.0
+Rolling,B,XGB,Chile,1.0,18.0
+Rolling,B,XGB,China,0.3556,18.0
+Rolling,B,XGB,Colombia,0.5,18.0
+Rolling,B,XGB,Croatia,0.8333,18.0
+Rolling,B,XGB,Czechia,0.9778,18.0
+Rolling,B,XGB,Denmark,1.0,18.0
+Rolling,B,XGB,Ecuador,0.9667,18.0
+Rolling,B,XGB,Egypt,0.2,18.0
+Rolling,B,XGB,Estonia,0.7333,18.0
+Rolling,B,XGB,Finland,0.9889,18.0
+Rolling,B,XGB,France,0.9444,18.0
+Rolling,B,XGB,Germany,0.9333,18.0
+Rolling,B,XGB,Greece,0.6111,18.0
+Rolling,B,XGB,Hong Kong,0.0,10.0
+Rolling,B,XGB,Hungary,0.4222,18.0
+Rolling,B,XGB,India,0.4778,18.0
+Rolling,B,XGB,Indonesia,0.5222,18.0
+Rolling,B,XGB,Iran,1.0,18.0
+Rolling,B,XGB,Ireland,0.7889,18.0
+Rolling,B,XGB,Israel,0.1778,18.0
+Rolling,B,XGB,Italy,1.0,18.0
+Rolling,B,XGB,Japan,0.1556,18.0
+Rolling,B,XGB,Kazakhstan,1.0,18.0
+Rolling,B,XGB,Latvia,0.8778,18.0
+Rolling,B,XGB,Lithuania,0.2667,18.0
+Rolling,B,XGB,Luxembourg,0.7778,18.0
+Rolling,B,XGB,Malaysia,1.0,18.0
+Rolling,B,XGB,Mexico,0.0778,18.0
+Rolling,B,XGB,Morocco,0.4667,18.0
+Rolling,B,XGB,Netherlands,0.7444,18.0
+Rolling,B,XGB,New Zealand,0.9333,18.0
+Rolling,B,XGB,North Macedonia,0.9222,18.0
+Rolling,B,XGB,Norway,1.0,18.0
+Rolling,B,XGB,Pakistan,0.7222,18.0
+Rolling,B,XGB,Peru,0.6333,18.0
+Rolling,B,XGB,Philippines,0.2111,18.0
+Rolling,B,XGB,Poland,0.6667,18.0
+Rolling,B,XGB,Portugal,1.0,18.0
+Rolling,B,XGB,Romania,0.6778,18.0
+Rolling,B,XGB,Russia,0.7444,18.0
+Rolling,B,XGB,Slovakia,0.2667,18.0
+Rolling,B,XGB,Slovenia,0.8556,18.0
+Rolling,B,XGB,South Africa,1.0,18.0
+Rolling,B,XGB,South Korea,0.9889,18.0
+Rolling,B,XGB,Spain,1.0,18.0
+Rolling,B,XGB,Sweden,0.4778,18.0
+Rolling,B,XGB,Switzerland,0.9556,18.0
+Rolling,B,XGB,Taiwan,0.8333,18.0
+Rolling,B,XGB,Thailand,0.3778,18.0
+Rolling,B,XGB,Trinidad and Tobago,0.475,8.0
+Rolling,B,XGB,Turkey,1.0,18.0
+Rolling,B,XGB,Ukraine,1.0,18.0
+Rolling,B,XGB,United Kingdom,0.5111,18.0
+Rolling,B,XGB,United States,0.6889,18.0
+Rolling,B,XGB,Uzbekistan,0.9778,18.0
+Rolling,B,XGB,Venezuela,0.0111,18.0
+Rolling,B,XGB,Vietnam,0.6,18.0

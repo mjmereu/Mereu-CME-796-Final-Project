@@ -1,0 +1,341 @@
+country,year,actual,predicted,design,fold,featset,model,seed
+Algeria,2010,0.115,3.6378064,Rolling,4,A,XGB,44
+Algeria,2011,0.235,0.3898397,Rolling,4,A,XGB,44
+Algeria,2012,0.225,3.341247,Rolling,4,A,XGB,44
+Algeria,2013,0.065,3.351227,Rolling,4,A,XGB,44
+Algeria,2014,0.118,2.7086227,Rolling,4,A,XGB,44
+Argentina,2010,11.65,11.431973,Rolling,4,A,XGB,44
+Argentina,2011,10.914,10.984232,Rolling,4,A,XGB,44
+Argentina,2012,10.177,10.932515,Rolling,4,A,XGB,44
+Argentina,2013,10.94,10.691502,Rolling,4,A,XGB,44
+Argentina,2014,11.039,10.862688,Rolling,4,A,XGB,44
+Australia,2010,4.313,4.1460867,Rolling,4,A,XGB,44
+Australia,2011,5.688,4.2783666,Rolling,4,A,XGB,44
+Australia,2012,5.688,3.8552701,Rolling,4,A,XGB,44
+Australia,2013,6.512,2.310834,Rolling,4,A,XGB,44
+Australia,2014,5.967,2.3877788,Rolling,4,A,XGB,44
+Austria,2010,31.599,21.778368,Rolling,4,A,XGB,44
+Austria,2011,30.51,29.398197,Rolling,4,A,XGB,44
+Austria,2012,35.895,30.939833,Rolling,4,A,XGB,44
+Austria,2013,35.275,30.960953,Rolling,4,A,XGB,44
+Austria,2014,36.643,30.570263,Rolling,4,A,XGB,44
+Azerbaijan,2010,7.42,6.5876656,Rolling,4,A,XGB,44
+Azerbaijan,2011,5.035,4.1525664,Rolling,4,A,XGB,44
+Azerbaijan,2012,3.303,2.555942,Rolling,4,A,XGB,44
+Azerbaijan,2013,2.765,2.7867713,Rolling,4,A,XGB,44
+Azerbaijan,2014,2.424,3.4995623,Rolling,4,A,XGB,44
+Bangladesh,2010,0.864,4.2997484,Rolling,4,A,XGB,44
+Bangladesh,2011,0.952,3.9730728,Rolling,4,A,XGB,44
+Bangladesh,2012,0.813,2.8027132,Rolling,4,A,XGB,44
+Bangladesh,2013,0.768,5.4215317,Rolling,4,A,XGB,44
+Bangladesh,2014,0.63,5.7196693,Rolling,4,A,XGB,44
+Belarus,2010,0.257,0.7968544,Rolling,4,A,XGB,44
+Belarus,2011,0.249,1.8446927,Rolling,4,A,XGB,44
+Belarus,2012,0.263,0.5163704,Rolling,4,A,XGB,44
+Belarus,2013,0.315,1.7668924,Rolling,4,A,XGB,44
+Belarus,2014,0.304,2.0352428,Rolling,4,A,XGB,44
+Belgium,2010,3.191,2.6261568,Rolling,4,A,XGB,44
+Belgium,2011,4.078,0.0,Rolling,4,A,XGB,44
+Belgium,2012,5.148,2.0300202,Rolling,4,A,XGB,44
+Belgium,2013,5.46,6.7596517,Rolling,4,A,XGB,44
+Belgium,2014,6.152,7.423479,Rolling,4,A,XGB,44
+Brazil,2010,43.858,37.997967,Rolling,4,A,XGB,44
+Brazil,2011,43.935,37.69738,Rolling,4,A,XGB,44
+Brazil,2012,41.7,37.38926,Rolling,4,A,XGB,44
+Brazil,2013,39.927,34.583946,Rolling,4,A,XGB,44
+Brazil,2014,38.843,32.752895,Rolling,4,A,XGB,44
+Bulgaria,2010,7.689,4.9168425,Rolling,4,A,XGB,44
+Bulgaria,2011,4.928,3.8367236,Rolling,4,A,XGB,44
+Bulgaria,2012,7.307,5.4002547,Rolling,4,A,XGB,44
+Bulgaria,2013,10.177,6.927781,Rolling,4,A,XGB,44
+Bulgaria,2014,10.105,5.264509,Rolling,4,A,XGB,44
+Canada,2010,27.808,28.301727,Rolling,4,A,XGB,44
+Canada,2011,28.648,26.396124,Rolling,4,A,XGB,44
+Canada,2012,29.004,27.680777,Rolling,4,A,XGB,44
+Canada,2013,28.981,27.73254,Rolling,4,A,XGB,44
+Canada,2014,28.198,26.716295,Rolling,4,A,XGB,44
+Chile,2010,19.836,21.012482,Rolling,4,A,XGB,44
+Chile,2011,18.481,15.982768,Rolling,4,A,XGB,44
+Chile,2012,18.747,13.442697,Rolling,4,A,XGB,44
+Chile,2013,18.797,13.074047,Rolling,4,A,XGB,44
+Chile,2014,20.392,14.005094,Rolling,4,A,XGB,44
+China,2010,7.616,6.386494,Rolling,4,A,XGB,44
+China,2011,7.084,6.182731,Rolling,4,A,XGB,44
+China,2012,8.522,6.372995,Rolling,4,A,XGB,44
+China,2013,8.958,5.2769837,Rolling,4,A,XGB,44
+China,2014,10.229,7.2782717,Rolling,4,A,XGB,44
+Colombia,2010,28.606,30.147442,Rolling,4,A,XGB,44
+Colombia,2011,32.644,36.471912,Rolling,4,A,XGB,44
+Colombia,2012,30.217,30.456112,Rolling,4,A,XGB,44
+Colombia,2013,27.414,26.337013,Rolling,4,A,XGB,44
+Colombia,2014,26.403,27.028486,Rolling,4,A,XGB,44
+Croatia,2010,23.851,24.02868,Rolling,4,A,XGB,44
+Croatia,2011,15.51,17.36416,Rolling,4,A,XGB,44
+Croatia,2012,16.895,17.354805,Rolling,4,A,XGB,44
+Croatia,2013,26.756,23.514511,Rolling,4,A,XGB,44
+Croatia,2014,28.476,23.088507,Rolling,4,A,XGB,44
+Czechia,2010,3.894,2.0755541,Rolling,4,A,XGB,44
+Czechia,2011,4.91,3.3846142,Rolling,4,A,XGB,44
+Czechia,2012,5.372,3.9036124,Rolling,4,A,XGB,44
+Czechia,2013,6.218,5.5640326,Rolling,4,A,XGB,44
+Czechia,2014,6.416,5.226131,Rolling,4,A,XGB,44
+Denmark,2010,16.117,13.268043,Rolling,4,A,XGB,44
+Denmark,2011,19.854,14.158297,Rolling,4,A,XGB,44
+Denmark,2012,22.672,18.087992,Rolling,4,A,XGB,44
+Denmark,2013,23.113,14.821951,Rolling,4,A,XGB,44
+Denmark,2014,26.705,18.090807,Rolling,4,A,XGB,44
+Ecuador,2010,15.956,19.905796,Rolling,4,A,XGB,44
+Ecuador,2011,19.213,19.882858,Rolling,4,A,XGB,44
+Ecuador,2012,19.858,18.812937,Rolling,4,A,XGB,44
+Ecuador,2013,17.395,18.012287,Rolling,4,A,XGB,44
+Ecuador,2014,17.305,17.923025,Rolling,4,A,XGB,44
+Egypt,2010,4.462,5.1231723,Rolling,4,A,XGB,44
+Egypt,2011,4.332,4.6157904,Rolling,4,A,XGB,44
+Egypt,2012,4.18,4.436606,Rolling,4,A,XGB,44
+Egypt,2013,4.177,4.759405,Rolling,4,A,XGB,44
+Egypt,2014,4.182,4.5200915,Rolling,4,A,XGB,44
+Estonia,2010,4.513,4.4323645,Rolling,4,A,XGB,44
+Estonia,2011,5.003,3.411901,Rolling,4,A,XGB,44
+Estonia,2012,6.187,5.995017,Rolling,4,A,XGB,44
+Estonia,2013,4.876,11.257842,Rolling,4,A,XGB,44
+Estonia,2014,5.823,11.803699,Rolling,4,A,XGB,44
+Finland,2010,19.707,14.994481,Rolling,4,A,XGB,44
+Finland,2011,21.067,22.00332,Rolling,4,A,XGB,44
+Finland,2012,25.105,21.863327,Rolling,4,A,XGB,44
+Finland,2013,22.766,21.827652,Rolling,4,A,XGB,44
+Finland,2014,24.83,21.387682,Rolling,4,A,XGB,44
+France,2010,8.22,8.549666,Rolling,4,A,XGB,44
+France,2011,7.218,13.518724,Rolling,4,A,XGB,44
+France,2012,9.078,11.57854,Rolling,4,A,XGB,44
+France,2013,10.291,13.094592,Rolling,4,A,XGB,44
+France,2014,10.269,17.005411,Rolling,4,A,XGB,44
+Germany,2010,8.792,6.817142,Rolling,4,A,XGB,44
+Germany,2011,10.567,7.451799,Rolling,4,A,XGB,44
+Germany,2012,11.9,7.772958,Rolling,4,A,XGB,44
+Germany,2013,12.063,7.649975,Rolling,4,A,XGB,44
+Germany,2014,13.335,8.014019,Rolling,4,A,XGB,44
+Greece,2010,8.132,8.544532,Rolling,4,A,XGB,44
+Greece,2011,6.399,4.728566,Rolling,4,A,XGB,44
+Greece,2012,8.402,4.712105,Rolling,4,A,XGB,44
+Greece,2013,12.436,9.172825,Rolling,4,A,XGB,44
+Greece,2014,11.32,9.752705,Rolling,4,A,XGB,44
+Hong Kong,2010,0.054,1.086067,Rolling,4,A,XGB,44
+Hong Kong,2011,0.138,1.5608091,Rolling,4,A,XGB,44
+Hong Kong,2012,0.062,0.9243578,Rolling,4,A,XGB,44
+Hong Kong,2013,0.086,0.95091707,Rolling,4,A,XGB,44
+Hong Kong,2014,0.073,0.8302415,Rolling,4,A,XGB,44
+Hungary,2010,4.081,6.9390154,Rolling,4,A,XGB,44
+Hungary,2011,3.755,8.50957,Rolling,4,A,XGB,44
+Hungary,2012,3.899,9.586223,Rolling,4,A,XGB,44
+Hungary,2013,4.214,10.804361,Rolling,4,A,XGB,44
+Hungary,2014,4.927,8.933706,Rolling,4,A,XGB,44
+India,2010,6.609,9.001663,Rolling,4,A,XGB,44
+India,2011,7.575,8.858027,Rolling,4,A,XGB,44
+India,2012,6.83,8.466803,Rolling,4,A,XGB,44
+India,2013,7.454,8.276292,Rolling,4,A,XGB,44
+India,2014,7.481,8.592908,Rolling,4,A,XGB,44
+Indonesia,2010,4.403,4.8480773,Rolling,4,A,XGB,44
+Indonesia,2011,3.479,4.325702,Rolling,4,A,XGB,44
+Indonesia,2012,3.576,4.560217,Rolling,4,A,XGB,44
+Indonesia,2013,4.456,5.322499,Rolling,4,A,XGB,44
+Indonesia,2014,4.606,4.648806,Rolling,4,A,XGB,44
+Iran,2010,1.196,1.0248766,Rolling,4,A,XGB,44
+Iran,2011,1.191,1.4232719,Rolling,4,A,XGB,44
+Iran,2012,1.373,2.5455737,Rolling,4,A,XGB,44
+Iran,2013,1.53,1.1162777,Rolling,4,A,XGB,44
+Iran,2014,1.45,0.8567375,Rolling,4,A,XGB,44
+Ireland,2010,6.468,8.459467,Rolling,4,A,XGB,44
+Ireland,2011,9.5,8.485026,Rolling,4,A,XGB,44
+Ireland,2012,9.308,7.387877,Rolling,4,A,XGB,44
+Ireland,2013,10.138,8.053622,Rolling,4,A,XGB,44
+Ireland,2014,11.478,12.847829,Rolling,4,A,XGB,44
+Israel,2010,0.23,3.3033166,Rolling,4,A,XGB,44
+Israel,2011,0.368,3.6256437,Rolling,4,A,XGB,44
+Israel,2012,0.526,4.1265736,Rolling,4,A,XGB,44
+Israel,2013,0.614,6.7350245,Rolling,4,A,XGB,44
+Israel,2014,1.052,6.1958237,Rolling,4,A,XGB,44
+Italy,2010,11.431,7.29987,Rolling,4,A,XGB,44
+Italy,2011,12.443,9.351116,Rolling,4,A,XGB,44
+Italy,2012,14.166,9.167248,Rolling,4,A,XGB,44
+Italy,2013,17.611,11.449753,Rolling,4,A,XGB,44
+Italy,2014,19.74,11.905642,Rolling,4,A,XGB,44
+Japan,2010,5.724,4.496439,Rolling,4,A,XGB,44
+Japan,2011,5.777,6.792198,Rolling,4,A,XGB,44
+Japan,2012,5.693,6.280612,Rolling,4,A,XGB,44
+Japan,2013,6.179,4.1879144,Rolling,4,A,XGB,44
+Japan,2014,6.999,5.077005,Rolling,4,A,XGB,44
+Kazakhstan,2010,3.624,4.4211984,Rolling,4,A,XGB,44
+Kazakhstan,2011,3.119,3.7422936,Rolling,4,A,XGB,44
+Kazakhstan,2012,2.857,3.7896924,Rolling,4,A,XGB,44
+Kazakhstan,2013,2.863,4.072702,Rolling,4,A,XGB,44
+Kazakhstan,2014,2.9,4.1001287,Rolling,4,A,XGB,44
+Latvia,2010,20.997,13.756903,Rolling,4,A,XGB,44
+Latvia,2011,19.912,16.808098,Rolling,4,A,XGB,44
+Latvia,2012,25.26,20.811455,Rolling,4,A,XGB,44
+Latvia,2013,22.861,20.765451,Rolling,4,A,XGB,44
+Latvia,2014,19.858,17.50614,Rolling,4,A,XGB,44
+Lithuania,2010,4.735,5.7850733,Rolling,4,A,XGB,44
+Lithuania,2011,5.338,8.502708,Rolling,4,A,XGB,44
+Lithuania,2012,5.895,7.767327,Rolling,4,A,XGB,44
+Lithuania,2013,7.896,8.183138,Rolling,4,A,XGB,44
+Lithuania,2014,8.228,8.740658,Rolling,4,A,XGB,44
+Luxembourg,2010,2.5,0.0,Rolling,4,A,XGB,44
+Luxembourg,2011,2.554,1.710868,Rolling,4,A,XGB,44
+Luxembourg,2012,2.986,3.1224985,Rolling,4,A,XGB,44
+Luxembourg,2013,3.662,2.7322786,Rolling,4,A,XGB,44
+Luxembourg,2014,4.359,3.2059145,Rolling,4,A,XGB,44
+Malaysia,2010,2.33,0.0,Rolling,4,A,XGB,44
+Malaysia,2011,2.888,1.066284,Rolling,4,A,XGB,44
+Malaysia,2012,3.035,0.93021864,Rolling,4,A,XGB,44
+Malaysia,2013,3.52,0.0,Rolling,4,A,XGB,44
+Malaysia,2014,3.88,0.7450537,Rolling,4,A,XGB,44
+Mexico,2010,6.029,7.0999036,Rolling,4,A,XGB,44
+Mexico,2011,5.663,7.3752666,Rolling,4,A,XGB,44
+Mexico,2012,5.237,7.8093076,Rolling,4,A,XGB,44
+Mexico,2013,4.869,7.5384827,Rolling,4,A,XGB,44
+Mexico,2014,6.484,8.38125,Rolling,4,A,XGB,44
+Morocco,2010,5.875,8.5080595,Rolling,4,A,XGB,44
+Morocco,2011,3.635,8.0589695,Rolling,4,A,XGB,44
+Morocco,2012,3.104,8.732887,Rolling,4,A,XGB,44
+Morocco,2013,5.095,8.87584,Rolling,4,A,XGB,44
+Morocco,2014,4.446,8.883438,Rolling,4,A,XGB,44
+Netherlands,2010,3.136,3.3795736,Rolling,4,A,XGB,44
+Netherlands,2011,3.662,2.440191,Rolling,4,A,XGB,44
+Netherlands,2012,3.789,2.7382543,Rolling,4,A,XGB,44
+Netherlands,2013,3.741,3.116773,Rolling,4,A,XGB,44
+Netherlands,2014,3.787,4.4004655,Rolling,4,A,XGB,44
+New Zealand,2010,38.803,34.18192,Rolling,4,A,XGB,44
+New Zealand,2011,39.608,27.289854,Rolling,4,A,XGB,44
+New Zealand,2012,36.964,27.503166,Rolling,4,A,XGB,44
+New Zealand,2013,36.982,27.41186,Rolling,4,A,XGB,44
+New Zealand,2014,37.563,28.051937,Rolling,4,A,XGB,44
+North Macedonia,2010,19.775,12.763237,Rolling,4,A,XGB,44
+North Macedonia,2011,11.624,9.766711,Rolling,4,A,XGB,44
+North Macedonia,2012,9.058,10.2648115,Rolling,4,A,XGB,44
+North Macedonia,2013,14.4,13.600352,Rolling,4,A,XGB,44
+North Macedonia,2014,12.526,12.843219,Rolling,4,A,XGB,44
+Norway,2010,65.738,39.204945,Rolling,4,A,XGB,44
+Norway,2011,66.572,42.088985,Rolling,4,A,XGB,44
+Norway,2012,70.37,52.181084,Rolling,4,A,XGB,44
+Norway,2013,67.783,41.061504,Rolling,4,A,XGB,44
+Norway,2014,69.146,49.842945,Rolling,4,A,XGB,44
+Pakistan,2010,11.175,17.209751,Rolling,4,A,XGB,44
+Pakistan,2011,11.411,15.894053,Rolling,4,A,XGB,44
+Pakistan,2012,4.318,15.778952,Rolling,4,A,XGB,44
+Pakistan,2013,11.523,17.088968,Rolling,4,A,XGB,44
+Pakistan,2014,11.496,14.32322,Rolling,4,A,XGB,44
+Peru,2010,26.665,26.40123,Rolling,4,A,XGB,44
+Peru,2011,25.768,30.745335,Rolling,4,A,XGB,44
+Peru,2012,25.905,18.768463,Rolling,4,A,XGB,44
+Peru,2013,26.089,17.759027,Rolling,4,A,XGB,44
+Peru,2014,25.84,17.699852,Rolling,4,A,XGB,44
+Philippines,2010,14.876,11.959139,Rolling,4,A,XGB,44
+Philippines,2011,16.142,15.468417,Rolling,4,A,XGB,44
+Philippines,2012,16.418,11.673047,Rolling,4,A,XGB,44
+Philippines,2013,14.806,7.657114,Rolling,4,A,XGB,44
+Philippines,2014,13.994,7.3584914,Rolling,4,A,XGB,44
+Poland,2010,3.454,2.1916976,Rolling,4,A,XGB,44
+Poland,2011,4.043,2.3741984,Rolling,4,A,XGB,44
+Poland,2012,5.229,2.7284048,Rolling,4,A,XGB,44
+Poland,2013,5.171,2.200924,Rolling,4,A,XGB,44
+Poland,2014,6.056,5.360366,Rolling,4,A,XGB,44
+Portugal,2010,27.393,19.269215,Rolling,4,A,XGB,44
+Portugal,2011,24.511,15.151453,Rolling,4,A,XGB,44
+Portugal,2012,21.702,17.768385,Rolling,4,A,XGB,44
+Portugal,2013,29.106,22.243036,Rolling,4,A,XGB,44
+Portugal,2014,30.293,22.188772,Rolling,4,A,XGB,44
+Romania,2010,14.469,15.24491,Rolling,4,A,XGB,44
+Romania,2011,11.563,12.700377,Rolling,4,A,XGB,44
+Romania,2012,10.953,12.905145,Rolling,4,A,XGB,44
+Romania,2013,15.374,21.535769,Rolling,4,A,XGB,44
+Romania,2014,18.303,21.646898,Rolling,4,A,XGB,44
+Russia,2010,5.932,7.969316,Rolling,4,A,XGB,44
+Russia,2011,5.585,8.0866,Rolling,4,A,XGB,44
+Russia,2012,5.531,8.097078,Rolling,4,A,XGB,44
+Russia,2013,6.163,8.442266,Rolling,4,A,XGB,44
+Russia,2014,5.857,8.705703,Rolling,4,A,XGB,44
+Slovakia,2010,8.702,12.646514,Rolling,4,A,XGB,44
+Slovakia,2011,7.831,10.569912,Rolling,4,A,XGB,44
+Slovakia,2012,8.703,10.788993,Rolling,4,A,XGB,44
+Slovakia,2013,9.726,11.411933,Rolling,4,A,XGB,44
+Slovakia,2014,10.568,11.428589,Rolling,4,A,XGB,44
+Slovenia,2010,15.926,14.783376,Rolling,4,A,XGB,44
+Slovenia,2011,13.345,12.033912,Rolling,4,A,XGB,44
+Slovenia,2012,15.392,13.414454,Rolling,4,A,XGB,44
+Slovenia,2013,18.214,18.477325,Rolling,4,A,XGB,44
+Slovenia,2014,22.34,17.205465,Rolling,4,A,XGB,44
+South Africa,2010,0.326,2.0508227,Rolling,4,A,XGB,44
+South Africa,2011,0.731,0.33562833,Rolling,4,A,XGB,44
+South Africa,2012,0.354,0.0,Rolling,4,A,XGB,44
+South Africa,2013,0.409,0.0,Rolling,4,A,XGB,44
+South Africa,2014,0.849,0.33010474,Rolling,4,A,XGB,44
+South Korea,2010,0.662,1.5721287,Rolling,4,A,XGB,44
+South Korea,2011,0.745,1.3578379,Rolling,4,A,XGB,44
+South Korea,2012,0.771,2.2780929,Rolling,4,A,XGB,44
+South Korea,2013,1.001,1.1021175,Rolling,4,A,XGB,44
+South Korea,2014,1.187,1.5320982,Rolling,4,A,XGB,44
+Spain,2010,16.743,10.990072,Rolling,4,A,XGB,44
+Spain,2011,15.473,12.8073225,Rolling,4,A,XGB,44
+Spain,2012,15.89,10.45444,Rolling,4,A,XGB,44
+Spain,2013,19.901,24.573776,Rolling,4,A,XGB,44
+Spain,2014,20.089,22.753624,Rolling,4,A,XGB,44
+Sweden,2010,38.56,29.623932,Rolling,4,A,XGB,44
+Sweden,2011,39.87,32.121788,Rolling,4,A,XGB,44
+Sweden,2012,43.306,33.051914,Rolling,4,A,XGB,44
+Sweden,2013,38.955,33.064117,Rolling,4,A,XGB,44
+Sweden,2014,40.649,33.55089,Rolling,4,A,XGB,44
+Switzerland,2010,29.909,29.512115,Rolling,4,A,XGB,44
+Switzerland,2011,28.473,28.66596,Rolling,4,A,XGB,44
+Switzerland,2012,31.886,29.498533,Rolling,4,A,XGB,44
+Switzerland,2013,31.022,28.915817,Rolling,4,A,XGB,44
+Switzerland,2014,32.349,28.39894,Rolling,4,A,XGB,44
+Taiwan,2010,1.593,1.4340627,Rolling,4,A,XGB,44
+Taiwan,2011,1.669,0.55231524,Rolling,4,A,XGB,44
+Taiwan,2012,2.054,0.6083639,Rolling,4,A,XGB,44
+Taiwan,2013,2.045,1.3177761,Rolling,4,A,XGB,44
+Taiwan,2014,1.756,1.5452076,Rolling,4,A,XGB,44
+Thailand,2010,2.904,2.2177577,Rolling,4,A,XGB,44
+Thailand,2011,3.575,2.6048799,Rolling,4,A,XGB,44
+Thailand,2012,3.89,3.7507315,Rolling,4,A,XGB,44
+Thailand,2013,3.981,2.8210514,Rolling,4,A,XGB,44
+Thailand,2014,4.389,3.5892258,Rolling,4,A,XGB,44
+Trinidad and Tobago,2010,0.005,4.91583,Rolling,4,A,XGB,44
+Trinidad and Tobago,2011,0.005,8.795955,Rolling,4,A,XGB,44
+Trinidad and Tobago,2012,0.005,8.696893,Rolling,4,A,XGB,44
+Trinidad and Tobago,2013,0.005,8.362321,Rolling,4,A,XGB,44
+Trinidad and Tobago,2014,0.006,9.194055,Rolling,4,A,XGB,44
+Turkey,2010,12.286,9.176102,Rolling,4,A,XGB,44
+Turkey,2011,11.927,8.889708,Rolling,4,A,XGB,44
+Turkey,2012,12.582,9.603836,Rolling,4,A,XGB,44
+Turkey,2013,13.62,9.758318,Rolling,4,A,XGB,44
+Turkey,2014,9.879,8.370322,Rolling,4,A,XGB,44
+Ukraine,2010,2.61,0.914432,Rolling,4,A,XGB,44
+Ukraine,2011,2.099,1.2259115,Rolling,4,A,XGB,44
+Ukraine,2012,2.139,1.8335649,Rolling,4,A,XGB,44
+Ukraine,2013,3.047,2.707523,Rolling,4,A,XGB,44
+Ukraine,2014,2.324,0.0,Rolling,4,A,XGB,44
+United Kingdom,2010,3.671,5.724791,Rolling,4,A,XGB,44
+United Kingdom,2011,4.92,6.6345057,Rolling,4,A,XGB,44
+United Kingdom,2012,5.467,4.2038918,Rolling,4,A,XGB,44
+United Kingdom,2013,6.971,5.830835,Rolling,4,A,XGB,44
+United Kingdom,2014,8.895,8.969787,Rolling,4,A,XGB,44
+United States,2010,5.841,4.0573854,Rolling,4,A,XGB,44
+United States,2011,6.897,4.1097865,Rolling,4,A,XGB,44
+United States,2012,6.886,5.261763,Rolling,4,A,XGB,44
+United States,2013,7.135,3.778457,Rolling,4,A,XGB,44
+United States,2014,7.263,4.0443754,Rolling,4,A,XGB,44
+Uzbekistan,2010,4.281,2.8356438,Rolling,4,A,XGB,44
+Uzbekistan,2011,2.824,2.8103473,Rolling,4,A,XGB,44
+Uzbekistan,2012,3.209,3.4099233,Rolling,4,A,XGB,44
+Uzbekistan,2013,3.134,3.5839715,Rolling,4,A,XGB,44
+Uzbekistan,2014,2.972,3.393944,Rolling,4,A,XGB,44
+Venezuela,2010,22.484,21.210724,Rolling,4,A,XGB,44
+Venezuela,2011,23.652,21.405834,Rolling,4,A,XGB,44
+Venezuela,2012,22.079,20.654282,Rolling,4,A,XGB,44
+Venezuela,2013,21.721,21.4898,Rolling,4,A,XGB,44
+Venezuela,2014,22.202,21.278336,Rolling,4,A,XGB,44
+Vietnam,2010,14.712,9.009115,Rolling,4,A,XGB,44
+Vietnam,2011,19.027,8.315104,Rolling,4,A,XGB,44
+Vietnam,2012,23.462,9.34049,Rolling,4,A,XGB,44
+Vietnam,2013,23.955,8.49101,Rolling,4,A,XGB,44
+Vietnam,2014,23.183,8.792488,Rolling,4,A,XGB,44

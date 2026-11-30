@@ -1,0 +1,2347 @@
+country,year,label_year,actual,predicted,model,design,fold,seed
+Algeria,2001,2006,0,0,Persistence,Expanding,1,0
+Algeria,2002,2007,0,0,Persistence,Expanding,1,0
+Algeria,2003,2008,0,0,Persistence,Expanding,1,0
+Algeria,2004,2009,0,0,Persistence,Expanding,1,0
+Algeria,2005,2010,0,0,Persistence,Expanding,1,0
+Argentina,2001,2006,1,1,Persistence,Expanding,1,0
+Argentina,2002,2007,1,1,Persistence,Expanding,1,0
+Argentina,2003,2008,1,1,Persistence,Expanding,1,0
+Argentina,2004,2009,1,1,Persistence,Expanding,1,0
+Argentina,2005,2010,1,1,Persistence,Expanding,1,0
+Australia,2001,2006,0,0,Persistence,Expanding,1,0
+Australia,2002,2007,0,0,Persistence,Expanding,1,0
+Australia,2003,2008,0,0,Persistence,Expanding,1,0
+Australia,2004,2009,0,0,Persistence,Expanding,1,0
+Australia,2005,2010,0,0,Persistence,Expanding,1,0
+Austria,2001,2006,1,1,Persistence,Expanding,1,0
+Austria,2002,2007,1,1,Persistence,Expanding,1,0
+Austria,2003,2008,1,1,Persistence,Expanding,1,0
+Austria,2004,2009,1,1,Persistence,Expanding,1,0
+Austria,2005,2010,1,1,Persistence,Expanding,1,0
+Azerbaijan,2001,2006,0,0,Persistence,Expanding,1,0
+Azerbaijan,2002,2007,0,0,Persistence,Expanding,1,0
+Azerbaijan,2003,2008,0,0,Persistence,Expanding,1,0
+Azerbaijan,2004,2009,0,0,Persistence,Expanding,1,0
+Azerbaijan,2005,2010,1,0,Persistence,Expanding,1,0
+Bangladesh,2001,2006,0,0,Persistence,Expanding,1,0
+Bangladesh,2002,2007,0,0,Persistence,Expanding,1,0
+Bangladesh,2003,2008,0,0,Persistence,Expanding,1,0
+Bangladesh,2004,2009,0,0,Persistence,Expanding,1,0
+Bangladesh,2005,2010,0,0,Persistence,Expanding,1,0
+Belarus,2001,2006,0,0,Persistence,Expanding,1,0
+Belarus,2002,2007,0,0,Persistence,Expanding,1,0
+Belarus,2003,2008,0,0,Persistence,Expanding,1,0
+Belarus,2004,2009,0,0,Persistence,Expanding,1,0
+Belarus,2005,2010,0,0,Persistence,Expanding,1,0
+Belgium,2001,2006,0,0,Persistence,Expanding,1,0
+Belgium,2002,2007,0,0,Persistence,Expanding,1,0
+Belgium,2003,2008,0,0,Persistence,Expanding,1,0
+Belgium,2004,2009,0,0,Persistence,Expanding,1,0
+Belgium,2005,2010,0,0,Persistence,Expanding,1,0
+Brazil,2001,2006,1,1,Persistence,Expanding,1,0
+Brazil,2002,2007,1,1,Persistence,Expanding,1,0
+Brazil,2003,2008,1,1,Persistence,Expanding,1,0
+Brazil,2004,2009,1,1,Persistence,Expanding,1,0
+Brazil,2005,2010,1,1,Persistence,Expanding,1,0
+Bulgaria,2001,2006,0,0,Persistence,Expanding,1,0
+Bulgaria,2002,2007,0,0,Persistence,Expanding,1,0
+Bulgaria,2003,2008,0,0,Persistence,Expanding,1,0
+Bulgaria,2004,2009,0,0,Persistence,Expanding,1,0
+Bulgaria,2005,2010,1,0,Persistence,Expanding,1,0
+Canada,2001,2006,1,1,Persistence,Expanding,1,0
+Canada,2002,2007,1,1,Persistence,Expanding,1,0
+Canada,2003,2008,1,1,Persistence,Expanding,1,0
+Canada,2004,2009,1,1,Persistence,Expanding,1,0
+Canada,2005,2010,1,1,Persistence,Expanding,1,0
+Chile,2001,2006,1,1,Persistence,Expanding,1,0
+Chile,2002,2007,1,1,Persistence,Expanding,1,0
+Chile,2003,2008,1,1,Persistence,Expanding,1,0
+Chile,2004,2009,1,1,Persistence,Expanding,1,0
+Chile,2005,2010,1,1,Persistence,Expanding,1,0
+China,2001,2006,1,1,Persistence,Expanding,1,0
+China,2002,2007,0,1,Persistence,Expanding,1,0
+China,2003,2008,1,0,Persistence,Expanding,1,0
+China,2004,2009,1,1,Persistence,Expanding,1,0
+China,2005,2010,1,1,Persistence,Expanding,1,0
+Colombia,2001,2006,1,1,Persistence,Expanding,1,0
+Colombia,2002,2007,1,1,Persistence,Expanding,1,0
+Colombia,2003,2008,1,1,Persistence,Expanding,1,0
+Colombia,2004,2009,1,1,Persistence,Expanding,1,0
+Colombia,2005,2010,1,1,Persistence,Expanding,1,0
+Croatia,2001,2006,1,1,Persistence,Expanding,1,0
+Croatia,2002,2007,1,1,Persistence,Expanding,1,0
+Croatia,2003,2008,1,1,Persistence,Expanding,1,0
+Croatia,2004,2009,1,1,Persistence,Expanding,1,0
+Croatia,2005,2010,1,1,Persistence,Expanding,1,0
+Czechia,2001,2006,0,0,Persistence,Expanding,1,0
+Czechia,2002,2007,0,0,Persistence,Expanding,1,0
+Czechia,2003,2008,0,0,Persistence,Expanding,1,0
+Czechia,2004,2009,0,0,Persistence,Expanding,1,0
+Czechia,2005,2010,0,0,Persistence,Expanding,1,0
+Denmark,2001,2006,1,1,Persistence,Expanding,1,0
+Denmark,2002,2007,1,1,Persistence,Expanding,1,0
+Denmark,2003,2008,1,1,Persistence,Expanding,1,0
+Denmark,2004,2009,1,1,Persistence,Expanding,1,0
+Denmark,2005,2010,1,1,Persistence,Expanding,1,0
+Ecuador,2001,2006,1,1,Persistence,Expanding,1,0
+Ecuador,2002,2007,1,1,Persistence,Expanding,1,0
+Ecuador,2003,2008,1,1,Persistence,Expanding,1,0
+Ecuador,2004,2009,1,1,Persistence,Expanding,1,0
+Ecuador,2005,2010,1,1,Persistence,Expanding,1,0
+Egypt,2001,2006,0,1,Persistence,Expanding,1,0
+Egypt,2002,2007,0,1,Persistence,Expanding,1,0
+Egypt,2003,2008,0,1,Persistence,Expanding,1,0
+Egypt,2004,2009,0,1,Persistence,Expanding,1,0
+Egypt,2005,2010,0,1,Persistence,Expanding,1,0
+Estonia,2001,2006,0,0,Persistence,Expanding,1,0
+Estonia,2002,2007,0,0,Persistence,Expanding,1,0
+Estonia,2003,2008,0,0,Persistence,Expanding,1,0
+Estonia,2004,2009,0,0,Persistence,Expanding,1,0
+Estonia,2005,2010,0,0,Persistence,Expanding,1,0
+Finland,2001,2006,1,1,Persistence,Expanding,1,0
+Finland,2002,2007,1,1,Persistence,Expanding,1,0
+Finland,2003,2008,1,1,Persistence,Expanding,1,0
+Finland,2004,2009,1,1,Persistence,Expanding,1,0
+Finland,2005,2010,1,1,Persistence,Expanding,1,0
+France,2001,2006,1,1,Persistence,Expanding,1,0
+France,2002,2007,1,1,Persistence,Expanding,1,0
+France,2003,2008,1,1,Persistence,Expanding,1,0
+France,2004,2009,1,1,Persistence,Expanding,1,0
+France,2005,2010,1,1,Persistence,Expanding,1,0
+Germany,2001,2006,1,0,Persistence,Expanding,1,0
+Germany,2002,2007,1,0,Persistence,Expanding,1,0
+Germany,2003,2008,1,0,Persistence,Expanding,1,0
+Germany,2004,2009,1,0,Persistence,Expanding,1,0
+Germany,2005,2010,1,0,Persistence,Expanding,1,0
+Greece,2001,2006,0,0,Persistence,Expanding,1,0
+Greece,2002,2007,0,0,Persistence,Expanding,1,0
+Greece,2003,2008,0,0,Persistence,Expanding,1,0
+Greece,2004,2009,0,0,Persistence,Expanding,1,0
+Greece,2005,2010,1,0,Persistence,Expanding,1,0
+Hungary,2001,2006,0,0,Persistence,Expanding,1,0
+Hungary,2002,2007,0,0,Persistence,Expanding,1,0
+Hungary,2003,2008,0,0,Persistence,Expanding,1,0
+Hungary,2004,2009,0,0,Persistence,Expanding,1,0
+Hungary,2005,2010,0,0,Persistence,Expanding,1,0
+India,2001,2006,1,0,Persistence,Expanding,1,0
+India,2002,2007,1,0,Persistence,Expanding,1,0
+India,2003,2008,1,1,Persistence,Expanding,1,0
+India,2004,2009,1,1,Persistence,Expanding,1,0
+India,2005,2010,0,1,Persistence,Expanding,1,0
+Indonesia,2001,2006,0,0,Persistence,Expanding,1,0
+Indonesia,2002,2007,0,0,Persistence,Expanding,1,0
+Indonesia,2003,2008,0,0,Persistence,Expanding,1,0
+Indonesia,2004,2009,0,0,Persistence,Expanding,1,0
+Indonesia,2005,2010,0,0,Persistence,Expanding,1,0
+Iran,2001,2006,0,0,Persistence,Expanding,1,0
+Iran,2002,2007,0,0,Persistence,Expanding,1,0
+Iran,2003,2008,0,0,Persistence,Expanding,1,0
+Iran,2004,2009,0,0,Persistence,Expanding,1,0
+Iran,2005,2010,0,0,Persistence,Expanding,1,0
+Ireland,2001,2006,0,0,Persistence,Expanding,1,0
+Ireland,2002,2007,0,0,Persistence,Expanding,1,0
+Ireland,2003,2008,0,0,Persistence,Expanding,1,0
+Ireland,2004,2009,1,0,Persistence,Expanding,1,0
+Ireland,2005,2010,0,0,Persistence,Expanding,1,0
+Israel,2001,2006,0,0,Persistence,Expanding,1,0
+Israel,2002,2007,0,0,Persistence,Expanding,1,0
+Israel,2003,2008,0,0,Persistence,Expanding,1,0
+Israel,2004,2009,0,0,Persistence,Expanding,1,0
+Israel,2005,2010,0,0,Persistence,Expanding,1,0
+Italy,2001,2006,1,1,Persistence,Expanding,1,0
+Italy,2002,2007,1,1,Persistence,Expanding,1,0
+Italy,2003,2008,1,1,Persistence,Expanding,1,0
+Italy,2004,2009,1,1,Persistence,Expanding,1,0
+Italy,2005,2010,1,1,Persistence,Expanding,1,0
+Japan,2001,2006,0,0,Persistence,Expanding,1,0
+Japan,2002,2007,0,0,Persistence,Expanding,1,0
+Japan,2003,2008,0,1,Persistence,Expanding,1,0
+Japan,2004,2009,0,0,Persistence,Expanding,1,0
+Japan,2005,2010,0,0,Persistence,Expanding,1,0
+Kazakhstan,2001,2006,0,0,Persistence,Expanding,1,0
+Kazakhstan,2002,2007,0,1,Persistence,Expanding,1,0
+Kazakhstan,2003,2008,0,1,Persistence,Expanding,1,0
+Kazakhstan,2004,2009,0,0,Persistence,Expanding,1,0
+Kazakhstan,2005,2010,0,0,Persistence,Expanding,1,0
+Latvia,2001,2006,1,1,Persistence,Expanding,1,0
+Latvia,2002,2007,1,1,Persistence,Expanding,1,0
+Latvia,2003,2008,1,1,Persistence,Expanding,1,0
+Latvia,2004,2009,1,1,Persistence,Expanding,1,0
+Latvia,2005,2010,1,1,Persistence,Expanding,1,0
+Lithuania,2001,2006,0,0,Persistence,Expanding,1,0
+Lithuania,2002,2007,0,0,Persistence,Expanding,1,0
+Lithuania,2003,2008,0,0,Persistence,Expanding,1,0
+Lithuania,2004,2009,0,0,Persistence,Expanding,1,0
+Lithuania,2005,2010,0,0,Persistence,Expanding,1,0
+Luxembourg,2001,2006,0,0,Persistence,Expanding,1,0
+Luxembourg,2002,2007,0,0,Persistence,Expanding,1,0
+Luxembourg,2003,2008,0,0,Persistence,Expanding,1,0
+Luxembourg,2004,2009,0,0,Persistence,Expanding,1,0
+Luxembourg,2005,2010,0,0,Persistence,Expanding,1,0
+Malaysia,2001,2006,0,0,Persistence,Expanding,1,0
+Malaysia,2002,2007,0,0,Persistence,Expanding,1,0
+Malaysia,2003,2008,0,0,Persistence,Expanding,1,0
+Malaysia,2004,2009,0,0,Persistence,Expanding,1,0
+Malaysia,2005,2010,0,0,Persistence,Expanding,1,0
+Mexico,2001,2006,0,1,Persistence,Expanding,1,0
+Mexico,2002,2007,0,0,Persistence,Expanding,1,0
+Mexico,2003,2008,1,0,Persistence,Expanding,1,0
+Mexico,2004,2009,0,0,Persistence,Expanding,1,0
+Mexico,2005,2010,0,0,Persistence,Expanding,1,0
+Morocco,2001,2006,0,0,Persistence,Expanding,1,0
+Morocco,2002,2007,0,0,Persistence,Expanding,1,0
+Morocco,2003,2008,0,0,Persistence,Expanding,1,0
+Morocco,2004,2009,0,0,Persistence,Expanding,1,0
+Morocco,2005,2010,0,0,Persistence,Expanding,1,0
+Netherlands,2001,2006,0,0,Persistence,Expanding,1,0
+Netherlands,2002,2007,0,0,Persistence,Expanding,1,0
+Netherlands,2003,2008,0,0,Persistence,Expanding,1,0
+Netherlands,2004,2009,0,0,Persistence,Expanding,1,0
+Netherlands,2005,2010,0,0,Persistence,Expanding,1,0
+New Zealand,2001,2006,1,1,Persistence,Expanding,1,0
+New Zealand,2002,2007,1,1,Persistence,Expanding,1,0
+New Zealand,2003,2008,1,1,Persistence,Expanding,1,0
+New Zealand,2004,2009,1,1,Persistence,Expanding,1,0
+New Zealand,2005,2010,1,1,Persistence,Expanding,1,0
+North Macedonia,2001,2006,1,1,Persistence,Expanding,1,0
+North Macedonia,2002,2007,1,1,Persistence,Expanding,1,0
+North Macedonia,2003,2008,1,1,Persistence,Expanding,1,0
+North Macedonia,2004,2009,1,1,Persistence,Expanding,1,0
+North Macedonia,2005,2010,1,1,Persistence,Expanding,1,0
+Norway,2001,2006,1,1,Persistence,Expanding,1,0
+Norway,2002,2007,1,1,Persistence,Expanding,1,0
+Norway,2003,2008,1,1,Persistence,Expanding,1,0
+Norway,2004,2009,1,1,Persistence,Expanding,1,0
+Norway,2005,2010,1,1,Persistence,Expanding,1,0
+Pakistan,2001,2006,1,1,Persistence,Expanding,1,0
+Pakistan,2002,2007,1,1,Persistence,Expanding,1,0
+Pakistan,2003,2008,1,1,Persistence,Expanding,1,0
+Pakistan,2004,2009,1,1,Persistence,Expanding,1,0
+Pakistan,2005,2010,1,1,Persistence,Expanding,1,0
+Peru,2001,2006,1,1,Persistence,Expanding,1,0
+Peru,2002,2007,1,1,Persistence,Expanding,1,0
+Peru,2003,2008,1,1,Persistence,Expanding,1,0
+Peru,2004,2009,1,1,Persistence,Expanding,1,0
+Peru,2005,2010,1,1,Persistence,Expanding,1,0
+Philippines,2001,2006,1,1,Persistence,Expanding,1,0
+Philippines,2002,2007,1,1,Persistence,Expanding,1,0
+Philippines,2003,2008,1,1,Persistence,Expanding,1,0
+Philippines,2004,2009,1,1,Persistence,Expanding,1,0
+Philippines,2005,2010,1,1,Persistence,Expanding,1,0
+Poland,2001,2006,0,0,Persistence,Expanding,1,0
+Poland,2002,2007,0,0,Persistence,Expanding,1,0
+Poland,2003,2008,0,0,Persistence,Expanding,1,0
+Poland,2004,2009,0,0,Persistence,Expanding,1,0
+Poland,2005,2010,0,0,Persistence,Expanding,1,0
+Portugal,2001,2006,1,1,Persistence,Expanding,1,0
+Portugal,2002,2007,1,1,Persistence,Expanding,1,0
+Portugal,2003,2008,1,1,Persistence,Expanding,1,0
+Portugal,2004,2009,1,1,Persistence,Expanding,1,0
+Portugal,2005,2010,1,1,Persistence,Expanding,1,0
+Romania,2001,2006,1,1,Persistence,Expanding,1,0
+Romania,2002,2007,1,1,Persistence,Expanding,1,0
+Romania,2003,2008,1,1,Persistence,Expanding,1,0
+Romania,2004,2009,1,1,Persistence,Expanding,1,0
+Romania,2005,2010,1,1,Persistence,Expanding,1,0
+Russia,2001,2006,1,1,Persistence,Expanding,1,0
+Russia,2002,2007,1,1,Persistence,Expanding,1,0
+Russia,2003,2008,0,1,Persistence,Expanding,1,0
+Russia,2004,2009,0,1,Persistence,Expanding,1,0
+Russia,2005,2010,0,1,Persistence,Expanding,1,0
+Slovakia,2001,2006,1,1,Persistence,Expanding,1,0
+Slovakia,2002,2007,1,1,Persistence,Expanding,1,0
+Slovakia,2003,2008,1,0,Persistence,Expanding,1,0
+Slovakia,2004,2009,1,1,Persistence,Expanding,1,0
+Slovakia,2005,2010,1,1,Persistence,Expanding,1,0
+Slovenia,2001,2006,1,1,Persistence,Expanding,1,0
+Slovenia,2002,2007,1,1,Persistence,Expanding,1,0
+Slovenia,2003,2008,1,1,Persistence,Expanding,1,0
+Slovenia,2004,2009,1,1,Persistence,Expanding,1,0
+Slovenia,2005,2010,1,1,Persistence,Expanding,1,0
+South Africa,2001,2006,0,0,Persistence,Expanding,1,0
+South Africa,2002,2007,0,0,Persistence,Expanding,1,0
+South Africa,2003,2008,0,0,Persistence,Expanding,1,0
+South Africa,2004,2009,0,0,Persistence,Expanding,1,0
+South Africa,2005,2010,0,0,Persistence,Expanding,1,0
+South Korea,2001,2006,0,0,Persistence,Expanding,1,0
+South Korea,2002,2007,0,0,Persistence,Expanding,1,0
+South Korea,2003,2008,0,0,Persistence,Expanding,1,0
+South Korea,2004,2009,0,0,Persistence,Expanding,1,0
+South Korea,2005,2010,0,0,Persistence,Expanding,1,0
+Spain,2001,2006,1,1,Persistence,Expanding,1,0
+Spain,2002,2007,1,1,Persistence,Expanding,1,0
+Spain,2003,2008,1,1,Persistence,Expanding,1,0
+Spain,2004,2009,1,1,Persistence,Expanding,1,0
+Spain,2005,2010,1,1,Persistence,Expanding,1,0
+Sweden,2001,2006,1,1,Persistence,Expanding,1,0
+Sweden,2002,2007,1,1,Persistence,Expanding,1,0
+Sweden,2003,2008,1,1,Persistence,Expanding,1,0
+Sweden,2004,2009,1,1,Persistence,Expanding,1,0
+Sweden,2005,2010,1,1,Persistence,Expanding,1,0
+Switzerland,2001,2006,1,1,Persistence,Expanding,1,0
+Switzerland,2002,2007,1,1,Persistence,Expanding,1,0
+Switzerland,2003,2008,1,1,Persistence,Expanding,1,0
+Switzerland,2004,2009,1,1,Persistence,Expanding,1,0
+Switzerland,2005,2010,1,1,Persistence,Expanding,1,0
+Taiwan,2001,2006,0,0,Persistence,Expanding,1,0
+Taiwan,2002,2007,0,0,Persistence,Expanding,1,0
+Taiwan,2003,2008,0,0,Persistence,Expanding,1,0
+Taiwan,2004,2009,0,0,Persistence,Expanding,1,0
+Taiwan,2005,2010,0,0,Persistence,Expanding,1,0
+Thailand,2001,2006,0,0,Persistence,Expanding,1,0
+Thailand,2002,2007,0,0,Persistence,Expanding,1,0
+Thailand,2003,2008,0,0,Persistence,Expanding,1,0
+Thailand,2004,2009,0,0,Persistence,Expanding,1,0
+Thailand,2005,2010,0,0,Persistence,Expanding,1,0
+Turkey,2001,2006,1,1,Persistence,Expanding,1,0
+Turkey,2002,2007,1,1,Persistence,Expanding,1,0
+Turkey,2003,2008,1,1,Persistence,Expanding,1,0
+Turkey,2004,2009,1,1,Persistence,Expanding,1,0
+Turkey,2005,2010,1,1,Persistence,Expanding,1,0
+Ukraine,2001,2006,0,0,Persistence,Expanding,1,0
+Ukraine,2002,2007,0,0,Persistence,Expanding,1,0
+Ukraine,2003,2008,0,0,Persistence,Expanding,1,0
+Ukraine,2004,2009,0,0,Persistence,Expanding,1,0
+Ukraine,2005,2010,0,0,Persistence,Expanding,1,0
+United Kingdom,2001,2006,0,0,Persistence,Expanding,1,0
+United Kingdom,2002,2007,0,0,Persistence,Expanding,1,0
+United Kingdom,2003,2008,0,0,Persistence,Expanding,1,0
+United Kingdom,2004,2009,0,0,Persistence,Expanding,1,0
+United Kingdom,2005,2010,0,0,Persistence,Expanding,1,0
+United States,2001,2006,0,0,Persistence,Expanding,1,0
+United States,2002,2007,0,0,Persistence,Expanding,1,0
+United States,2003,2008,0,0,Persistence,Expanding,1,0
+United States,2004,2009,0,0,Persistence,Expanding,1,0
+United States,2005,2010,0,0,Persistence,Expanding,1,0
+Uzbekistan,2001,2006,0,0,Persistence,Expanding,1,0
+Uzbekistan,2002,2007,0,0,Persistence,Expanding,1,0
+Uzbekistan,2003,2008,0,0,Persistence,Expanding,1,0
+Uzbekistan,2004,2009,0,0,Persistence,Expanding,1,0
+Uzbekistan,2005,2010,0,0,Persistence,Expanding,1,0
+Venezuela,2001,2006,1,1,Persistence,Expanding,1,0
+Venezuela,2002,2007,1,1,Persistence,Expanding,1,0
+Venezuela,2003,2008,1,1,Persistence,Expanding,1,0
+Venezuela,2004,2009,1,1,Persistence,Expanding,1,0
+Venezuela,2005,2010,1,1,Persistence,Expanding,1,0
+Vietnam,2001,2006,1,1,Persistence,Expanding,1,0
+Vietnam,2002,2007,1,1,Persistence,Expanding,1,0
+Vietnam,2003,2008,1,1,Persistence,Expanding,1,0
+Vietnam,2004,2009,1,1,Persistence,Expanding,1,0
+Vietnam,2005,2010,1,1,Persistence,Expanding,1,0
+Algeria,2006,2011,0,0,Persistence,Expanding,2,0
+Algeria,2007,2012,0,0,Persistence,Expanding,2,0
+Algeria,2008,2013,0,0,Persistence,Expanding,2,0
+Algeria,2009,2014,0,0,Persistence,Expanding,2,0
+Algeria,2010,2015,0,0,Persistence,Expanding,2,0
+Argentina,2006,2011,1,1,Persistence,Expanding,2,0
+Argentina,2007,2012,1,1,Persistence,Expanding,2,0
+Argentina,2008,2013,1,1,Persistence,Expanding,2,0
+Argentina,2009,2014,1,1,Persistence,Expanding,2,0
+Argentina,2010,2015,1,1,Persistence,Expanding,2,0
+Australia,2006,2011,0,0,Persistence,Expanding,2,0
+Australia,2007,2012,0,0,Persistence,Expanding,2,0
+Australia,2008,2013,0,0,Persistence,Expanding,2,0
+Australia,2009,2014,0,0,Persistence,Expanding,2,0
+Australia,2010,2015,0,0,Persistence,Expanding,2,0
+Austria,2006,2011,1,1,Persistence,Expanding,2,0
+Austria,2007,2012,1,1,Persistence,Expanding,2,0
+Austria,2008,2013,1,1,Persistence,Expanding,2,0
+Austria,2009,2014,1,1,Persistence,Expanding,2,0
+Austria,2010,2015,1,1,Persistence,Expanding,2,0
+Azerbaijan,2006,2011,0,0,Persistence,Expanding,2,0
+Azerbaijan,2007,2012,0,0,Persistence,Expanding,2,0
+Azerbaijan,2008,2013,0,0,Persistence,Expanding,2,0
+Azerbaijan,2009,2014,0,0,Persistence,Expanding,2,0
+Azerbaijan,2010,2015,0,1,Persistence,Expanding,2,0
+Bangladesh,2006,2011,0,0,Persistence,Expanding,2,0
+Bangladesh,2007,2012,0,0,Persistence,Expanding,2,0
+Bangladesh,2008,2013,0,0,Persistence,Expanding,2,0
+Bangladesh,2009,2014,0,0,Persistence,Expanding,2,0
+Bangladesh,2010,2015,0,0,Persistence,Expanding,2,0
+Belarus,2006,2011,0,0,Persistence,Expanding,2,0
+Belarus,2007,2012,0,0,Persistence,Expanding,2,0
+Belarus,2008,2013,0,0,Persistence,Expanding,2,0
+Belarus,2009,2014,0,0,Persistence,Expanding,2,0
+Belarus,2010,2015,0,0,Persistence,Expanding,2,0
+Belgium,2006,2011,0,0,Persistence,Expanding,2,0
+Belgium,2007,2012,0,0,Persistence,Expanding,2,0
+Belgium,2008,2013,0,0,Persistence,Expanding,2,0
+Belgium,2009,2014,0,0,Persistence,Expanding,2,0
+Belgium,2010,2015,0,0,Persistence,Expanding,2,0
+Brazil,2006,2011,1,1,Persistence,Expanding,2,0
+Brazil,2007,2012,1,1,Persistence,Expanding,2,0
+Brazil,2008,2013,1,1,Persistence,Expanding,2,0
+Brazil,2009,2014,1,1,Persistence,Expanding,2,0
+Brazil,2010,2015,1,1,Persistence,Expanding,2,0
+Bulgaria,2006,2011,0,0,Persistence,Expanding,2,0
+Bulgaria,2007,2012,1,0,Persistence,Expanding,2,0
+Bulgaria,2008,2013,1,0,Persistence,Expanding,2,0
+Bulgaria,2009,2014,1,0,Persistence,Expanding,2,0
+Bulgaria,2010,2015,1,1,Persistence,Expanding,2,0
+Canada,2006,2011,1,1,Persistence,Expanding,2,0
+Canada,2007,2012,1,1,Persistence,Expanding,2,0
+Canada,2008,2013,1,1,Persistence,Expanding,2,0
+Canada,2009,2014,1,1,Persistence,Expanding,2,0
+Canada,2010,2015,1,1,Persistence,Expanding,2,0
+Chile,2006,2011,1,1,Persistence,Expanding,2,0
+Chile,2007,2012,1,1,Persistence,Expanding,2,0
+Chile,2008,2013,1,1,Persistence,Expanding,2,0
+Chile,2009,2014,1,1,Persistence,Expanding,2,0
+Chile,2010,2015,1,1,Persistence,Expanding,2,0
+China,2006,2011,1,1,Persistence,Expanding,2,0
+China,2007,2012,1,0,Persistence,Expanding,2,0
+China,2008,2013,1,1,Persistence,Expanding,2,0
+China,2009,2014,1,1,Persistence,Expanding,2,0
+China,2010,2015,1,1,Persistence,Expanding,2,0
+Colombia,2006,2011,1,1,Persistence,Expanding,2,0
+Colombia,2007,2012,1,1,Persistence,Expanding,2,0
+Colombia,2008,2013,1,1,Persistence,Expanding,2,0
+Colombia,2009,2014,1,1,Persistence,Expanding,2,0
+Colombia,2010,2015,1,1,Persistence,Expanding,2,0
+Croatia,2006,2011,1,1,Persistence,Expanding,2,0
+Croatia,2007,2012,1,1,Persistence,Expanding,2,0
+Croatia,2008,2013,1,1,Persistence,Expanding,2,0
+Croatia,2009,2014,1,1,Persistence,Expanding,2,0
+Croatia,2010,2015,1,1,Persistence,Expanding,2,0
+Czechia,2006,2011,0,0,Persistence,Expanding,2,0
+Czechia,2007,2012,0,0,Persistence,Expanding,2,0
+Czechia,2008,2013,0,0,Persistence,Expanding,2,0
+Czechia,2009,2014,0,0,Persistence,Expanding,2,0
+Czechia,2010,2015,0,0,Persistence,Expanding,2,0
+Denmark,2006,2011,1,1,Persistence,Expanding,2,0
+Denmark,2007,2012,1,1,Persistence,Expanding,2,0
+Denmark,2008,2013,1,1,Persistence,Expanding,2,0
+Denmark,2009,2014,1,1,Persistence,Expanding,2,0
+Denmark,2010,2015,1,1,Persistence,Expanding,2,0
+Ecuador,2006,2011,1,1,Persistence,Expanding,2,0
+Ecuador,2007,2012,1,1,Persistence,Expanding,2,0
+Ecuador,2008,2013,1,1,Persistence,Expanding,2,0
+Ecuador,2009,2014,1,1,Persistence,Expanding,2,0
+Ecuador,2010,2015,1,1,Persistence,Expanding,2,0
+Egypt,2006,2011,0,0,Persistence,Expanding,2,0
+Egypt,2007,2012,0,0,Persistence,Expanding,2,0
+Egypt,2008,2013,0,0,Persistence,Expanding,2,0
+Egypt,2009,2014,0,0,Persistence,Expanding,2,0
+Egypt,2010,2015,0,0,Persistence,Expanding,2,0
+Estonia,2006,2011,0,0,Persistence,Expanding,2,0
+Estonia,2007,2012,0,0,Persistence,Expanding,2,0
+Estonia,2008,2013,0,0,Persistence,Expanding,2,0
+Estonia,2009,2014,0,0,Persistence,Expanding,2,0
+Estonia,2010,2015,0,0,Persistence,Expanding,2,0
+Finland,2006,2011,1,1,Persistence,Expanding,2,0
+Finland,2007,2012,1,1,Persistence,Expanding,2,0
+Finland,2008,2013,1,1,Persistence,Expanding,2,0
+Finland,2009,2014,1,1,Persistence,Expanding,2,0
+Finland,2010,2015,1,1,Persistence,Expanding,2,0
+France,2006,2011,1,1,Persistence,Expanding,2,0
+France,2007,2012,1,1,Persistence,Expanding,2,0
+France,2008,2013,1,1,Persistence,Expanding,2,0
+France,2009,2014,1,1,Persistence,Expanding,2,0
+France,2010,2015,0,1,Persistence,Expanding,2,0
+Germany,2006,2011,1,1,Persistence,Expanding,2,0
+Germany,2007,2012,1,1,Persistence,Expanding,2,0
+Germany,2008,2013,1,1,Persistence,Expanding,2,0
+Germany,2009,2014,1,1,Persistence,Expanding,2,0
+Germany,2010,2015,1,1,Persistence,Expanding,2,0
+Greece,2006,2011,0,0,Persistence,Expanding,2,0
+Greece,2007,2012,1,0,Persistence,Expanding,2,0
+Greece,2008,2013,1,0,Persistence,Expanding,2,0
+Greece,2009,2014,1,0,Persistence,Expanding,2,0
+Greece,2010,2015,1,1,Persistence,Expanding,2,0
+Hong Kong,2008,2013,0,0,Persistence,Expanding,2,0
+Hong Kong,2009,2014,0,0,Persistence,Expanding,2,0
+Hong Kong,2010,2015,0,0,Persistence,Expanding,2,0
+Hungary,2006,2011,0,0,Persistence,Expanding,2,0
+Hungary,2007,2012,0,0,Persistence,Expanding,2,0
+Hungary,2008,2013,0,0,Persistence,Expanding,2,0
+Hungary,2009,2014,0,0,Persistence,Expanding,2,0
+Hungary,2010,2015,0,0,Persistence,Expanding,2,0
+India,2006,2011,1,1,Persistence,Expanding,2,0
+India,2007,2012,0,1,Persistence,Expanding,2,0
+India,2008,2013,0,1,Persistence,Expanding,2,0
+India,2009,2014,0,1,Persistence,Expanding,2,0
+India,2010,2015,0,0,Persistence,Expanding,2,0
+Indonesia,2006,2011,0,0,Persistence,Expanding,2,0
+Indonesia,2007,2012,0,0,Persistence,Expanding,2,0
+Indonesia,2008,2013,0,0,Persistence,Expanding,2,0
+Indonesia,2009,2014,0,0,Persistence,Expanding,2,0
+Indonesia,2010,2015,0,0,Persistence,Expanding,2,0
+Iran,2006,2011,0,0,Persistence,Expanding,2,0
+Iran,2007,2012,0,0,Persistence,Expanding,2,0
+Iran,2008,2013,0,0,Persistence,Expanding,2,0
+Iran,2009,2014,0,0,Persistence,Expanding,2,0
+Iran,2010,2015,0,0,Persistence,Expanding,2,0
+Ireland,2006,2011,1,0,Persistence,Expanding,2,0
+Ireland,2007,2012,1,0,Persistence,Expanding,2,0
+Ireland,2008,2013,1,0,Persistence,Expanding,2,0
+Ireland,2009,2014,1,1,Persistence,Expanding,2,0
+Ireland,2010,2015,1,0,Persistence,Expanding,2,0
+Israel,2006,2011,0,0,Persistence,Expanding,2,0
+Israel,2007,2012,0,0,Persistence,Expanding,2,0
+Israel,2008,2013,0,0,Persistence,Expanding,2,0
+Israel,2009,2014,0,0,Persistence,Expanding,2,0
+Israel,2010,2015,0,0,Persistence,Expanding,2,0
+Italy,2006,2011,1,1,Persistence,Expanding,2,0
+Italy,2007,2012,1,1,Persistence,Expanding,2,0
+Italy,2008,2013,1,1,Persistence,Expanding,2,0
+Italy,2009,2014,1,1,Persistence,Expanding,2,0
+Italy,2010,2015,1,1,Persistence,Expanding,2,0
+Japan,2006,2011,0,0,Persistence,Expanding,2,0
+Japan,2007,2012,0,0,Persistence,Expanding,2,0
+Japan,2008,2013,0,0,Persistence,Expanding,2,0
+Japan,2009,2014,0,0,Persistence,Expanding,2,0
+Japan,2010,2015,0,0,Persistence,Expanding,2,0
+Kazakhstan,2006,2011,0,0,Persistence,Expanding,2,0
+Kazakhstan,2007,2012,0,0,Persistence,Expanding,2,0
+Kazakhstan,2008,2013,0,0,Persistence,Expanding,2,0
+Kazakhstan,2009,2014,0,0,Persistence,Expanding,2,0
+Kazakhstan,2010,2015,0,0,Persistence,Expanding,2,0
+Latvia,2006,2011,1,1,Persistence,Expanding,2,0
+Latvia,2007,2012,1,1,Persistence,Expanding,2,0
+Latvia,2008,2013,1,1,Persistence,Expanding,2,0
+Latvia,2009,2014,1,1,Persistence,Expanding,2,0
+Latvia,2010,2015,1,1,Persistence,Expanding,2,0
+Lithuania,2006,2011,0,0,Persistence,Expanding,2,0
+Lithuania,2007,2012,0,0,Persistence,Expanding,2,0
+Lithuania,2008,2013,0,0,Persistence,Expanding,2,0
+Lithuania,2009,2014,0,0,Persistence,Expanding,2,0
+Lithuania,2010,2015,0,0,Persistence,Expanding,2,0
+Luxembourg,2006,2011,0,0,Persistence,Expanding,2,0
+Luxembourg,2007,2012,0,0,Persistence,Expanding,2,0
+Luxembourg,2008,2013,0,0,Persistence,Expanding,2,0
+Luxembourg,2009,2014,0,0,Persistence,Expanding,2,0
+Luxembourg,2010,2015,0,0,Persistence,Expanding,2,0
+Malaysia,2006,2011,0,0,Persistence,Expanding,2,0
+Malaysia,2007,2012,0,0,Persistence,Expanding,2,0
+Malaysia,2008,2013,0,0,Persistence,Expanding,2,0
+Malaysia,2009,2014,0,0,Persistence,Expanding,2,0
+Malaysia,2010,2015,0,0,Persistence,Expanding,2,0
+Mexico,2006,2011,0,0,Persistence,Expanding,2,0
+Mexico,2007,2012,0,0,Persistence,Expanding,2,0
+Mexico,2008,2013,0,1,Persistence,Expanding,2,0
+Mexico,2009,2014,0,0,Persistence,Expanding,2,0
+Mexico,2010,2015,0,0,Persistence,Expanding,2,0
+Morocco,2006,2011,0,0,Persistence,Expanding,2,0
+Morocco,2007,2012,0,0,Persistence,Expanding,2,0
+Morocco,2008,2013,0,0,Persistence,Expanding,2,0
+Morocco,2009,2014,0,0,Persistence,Expanding,2,0
+Morocco,2010,2015,0,0,Persistence,Expanding,2,0
+Netherlands,2006,2011,0,0,Persistence,Expanding,2,0
+Netherlands,2007,2012,0,0,Persistence,Expanding,2,0
+Netherlands,2008,2013,0,0,Persistence,Expanding,2,0
+Netherlands,2009,2014,0,0,Persistence,Expanding,2,0
+Netherlands,2010,2015,0,0,Persistence,Expanding,2,0
+New Zealand,2006,2011,1,1,Persistence,Expanding,2,0
+New Zealand,2007,2012,1,1,Persistence,Expanding,2,0
+New Zealand,2008,2013,1,1,Persistence,Expanding,2,0
+New Zealand,2009,2014,1,1,Persistence,Expanding,2,0
+New Zealand,2010,2015,1,1,Persistence,Expanding,2,0
+North Macedonia,2006,2011,1,1,Persistence,Expanding,2,0
+North Macedonia,2007,2012,1,1,Persistence,Expanding,2,0
+North Macedonia,2008,2013,1,1,Persistence,Expanding,2,0
+North Macedonia,2009,2014,1,1,Persistence,Expanding,2,0
+North Macedonia,2010,2015,1,1,Persistence,Expanding,2,0
+Norway,2006,2011,1,1,Persistence,Expanding,2,0
+Norway,2007,2012,1,1,Persistence,Expanding,2,0
+Norway,2008,2013,1,1,Persistence,Expanding,2,0
+Norway,2009,2014,1,1,Persistence,Expanding,2,0
+Norway,2010,2015,1,1,Persistence,Expanding,2,0
+Pakistan,2006,2011,1,1,Persistence,Expanding,2,0
+Pakistan,2007,2012,0,1,Persistence,Expanding,2,0
+Pakistan,2008,2013,1,1,Persistence,Expanding,2,0
+Pakistan,2009,2014,1,1,Persistence,Expanding,2,0
+Pakistan,2010,2015,1,1,Persistence,Expanding,2,0
+Peru,2006,2011,1,1,Persistence,Expanding,2,0
+Peru,2007,2012,1,1,Persistence,Expanding,2,0
+Peru,2008,2013,1,1,Persistence,Expanding,2,0
+Peru,2009,2014,1,1,Persistence,Expanding,2,0
+Peru,2010,2015,1,1,Persistence,Expanding,2,0
+Philippines,2006,2011,1,1,Persistence,Expanding,2,0
+Philippines,2007,2012,1,1,Persistence,Expanding,2,0
+Philippines,2008,2013,1,1,Persistence,Expanding,2,0
+Philippines,2009,2014,1,1,Persistence,Expanding,2,0
+Philippines,2010,2015,1,1,Persistence,Expanding,2,0
+Poland,2006,2011,0,0,Persistence,Expanding,2,0
+Poland,2007,2012,0,0,Persistence,Expanding,2,0
+Poland,2008,2013,0,0,Persistence,Expanding,2,0
+Poland,2009,2014,0,0,Persistence,Expanding,2,0
+Poland,2010,2015,0,0,Persistence,Expanding,2,0
+Portugal,2006,2011,1,1,Persistence,Expanding,2,0
+Portugal,2007,2012,1,1,Persistence,Expanding,2,0
+Portugal,2008,2013,1,1,Persistence,Expanding,2,0
+Portugal,2009,2014,1,1,Persistence,Expanding,2,0
+Portugal,2010,2015,1,1,Persistence,Expanding,2,0
+Romania,2006,2011,1,1,Persistence,Expanding,2,0
+Romania,2007,2012,1,1,Persistence,Expanding,2,0
+Romania,2008,2013,1,1,Persistence,Expanding,2,0
+Romania,2009,2014,1,1,Persistence,Expanding,2,0
+Romania,2010,2015,1,1,Persistence,Expanding,2,0
+Russia,2006,2011,0,1,Persistence,Expanding,2,0
+Russia,2007,2012,0,1,Persistence,Expanding,2,0
+Russia,2008,2013,0,0,Persistence,Expanding,2,0
+Russia,2009,2014,0,0,Persistence,Expanding,2,0
+Russia,2010,2015,0,0,Persistence,Expanding,2,0
+Slovakia,2006,2011,1,1,Persistence,Expanding,2,0
+Slovakia,2007,2012,1,1,Persistence,Expanding,2,0
+Slovakia,2008,2013,1,1,Persistence,Expanding,2,0
+Slovakia,2009,2014,1,1,Persistence,Expanding,2,0
+Slovakia,2010,2015,1,1,Persistence,Expanding,2,0
+Slovenia,2006,2011,1,1,Persistence,Expanding,2,0
+Slovenia,2007,2012,1,1,Persistence,Expanding,2,0
+Slovenia,2008,2013,1,1,Persistence,Expanding,2,0
+Slovenia,2009,2014,1,1,Persistence,Expanding,2,0
+Slovenia,2010,2015,1,1,Persistence,Expanding,2,0
+South Africa,2006,2011,0,0,Persistence,Expanding,2,0
+South Africa,2007,2012,0,0,Persistence,Expanding,2,0
+South Africa,2008,2013,0,0,Persistence,Expanding,2,0
+South Africa,2009,2014,0,0,Persistence,Expanding,2,0
+South Africa,2010,2015,0,0,Persistence,Expanding,2,0
+South Korea,2006,2011,0,0,Persistence,Expanding,2,0
+South Korea,2007,2012,0,0,Persistence,Expanding,2,0
+South Korea,2008,2013,0,0,Persistence,Expanding,2,0
+South Korea,2009,2014,0,0,Persistence,Expanding,2,0
+South Korea,2010,2015,0,0,Persistence,Expanding,2,0
+Spain,2006,2011,1,1,Persistence,Expanding,2,0
+Spain,2007,2012,1,1,Persistence,Expanding,2,0
+Spain,2008,2013,1,1,Persistence,Expanding,2,0
+Spain,2009,2014,1,1,Persistence,Expanding,2,0
+Spain,2010,2015,1,1,Persistence,Expanding,2,0
+Sweden,2006,2011,1,1,Persistence,Expanding,2,0
+Sweden,2007,2012,1,1,Persistence,Expanding,2,0
+Sweden,2008,2013,1,1,Persistence,Expanding,2,0
+Sweden,2009,2014,1,1,Persistence,Expanding,2,0
+Sweden,2010,2015,1,1,Persistence,Expanding,2,0
+Switzerland,2006,2011,1,1,Persistence,Expanding,2,0
+Switzerland,2007,2012,1,1,Persistence,Expanding,2,0
+Switzerland,2008,2013,1,1,Persistence,Expanding,2,0
+Switzerland,2009,2014,1,1,Persistence,Expanding,2,0
+Switzerland,2010,2015,1,1,Persistence,Expanding,2,0
+Taiwan,2006,2011,0,0,Persistence,Expanding,2,0
+Taiwan,2007,2012,0,0,Persistence,Expanding,2,0
+Taiwan,2008,2013,0,0,Persistence,Expanding,2,0
+Taiwan,2009,2014,0,0,Persistence,Expanding,2,0
+Taiwan,2010,2015,0,0,Persistence,Expanding,2,0
+Thailand,2006,2011,0,0,Persistence,Expanding,2,0
+Thailand,2007,2012,0,0,Persistence,Expanding,2,0
+Thailand,2008,2013,0,0,Persistence,Expanding,2,0
+Thailand,2009,2014,0,0,Persistence,Expanding,2,0
+Thailand,2010,2015,0,0,Persistence,Expanding,2,0
+Trinidad and Tobago,2010,2015,0,0,Persistence,Expanding,2,0
+Turkey,2006,2011,1,1,Persistence,Expanding,2,0
+Turkey,2007,2012,1,1,Persistence,Expanding,2,0
+Turkey,2008,2013,1,1,Persistence,Expanding,2,0
+Turkey,2009,2014,1,1,Persistence,Expanding,2,0
+Turkey,2010,2015,1,1,Persistence,Expanding,2,0
+Ukraine,2006,2011,0,0,Persistence,Expanding,2,0
+Ukraine,2007,2012,0,0,Persistence,Expanding,2,0
+Ukraine,2008,2013,0,0,Persistence,Expanding,2,0
+Ukraine,2009,2014,0,0,Persistence,Expanding,2,0
+Ukraine,2010,2015,0,0,Persistence,Expanding,2,0
+United Kingdom,2006,2011,0,0,Persistence,Expanding,2,0
+United Kingdom,2007,2012,0,0,Persistence,Expanding,2,0
+United Kingdom,2008,2013,0,0,Persistence,Expanding,2,0
+United Kingdom,2009,2014,0,0,Persistence,Expanding,2,0
+United Kingdom,2010,2015,1,0,Persistence,Expanding,2,0
+United States,2006,2011,1,0,Persistence,Expanding,2,0
+United States,2007,2012,1,0,Persistence,Expanding,2,0
+United States,2008,2013,0,0,Persistence,Expanding,2,0
+United States,2009,2014,0,0,Persistence,Expanding,2,0
+United States,2010,2015,0,0,Persistence,Expanding,2,0
+Uzbekistan,2006,2011,0,0,Persistence,Expanding,2,0
+Uzbekistan,2007,2012,0,0,Persistence,Expanding,2,0
+Uzbekistan,2008,2013,0,0,Persistence,Expanding,2,0
+Uzbekistan,2009,2014,0,0,Persistence,Expanding,2,0
+Uzbekistan,2010,2015,0,0,Persistence,Expanding,2,0
+Venezuela,2006,2011,1,1,Persistence,Expanding,2,0
+Venezuela,2007,2012,1,1,Persistence,Expanding,2,0
+Venezuela,2008,2013,1,1,Persistence,Expanding,2,0
+Venezuela,2009,2014,1,1,Persistence,Expanding,2,0
+Venezuela,2010,2015,1,1,Persistence,Expanding,2,0
+Vietnam,2006,2011,1,1,Persistence,Expanding,2,0
+Vietnam,2007,2012,1,1,Persistence,Expanding,2,0
+Vietnam,2008,2013,1,1,Persistence,Expanding,2,0
+Vietnam,2009,2014,1,1,Persistence,Expanding,2,0
+Vietnam,2010,2015,1,1,Persistence,Expanding,2,0
+Algeria,2011,2016,0,0,Persistence,Expanding,3,0
+Algeria,2012,2017,0,0,Persistence,Expanding,3,0
+Algeria,2013,2018,0,0,Persistence,Expanding,3,0
+Algeria,2014,2019,0,0,Persistence,Expanding,3,0
+Algeria,2015,2020,0,0,Persistence,Expanding,3,0
+Argentina,2011,2016,1,1,Persistence,Expanding,3,0
+Argentina,2012,2017,1,1,Persistence,Expanding,3,0
+Argentina,2013,2018,1,1,Persistence,Expanding,3,0
+Argentina,2014,2019,1,1,Persistence,Expanding,3,0
+Argentina,2015,2020,1,1,Persistence,Expanding,3,0
+Australia,2011,2016,0,0,Persistence,Expanding,3,0
+Australia,2012,2017,0,0,Persistence,Expanding,3,0
+Australia,2013,2018,0,0,Persistence,Expanding,3,0
+Australia,2014,2019,0,0,Persistence,Expanding,3,0
+Australia,2015,2020,0,0,Persistence,Expanding,3,0
+Austria,2011,2016,1,1,Persistence,Expanding,3,0
+Austria,2012,2017,1,1,Persistence,Expanding,3,0
+Austria,2013,2018,1,1,Persistence,Expanding,3,0
+Austria,2014,2019,1,1,Persistence,Expanding,3,0
+Austria,2015,2020,1,1,Persistence,Expanding,3,0
+Azerbaijan,2011,2016,0,0,Persistence,Expanding,3,0
+Azerbaijan,2012,2017,0,0,Persistence,Expanding,3,0
+Azerbaijan,2013,2018,0,0,Persistence,Expanding,3,0
+Azerbaijan,2014,2019,0,0,Persistence,Expanding,3,0
+Azerbaijan,2015,2020,0,0,Persistence,Expanding,3,0
+Bangladesh,2011,2016,0,0,Persistence,Expanding,3,0
+Bangladesh,2012,2017,0,0,Persistence,Expanding,3,0
+Bangladesh,2013,2018,0,0,Persistence,Expanding,3,0
+Bangladesh,2014,2019,0,0,Persistence,Expanding,3,0
+Bangladesh,2015,2020,0,0,Persistence,Expanding,3,0
+Belarus,2011,2016,0,0,Persistence,Expanding,3,0
+Belarus,2012,2017,0,0,Persistence,Expanding,3,0
+Belarus,2013,2018,0,0,Persistence,Expanding,3,0
+Belarus,2014,2019,0,0,Persistence,Expanding,3,0
+Belarus,2015,2020,0,0,Persistence,Expanding,3,0
+Belgium,2011,2016,0,0,Persistence,Expanding,3,0
+Belgium,2012,2017,0,0,Persistence,Expanding,3,0
+Belgium,2013,2018,0,0,Persistence,Expanding,3,0
+Belgium,2014,2019,0,0,Persistence,Expanding,3,0
+Belgium,2015,2020,0,0,Persistence,Expanding,3,0
+Brazil,2011,2016,1,1,Persistence,Expanding,3,0
+Brazil,2012,2017,1,1,Persistence,Expanding,3,0
+Brazil,2013,2018,1,1,Persistence,Expanding,3,0
+Brazil,2014,2019,1,1,Persistence,Expanding,3,0
+Brazil,2015,2020,1,1,Persistence,Expanding,3,0
+Bulgaria,2011,2016,0,0,Persistence,Expanding,3,0
+Bulgaria,2012,2017,0,1,Persistence,Expanding,3,0
+Bulgaria,2013,2018,1,1,Persistence,Expanding,3,0
+Bulgaria,2014,2019,0,1,Persistence,Expanding,3,0
+Bulgaria,2015,2020,0,1,Persistence,Expanding,3,0
+Canada,2011,2016,1,1,Persistence,Expanding,3,0
+Canada,2012,2017,1,1,Persistence,Expanding,3,0
+Canada,2013,2018,1,1,Persistence,Expanding,3,0
+Canada,2014,2019,1,1,Persistence,Expanding,3,0
+Canada,2015,2020,1,1,Persistence,Expanding,3,0
+Chile,2011,2016,1,1,Persistence,Expanding,3,0
+Chile,2012,2017,1,1,Persistence,Expanding,3,0
+Chile,2013,2018,1,1,Persistence,Expanding,3,0
+Chile,2014,2019,1,1,Persistence,Expanding,3,0
+Chile,2015,2020,1,1,Persistence,Expanding,3,0
+China,2011,2016,1,1,Persistence,Expanding,3,0
+China,2012,2017,1,1,Persistence,Expanding,3,0
+China,2013,2018,1,1,Persistence,Expanding,3,0
+China,2014,2019,1,1,Persistence,Expanding,3,0
+China,2015,2020,1,1,Persistence,Expanding,3,0
+Colombia,2011,2016,1,1,Persistence,Expanding,3,0
+Colombia,2012,2017,1,1,Persistence,Expanding,3,0
+Colombia,2013,2018,1,1,Persistence,Expanding,3,0
+Colombia,2014,2019,1,1,Persistence,Expanding,3,0
+Colombia,2015,2020,1,1,Persistence,Expanding,3,0
+Croatia,2011,2016,1,1,Persistence,Expanding,3,0
+Croatia,2012,2017,1,1,Persistence,Expanding,3,0
+Croatia,2013,2018,1,1,Persistence,Expanding,3,0
+Croatia,2014,2019,1,1,Persistence,Expanding,3,0
+Croatia,2015,2020,1,1,Persistence,Expanding,3,0
+Czechia,2011,2016,0,0,Persistence,Expanding,3,0
+Czechia,2012,2017,0,0,Persistence,Expanding,3,0
+Czechia,2013,2018,0,0,Persistence,Expanding,3,0
+Czechia,2014,2019,0,0,Persistence,Expanding,3,0
+Czechia,2015,2020,0,0,Persistence,Expanding,3,0
+Denmark,2011,2016,1,1,Persistence,Expanding,3,0
+Denmark,2012,2017,1,1,Persistence,Expanding,3,0
+Denmark,2013,2018,1,1,Persistence,Expanding,3,0
+Denmark,2014,2019,1,1,Persistence,Expanding,3,0
+Denmark,2015,2020,1,1,Persistence,Expanding,3,0
+Ecuador,2011,2016,1,1,Persistence,Expanding,3,0
+Ecuador,2012,2017,1,1,Persistence,Expanding,3,0
+Ecuador,2013,2018,1,1,Persistence,Expanding,3,0
+Ecuador,2014,2019,1,1,Persistence,Expanding,3,0
+Ecuador,2015,2020,1,1,Persistence,Expanding,3,0
+Egypt,2011,2016,0,0,Persistence,Expanding,3,0
+Egypt,2012,2017,0,0,Persistence,Expanding,3,0
+Egypt,2013,2018,0,0,Persistence,Expanding,3,0
+Egypt,2014,2019,0,0,Persistence,Expanding,3,0
+Egypt,2015,2020,0,0,Persistence,Expanding,3,0
+Estonia,2011,2016,0,0,Persistence,Expanding,3,0
+Estonia,2012,2017,0,0,Persistence,Expanding,3,0
+Estonia,2013,2018,0,0,Persistence,Expanding,3,0
+Estonia,2014,2019,0,0,Persistence,Expanding,3,0
+Estonia,2015,2020,1,0,Persistence,Expanding,3,0
+Finland,2011,2016,1,1,Persistence,Expanding,3,0
+Finland,2012,2017,1,1,Persistence,Expanding,3,0
+Finland,2013,2018,1,1,Persistence,Expanding,3,0
+Finland,2014,2019,1,1,Persistence,Expanding,3,0
+Finland,2015,2020,1,1,Persistence,Expanding,3,0
+France,2011,2016,1,1,Persistence,Expanding,3,0
+France,2012,2017,1,1,Persistence,Expanding,3,0
+France,2013,2018,1,1,Persistence,Expanding,3,0
+France,2014,2019,1,1,Persistence,Expanding,3,0
+France,2015,2020,1,0,Persistence,Expanding,3,0
+Germany,2011,2016,1,1,Persistence,Expanding,3,0
+Germany,2012,2017,1,1,Persistence,Expanding,3,0
+Germany,2013,2018,1,1,Persistence,Expanding,3,0
+Germany,2014,2019,1,1,Persistence,Expanding,3,0
+Germany,2015,2020,1,1,Persistence,Expanding,3,0
+Greece,2011,2016,1,0,Persistence,Expanding,3,0
+Greece,2012,2017,1,1,Persistence,Expanding,3,0
+Greece,2013,2018,1,1,Persistence,Expanding,3,0
+Greece,2014,2019,1,1,Persistence,Expanding,3,0
+Greece,2015,2020,1,1,Persistence,Expanding,3,0
+Hong Kong,2011,2016,0,0,Persistence,Expanding,3,0
+Hong Kong,2012,2017,0,0,Persistence,Expanding,3,0
+Hong Kong,2013,2018,0,0,Persistence,Expanding,3,0
+Hong Kong,2014,2019,0,0,Persistence,Expanding,3,0
+Hong Kong,2015,2020,0,0,Persistence,Expanding,3,0
+Hungary,2011,2016,0,0,Persistence,Expanding,3,0
+Hungary,2012,2017,0,0,Persistence,Expanding,3,0
+Hungary,2013,2018,0,0,Persistence,Expanding,3,0
+Hungary,2014,2019,0,0,Persistence,Expanding,3,0
+Hungary,2015,2020,0,0,Persistence,Expanding,3,0
+India,2011,2016,0,1,Persistence,Expanding,3,0
+India,2012,2017,0,0,Persistence,Expanding,3,0
+India,2013,2018,0,0,Persistence,Expanding,3,0
+India,2014,2019,0,0,Persistence,Expanding,3,0
+India,2015,2020,0,0,Persistence,Expanding,3,0
+Indonesia,2011,2016,0,0,Persistence,Expanding,3,0
+Indonesia,2012,2017,0,0,Persistence,Expanding,3,0
+Indonesia,2013,2018,0,0,Persistence,Expanding,3,0
+Indonesia,2014,2019,0,0,Persistence,Expanding,3,0
+Indonesia,2015,2020,0,0,Persistence,Expanding,3,0
+Iran,2011,2016,0,0,Persistence,Expanding,3,0
+Iran,2012,2017,0,0,Persistence,Expanding,3,0
+Iran,2013,2018,0,0,Persistence,Expanding,3,0
+Iran,2014,2019,0,0,Persistence,Expanding,3,0
+Iran,2015,2020,0,0,Persistence,Expanding,3,0
+Ireland,2011,2016,1,1,Persistence,Expanding,3,0
+Ireland,2012,2017,1,1,Persistence,Expanding,3,0
+Ireland,2013,2018,1,1,Persistence,Expanding,3,0
+Ireland,2014,2019,1,1,Persistence,Expanding,3,0
+Ireland,2015,2020,1,1,Persistence,Expanding,3,0
+Israel,2011,2016,0,0,Persistence,Expanding,3,0
+Israel,2012,2017,0,0,Persistence,Expanding,3,0
+Israel,2013,2018,0,0,Persistence,Expanding,3,0
+Israel,2014,2019,0,0,Persistence,Expanding,3,0
+Israel,2015,2020,0,0,Persistence,Expanding,3,0
+Italy,2011,2016,1,1,Persistence,Expanding,3,0
+Italy,2012,2017,1,1,Persistence,Expanding,3,0
+Italy,2013,2018,1,1,Persistence,Expanding,3,0
+Italy,2014,2019,1,1,Persistence,Expanding,3,0
+Italy,2015,2020,1,1,Persistence,Expanding,3,0
+Japan,2011,2016,0,0,Persistence,Expanding,3,0
+Japan,2012,2017,0,0,Persistence,Expanding,3,0
+Japan,2013,2018,0,0,Persistence,Expanding,3,0
+Japan,2014,2019,0,0,Persistence,Expanding,3,0
+Japan,2015,2020,0,0,Persistence,Expanding,3,0
+Kazakhstan,2011,2016,0,0,Persistence,Expanding,3,0
+Kazakhstan,2012,2017,0,0,Persistence,Expanding,3,0
+Kazakhstan,2013,2018,0,0,Persistence,Expanding,3,0
+Kazakhstan,2014,2019,0,0,Persistence,Expanding,3,0
+Kazakhstan,2015,2020,0,0,Persistence,Expanding,3,0
+Latvia,2011,2016,1,1,Persistence,Expanding,3,0
+Latvia,2012,2017,1,1,Persistence,Expanding,3,0
+Latvia,2013,2018,1,1,Persistence,Expanding,3,0
+Latvia,2014,2019,1,1,Persistence,Expanding,3,0
+Latvia,2015,2020,1,1,Persistence,Expanding,3,0
+Lithuania,2011,2016,0,0,Persistence,Expanding,3,0
+Lithuania,2012,2017,1,0,Persistence,Expanding,3,0
+Lithuania,2013,2018,1,0,Persistence,Expanding,3,0
+Lithuania,2014,2019,1,0,Persistence,Expanding,3,0
+Lithuania,2015,2020,0,0,Persistence,Expanding,3,0
+Luxembourg,2011,2016,0,0,Persistence,Expanding,3,0
+Luxembourg,2012,2017,0,0,Persistence,Expanding,3,0
+Luxembourg,2013,2018,0,0,Persistence,Expanding,3,0
+Luxembourg,2014,2019,0,0,Persistence,Expanding,3,0
+Luxembourg,2015,2020,0,0,Persistence,Expanding,3,0
+Malaysia,2011,2016,0,0,Persistence,Expanding,3,0
+Malaysia,2012,2017,0,0,Persistence,Expanding,3,0
+Malaysia,2013,2018,0,0,Persistence,Expanding,3,0
+Malaysia,2014,2019,0,0,Persistence,Expanding,3,0
+Malaysia,2015,2020,0,0,Persistence,Expanding,3,0
+Mexico,2011,2016,0,0,Persistence,Expanding,3,0
+Mexico,2012,2017,0,0,Persistence,Expanding,3,0
+Mexico,2013,2018,0,0,Persistence,Expanding,3,0
+Mexico,2014,2019,0,0,Persistence,Expanding,3,0
+Mexico,2015,2020,0,0,Persistence,Expanding,3,0
+Morocco,2011,2016,0,0,Persistence,Expanding,3,0
+Morocco,2012,2017,0,0,Persistence,Expanding,3,0
+Morocco,2013,2018,0,0,Persistence,Expanding,3,0
+Morocco,2014,2019,0,0,Persistence,Expanding,3,0
+Morocco,2015,2020,0,0,Persistence,Expanding,3,0
+Netherlands,2011,2016,0,0,Persistence,Expanding,3,0
+Netherlands,2012,2017,0,0,Persistence,Expanding,3,0
+Netherlands,2013,2018,0,0,Persistence,Expanding,3,0
+Netherlands,2014,2019,0,0,Persistence,Expanding,3,0
+Netherlands,2015,2020,0,0,Persistence,Expanding,3,0
+New Zealand,2011,2016,1,1,Persistence,Expanding,3,0
+New Zealand,2012,2017,1,1,Persistence,Expanding,3,0
+New Zealand,2013,2018,1,1,Persistence,Expanding,3,0
+New Zealand,2014,2019,1,1,Persistence,Expanding,3,0
+New Zealand,2015,2020,1,1,Persistence,Expanding,3,0
+North Macedonia,2011,2016,1,1,Persistence,Expanding,3,0
+North Macedonia,2012,2017,1,1,Persistence,Expanding,3,0
+North Macedonia,2013,2018,1,1,Persistence,Expanding,3,0
+North Macedonia,2014,2019,1,1,Persistence,Expanding,3,0
+North Macedonia,2015,2020,1,1,Persistence,Expanding,3,0
+Norway,2011,2016,1,1,Persistence,Expanding,3,0
+Norway,2012,2017,1,1,Persistence,Expanding,3,0
+Norway,2013,2018,1,1,Persistence,Expanding,3,0
+Norway,2014,2019,1,1,Persistence,Expanding,3,0
+Norway,2015,2020,1,1,Persistence,Expanding,3,0
+Pakistan,2011,2016,1,1,Persistence,Expanding,3,0
+Pakistan,2012,2017,0,0,Persistence,Expanding,3,0
+Pakistan,2013,2018,0,1,Persistence,Expanding,3,0
+Pakistan,2014,2019,0,1,Persistence,Expanding,3,0
+Pakistan,2015,2020,1,1,Persistence,Expanding,3,0
+Peru,2011,2016,1,1,Persistence,Expanding,3,0
+Peru,2012,2017,1,1,Persistence,Expanding,3,0
+Peru,2013,2018,1,1,Persistence,Expanding,3,0
+Peru,2014,2019,1,1,Persistence,Expanding,3,0
+Peru,2015,2020,1,1,Persistence,Expanding,3,0
+Philippines,2011,2016,1,1,Persistence,Expanding,3,0
+Philippines,2012,2017,1,1,Persistence,Expanding,3,0
+Philippines,2013,2018,1,1,Persistence,Expanding,3,0
+Philippines,2014,2019,1,1,Persistence,Expanding,3,0
+Philippines,2015,2020,1,1,Persistence,Expanding,3,0
+Poland,2011,2016,0,0,Persistence,Expanding,3,0
+Poland,2012,2017,0,0,Persistence,Expanding,3,0
+Poland,2013,2018,0,0,Persistence,Expanding,3,0
+Poland,2014,2019,0,0,Persistence,Expanding,3,0
+Poland,2015,2020,0,0,Persistence,Expanding,3,0
+Portugal,2011,2016,1,1,Persistence,Expanding,3,0
+Portugal,2012,2017,1,1,Persistence,Expanding,3,0
+Portugal,2013,2018,1,1,Persistence,Expanding,3,0
+Portugal,2014,2019,1,1,Persistence,Expanding,3,0
+Portugal,2015,2020,1,1,Persistence,Expanding,3,0
+Romania,2011,2016,1,1,Persistence,Expanding,3,0
+Romania,2012,2017,1,1,Persistence,Expanding,3,0
+Romania,2013,2018,1,1,Persistence,Expanding,3,0
+Romania,2014,2019,1,1,Persistence,Expanding,3,0
+Romania,2015,2020,1,1,Persistence,Expanding,3,0
+Russia,2011,2016,0,0,Persistence,Expanding,3,0
+Russia,2012,2017,0,0,Persistence,Expanding,3,0
+Russia,2013,2018,0,0,Persistence,Expanding,3,0
+Russia,2014,2019,0,0,Persistence,Expanding,3,0
+Russia,2015,2020,0,0,Persistence,Expanding,3,0
+Slovakia,2011,2016,1,1,Persistence,Expanding,3,0
+Slovakia,2012,2017,1,1,Persistence,Expanding,3,0
+Slovakia,2013,2018,0,1,Persistence,Expanding,3,0
+Slovakia,2014,2019,1,1,Persistence,Expanding,3,0
+Slovakia,2015,2020,0,1,Persistence,Expanding,3,0
+Slovenia,2011,2016,1,1,Persistence,Expanding,3,0
+Slovenia,2012,2017,1,1,Persistence,Expanding,3,0
+Slovenia,2013,2018,1,1,Persistence,Expanding,3,0
+Slovenia,2014,2019,1,1,Persistence,Expanding,3,0
+Slovenia,2015,2020,1,1,Persistence,Expanding,3,0
+South Africa,2011,2016,0,0,Persistence,Expanding,3,0
+South Africa,2012,2017,0,0,Persistence,Expanding,3,0
+South Africa,2013,2018,0,0,Persistence,Expanding,3,0
+South Africa,2014,2019,0,0,Persistence,Expanding,3,0
+South Africa,2015,2020,0,0,Persistence,Expanding,3,0
+South Korea,2011,2016,0,0,Persistence,Expanding,3,0
+South Korea,2012,2017,0,0,Persistence,Expanding,3,0
+South Korea,2013,2018,0,0,Persistence,Expanding,3,0
+South Korea,2014,2019,0,0,Persistence,Expanding,3,0
+South Korea,2015,2020,0,0,Persistence,Expanding,3,0
+Spain,2011,2016,1,1,Persistence,Expanding,3,0
+Spain,2012,2017,1,1,Persistence,Expanding,3,0
+Spain,2013,2018,1,1,Persistence,Expanding,3,0
+Spain,2014,2019,1,1,Persistence,Expanding,3,0
+Spain,2015,2020,1,1,Persistence,Expanding,3,0
+Sweden,2011,2016,1,1,Persistence,Expanding,3,0
+Sweden,2012,2017,1,1,Persistence,Expanding,3,0
+Sweden,2013,2018,1,1,Persistence,Expanding,3,0
+Sweden,2014,2019,1,1,Persistence,Expanding,3,0
+Sweden,2015,2020,1,1,Persistence,Expanding,3,0
+Switzerland,2011,2016,1,1,Persistence,Expanding,3,0
+Switzerland,2012,2017,1,1,Persistence,Expanding,3,0
+Switzerland,2013,2018,1,1,Persistence,Expanding,3,0
+Switzerland,2014,2019,1,1,Persistence,Expanding,3,0
+Switzerland,2015,2020,1,1,Persistence,Expanding,3,0
+Taiwan,2011,2016,0,0,Persistence,Expanding,3,0
+Taiwan,2012,2017,0,0,Persistence,Expanding,3,0
+Taiwan,2013,2018,0,0,Persistence,Expanding,3,0
+Taiwan,2014,2019,0,0,Persistence,Expanding,3,0
+Taiwan,2015,2020,0,0,Persistence,Expanding,3,0
+Thailand,2011,2016,0,0,Persistence,Expanding,3,0
+Thailand,2012,2017,0,0,Persistence,Expanding,3,0
+Thailand,2013,2018,0,0,Persistence,Expanding,3,0
+Thailand,2014,2019,0,0,Persistence,Expanding,3,0
+Thailand,2015,2020,0,0,Persistence,Expanding,3,0
+Trinidad and Tobago,2011,2016,0,0,Persistence,Expanding,3,0
+Trinidad and Tobago,2012,2017,0,0,Persistence,Expanding,3,0
+Trinidad and Tobago,2013,2018,0,0,Persistence,Expanding,3,0
+Trinidad and Tobago,2014,2019,0,0,Persistence,Expanding,3,0
+Trinidad and Tobago,2015,2020,0,0,Persistence,Expanding,3,0
+Turkey,2011,2016,1,1,Persistence,Expanding,3,0
+Turkey,2012,2017,1,1,Persistence,Expanding,3,0
+Turkey,2013,2018,1,1,Persistence,Expanding,3,0
+Turkey,2014,2019,1,1,Persistence,Expanding,3,0
+Turkey,2015,2020,1,1,Persistence,Expanding,3,0
+Ukraine,2011,2016,0,0,Persistence,Expanding,3,0
+Ukraine,2012,2017,0,0,Persistence,Expanding,3,0
+Ukraine,2013,2018,0,0,Persistence,Expanding,3,0
+Ukraine,2014,2019,0,0,Persistence,Expanding,3,0
+Ukraine,2015,2020,0,0,Persistence,Expanding,3,0
+United Kingdom,2011,2016,1,0,Persistence,Expanding,3,0
+United Kingdom,2012,2017,1,0,Persistence,Expanding,3,0
+United Kingdom,2013,2018,1,0,Persistence,Expanding,3,0
+United Kingdom,2014,2019,1,0,Persistence,Expanding,3,0
+United Kingdom,2015,2020,1,1,Persistence,Expanding,3,0
+United States,2011,2016,0,1,Persistence,Expanding,3,0
+United States,2012,2017,0,1,Persistence,Expanding,3,0
+United States,2013,2018,0,0,Persistence,Expanding,3,0
+United States,2014,2019,0,0,Persistence,Expanding,3,0
+United States,2015,2020,0,0,Persistence,Expanding,3,0
+Uzbekistan,2011,2016,0,0,Persistence,Expanding,3,0
+Uzbekistan,2012,2017,0,0,Persistence,Expanding,3,0
+Uzbekistan,2013,2018,0,0,Persistence,Expanding,3,0
+Uzbekistan,2014,2019,0,0,Persistence,Expanding,3,0
+Uzbekistan,2015,2020,0,0,Persistence,Expanding,3,0
+Venezuela,2011,2016,1,1,Persistence,Expanding,3,0
+Venezuela,2012,2017,1,1,Persistence,Expanding,3,0
+Venezuela,2013,2018,1,1,Persistence,Expanding,3,0
+Venezuela,2014,2019,1,1,Persistence,Expanding,3,0
+Venezuela,2015,2020,1,1,Persistence,Expanding,3,0
+Vietnam,2011,2016,1,1,Persistence,Expanding,3,0
+Vietnam,2012,2017,1,1,Persistence,Expanding,3,0
+Vietnam,2013,2018,1,1,Persistence,Expanding,3,0
+Vietnam,2014,2019,1,1,Persistence,Expanding,3,0
+Vietnam,2015,2020,1,1,Persistence,Expanding,3,0
+Algeria,2016,2021,0,0,Persistence,Expanding,4,0
+Algeria,2017,2022,0,0,Persistence,Expanding,4,0
+Argentina,2016,2021,0,1,Persistence,Expanding,4,0
+Argentina,2017,2022,1,1,Persistence,Expanding,4,0
+Australia,2016,2021,1,0,Persistence,Expanding,4,0
+Australia,2017,2022,1,0,Persistence,Expanding,4,0
+Austria,2016,2021,1,1,Persistence,Expanding,4,0
+Austria,2017,2022,1,1,Persistence,Expanding,4,0
+Azerbaijan,2016,2021,0,0,Persistence,Expanding,4,0
+Azerbaijan,2017,2022,0,0,Persistence,Expanding,4,0
+Bangladesh,2016,2021,0,0,Persistence,Expanding,4,0
+Bangladesh,2017,2022,0,0,Persistence,Expanding,4,0
+Belarus,2016,2021,0,0,Persistence,Expanding,4,0
+Belarus,2017,2022,0,0,Persistence,Expanding,4,0
+Belgium,2016,2021,0,0,Persistence,Expanding,4,0
+Belgium,2017,2022,0,0,Persistence,Expanding,4,0
+Brazil,2016,2021,1,1,Persistence,Expanding,4,0
+Brazil,2017,2022,1,1,Persistence,Expanding,4,0
+Bulgaria,2016,2021,1,0,Persistence,Expanding,4,0
+Bulgaria,2017,2022,0,0,Persistence,Expanding,4,0
+Canada,2016,2021,1,1,Persistence,Expanding,4,0
+Canada,2017,2022,1,1,Persistence,Expanding,4,0
+Chile,2016,2021,1,1,Persistence,Expanding,4,0
+Chile,2017,2022,1,1,Persistence,Expanding,4,0
+China,2016,2021,1,1,Persistence,Expanding,4,0
+China,2017,2022,1,1,Persistence,Expanding,4,0
+Colombia,2016,2021,1,1,Persistence,Expanding,4,0
+Colombia,2017,2022,1,1,Persistence,Expanding,4,0
+Croatia,2016,2021,1,1,Persistence,Expanding,4,0
+Croatia,2017,2022,1,1,Persistence,Expanding,4,0
+Czechia,2016,2021,0,0,Persistence,Expanding,4,0
+Czechia,2017,2022,0,0,Persistence,Expanding,4,0
+Denmark,2016,2021,1,1,Persistence,Expanding,4,0
+Denmark,2017,2022,1,1,Persistence,Expanding,4,0
+Ecuador,2016,2021,1,1,Persistence,Expanding,4,0
+Ecuador,2017,2022,1,1,Persistence,Expanding,4,0
+Egypt,2016,2021,0,0,Persistence,Expanding,4,0
+Egypt,2017,2022,0,0,Persistence,Expanding,4,0
+Estonia,2016,2021,1,0,Persistence,Expanding,4,0
+Estonia,2017,2022,1,0,Persistence,Expanding,4,0
+Finland,2016,2021,1,1,Persistence,Expanding,4,0
+Finland,2017,2022,1,1,Persistence,Expanding,4,0
+France,2016,2021,1,1,Persistence,Expanding,4,0
+France,2017,2022,1,1,Persistence,Expanding,4,0
+Germany,2016,2021,1,1,Persistence,Expanding,4,0
+Germany,2017,2022,1,1,Persistence,Expanding,4,0
+Greece,2016,2021,1,1,Persistence,Expanding,4,0
+Greece,2017,2022,1,1,Persistence,Expanding,4,0
+Hong Kong,2016,2021,0,0,Persistence,Expanding,4,0
+Hong Kong,2017,2022,0,0,Persistence,Expanding,4,0
+Hungary,2016,2021,0,0,Persistence,Expanding,4,0
+Hungary,2017,2022,0,0,Persistence,Expanding,4,0
+India,2016,2021,0,0,Persistence,Expanding,4,0
+India,2017,2022,0,0,Persistence,Expanding,4,0
+Indonesia,2016,2021,0,0,Persistence,Expanding,4,0
+Indonesia,2017,2022,0,0,Persistence,Expanding,4,0
+Iran,2016,2021,0,0,Persistence,Expanding,4,0
+Iran,2017,2022,0,0,Persistence,Expanding,4,0
+Ireland,2016,2021,1,1,Persistence,Expanding,4,0
+Ireland,2017,2022,1,1,Persistence,Expanding,4,0
+Israel,2016,2021,0,0,Persistence,Expanding,4,0
+Israel,2017,2022,0,0,Persistence,Expanding,4,0
+Italy,2016,2021,1,1,Persistence,Expanding,4,0
+Italy,2017,2022,1,1,Persistence,Expanding,4,0
+Japan,2016,2021,0,0,Persistence,Expanding,4,0
+Japan,2017,2022,0,0,Persistence,Expanding,4,0
+Kazakhstan,2016,2021,0,0,Persistence,Expanding,4,0
+Kazakhstan,2017,2022,0,0,Persistence,Expanding,4,0
+Latvia,2016,2021,1,1,Persistence,Expanding,4,0
+Latvia,2017,2022,1,1,Persistence,Expanding,4,0
+Lithuania,2016,2021,0,0,Persistence,Expanding,4,0
+Lithuania,2017,2022,0,1,Persistence,Expanding,4,0
+Luxembourg,2016,2021,0,0,Persistence,Expanding,4,0
+Luxembourg,2017,2022,0,0,Persistence,Expanding,4,0
+Malaysia,2016,2021,0,0,Persistence,Expanding,4,0
+Malaysia,2017,2022,0,0,Persistence,Expanding,4,0
+Mexico,2016,2021,0,0,Persistence,Expanding,4,0
+Mexico,2017,2022,0,0,Persistence,Expanding,4,0
+Morocco,2016,2021,0,0,Persistence,Expanding,4,0
+Morocco,2017,2022,0,0,Persistence,Expanding,4,0
+Netherlands,2016,2021,0,0,Persistence,Expanding,4,0
+Netherlands,2017,2022,1,0,Persistence,Expanding,4,0
+New Zealand,2016,2021,1,1,Persistence,Expanding,4,0
+New Zealand,2017,2022,1,1,Persistence,Expanding,4,0
+North Macedonia,2016,2021,1,1,Persistence,Expanding,4,0
+North Macedonia,2017,2022,1,1,Persistence,Expanding,4,0
+Norway,2016,2021,1,1,Persistence,Expanding,4,0
+Norway,2017,2022,1,1,Persistence,Expanding,4,0
+Pakistan,2016,2021,0,1,Persistence,Expanding,4,0
+Pakistan,2017,2022,0,0,Persistence,Expanding,4,0
+Peru,2016,2021,1,1,Persistence,Expanding,4,0
+Peru,2017,2022,1,1,Persistence,Expanding,4,0
+Philippines,2016,2021,1,1,Persistence,Expanding,4,0
+Philippines,2017,2022,0,1,Persistence,Expanding,4,0
+Poland,2016,2021,0,0,Persistence,Expanding,4,0
+Poland,2017,2022,0,0,Persistence,Expanding,4,0
+Portugal,2016,2021,1,1,Persistence,Expanding,4,0
+Portugal,2017,2022,1,1,Persistence,Expanding,4,0
+Romania,2016,2021,1,1,Persistence,Expanding,4,0
+Romania,2017,2022,1,1,Persistence,Expanding,4,0
+Russia,2016,2021,0,0,Persistence,Expanding,4,0
+Russia,2017,2022,0,0,Persistence,Expanding,4,0
+Slovakia,2016,2021,0,1,Persistence,Expanding,4,0
+Slovakia,2017,2022,0,1,Persistence,Expanding,4,0
+Slovenia,2016,2021,1,1,Persistence,Expanding,4,0
+Slovenia,2017,2022,1,1,Persistence,Expanding,4,0
+South Africa,2016,2021,0,0,Persistence,Expanding,4,0
+South Africa,2017,2022,0,0,Persistence,Expanding,4,0
+South Korea,2016,2021,0,0,Persistence,Expanding,4,0
+South Korea,2017,2022,0,0,Persistence,Expanding,4,0
+Spain,2016,2021,1,1,Persistence,Expanding,4,0
+Spain,2017,2022,1,1,Persistence,Expanding,4,0
+Sweden,2016,2021,1,1,Persistence,Expanding,4,0
+Sweden,2017,2022,1,1,Persistence,Expanding,4,0
+Switzerland,2016,2021,1,1,Persistence,Expanding,4,0
+Switzerland,2017,2022,1,1,Persistence,Expanding,4,0
+Taiwan,2016,2021,0,0,Persistence,Expanding,4,0
+Taiwan,2017,2022,0,0,Persistence,Expanding,4,0
+Thailand,2016,2021,0,0,Persistence,Expanding,4,0
+Thailand,2017,2022,0,0,Persistence,Expanding,4,0
+Trinidad and Tobago,2016,2021,0,0,Persistence,Expanding,4,0
+Trinidad and Tobago,2017,2022,0,0,Persistence,Expanding,4,0
+Turkey,2016,2021,1,1,Persistence,Expanding,4,0
+Turkey,2017,2022,1,1,Persistence,Expanding,4,0
+Ukraine,2016,2021,0,0,Persistence,Expanding,4,0
+Ukraine,2017,2022,0,0,Persistence,Expanding,4,0
+United Kingdom,2016,2021,1,1,Persistence,Expanding,4,0
+United Kingdom,2017,2022,1,1,Persistence,Expanding,4,0
+United States,2016,2021,0,0,Persistence,Expanding,4,0
+United States,2017,2022,0,0,Persistence,Expanding,4,0
+Uzbekistan,2016,2021,0,0,Persistence,Expanding,4,0
+Uzbekistan,2017,2022,0,0,Persistence,Expanding,4,0
+Venezuela,2016,2021,1,1,Persistence,Expanding,4,0
+Venezuela,2017,2022,1,1,Persistence,Expanding,4,0
+Vietnam,2016,2021,1,1,Persistence,Expanding,4,0
+Vietnam,2017,2022,1,1,Persistence,Expanding,4,0
+Algeria,2000,2005,0,0,Persistence,Rolling,1,0
+Algeria,2001,2006,0,0,Persistence,Rolling,1,0
+Algeria,2002,2007,0,0,Persistence,Rolling,1,0
+Algeria,2003,2008,0,0,Persistence,Rolling,1,0
+Algeria,2004,2009,0,0,Persistence,Rolling,1,0
+Argentina,2000,2005,1,1,Persistence,Rolling,1,0
+Argentina,2001,2006,1,1,Persistence,Rolling,1,0
+Argentina,2002,2007,1,1,Persistence,Rolling,1,0
+Argentina,2003,2008,1,1,Persistence,Rolling,1,0
+Argentina,2004,2009,1,1,Persistence,Rolling,1,0
+Australia,2000,2005,0,0,Persistence,Rolling,1,0
+Australia,2001,2006,0,0,Persistence,Rolling,1,0
+Australia,2002,2007,0,0,Persistence,Rolling,1,0
+Australia,2003,2008,0,0,Persistence,Rolling,1,0
+Australia,2004,2009,0,0,Persistence,Rolling,1,0
+Austria,2000,2005,1,1,Persistence,Rolling,1,0
+Austria,2001,2006,1,1,Persistence,Rolling,1,0
+Austria,2002,2007,1,1,Persistence,Rolling,1,0
+Austria,2003,2008,1,1,Persistence,Rolling,1,0
+Austria,2004,2009,1,1,Persistence,Rolling,1,0
+Azerbaijan,2000,2005,0,0,Persistence,Rolling,1,0
+Azerbaijan,2001,2006,0,0,Persistence,Rolling,1,0
+Azerbaijan,2002,2007,0,0,Persistence,Rolling,1,0
+Azerbaijan,2003,2008,0,0,Persistence,Rolling,1,0
+Azerbaijan,2004,2009,0,0,Persistence,Rolling,1,0
+Bangladesh,2000,2005,0,0,Persistence,Rolling,1,0
+Bangladesh,2001,2006,0,0,Persistence,Rolling,1,0
+Bangladesh,2002,2007,0,0,Persistence,Rolling,1,0
+Bangladesh,2003,2008,0,0,Persistence,Rolling,1,0
+Bangladesh,2004,2009,0,0,Persistence,Rolling,1,0
+Belarus,2000,2005,0,0,Persistence,Rolling,1,0
+Belarus,2001,2006,0,0,Persistence,Rolling,1,0
+Belarus,2002,2007,0,0,Persistence,Rolling,1,0
+Belarus,2003,2008,0,0,Persistence,Rolling,1,0
+Belarus,2004,2009,0,0,Persistence,Rolling,1,0
+Belgium,2000,2005,0,0,Persistence,Rolling,1,0
+Belgium,2001,2006,0,0,Persistence,Rolling,1,0
+Belgium,2002,2007,0,0,Persistence,Rolling,1,0
+Belgium,2003,2008,0,0,Persistence,Rolling,1,0
+Belgium,2004,2009,0,0,Persistence,Rolling,1,0
+Brazil,2000,2005,1,1,Persistence,Rolling,1,0
+Brazil,2001,2006,1,1,Persistence,Rolling,1,0
+Brazil,2002,2007,1,1,Persistence,Rolling,1,0
+Brazil,2003,2008,1,1,Persistence,Rolling,1,0
+Brazil,2004,2009,1,1,Persistence,Rolling,1,0
+Bulgaria,2000,2005,0,0,Persistence,Rolling,1,0
+Bulgaria,2001,2006,0,0,Persistence,Rolling,1,0
+Bulgaria,2002,2007,0,0,Persistence,Rolling,1,0
+Bulgaria,2003,2008,0,0,Persistence,Rolling,1,0
+Bulgaria,2004,2009,0,0,Persistence,Rolling,1,0
+Canada,2000,2005,1,1,Persistence,Rolling,1,0
+Canada,2001,2006,1,1,Persistence,Rolling,1,0
+Canada,2002,2007,1,1,Persistence,Rolling,1,0
+Canada,2003,2008,1,1,Persistence,Rolling,1,0
+Canada,2004,2009,1,1,Persistence,Rolling,1,0
+Chile,2000,2005,1,1,Persistence,Rolling,1,0
+Chile,2001,2006,1,1,Persistence,Rolling,1,0
+Chile,2002,2007,1,1,Persistence,Rolling,1,0
+Chile,2003,2008,1,1,Persistence,Rolling,1,0
+Chile,2004,2009,1,1,Persistence,Rolling,1,0
+China,2000,2005,1,0,Persistence,Rolling,1,0
+China,2001,2006,1,1,Persistence,Rolling,1,0
+China,2002,2007,0,1,Persistence,Rolling,1,0
+China,2003,2008,1,0,Persistence,Rolling,1,0
+China,2004,2009,1,1,Persistence,Rolling,1,0
+Colombia,2000,2005,1,1,Persistence,Rolling,1,0
+Colombia,2001,2006,1,1,Persistence,Rolling,1,0
+Colombia,2002,2007,1,1,Persistence,Rolling,1,0
+Colombia,2003,2008,1,1,Persistence,Rolling,1,0
+Colombia,2004,2009,1,1,Persistence,Rolling,1,0
+Croatia,2000,2005,1,1,Persistence,Rolling,1,0
+Croatia,2001,2006,1,1,Persistence,Rolling,1,0
+Croatia,2002,2007,1,1,Persistence,Rolling,1,0
+Croatia,2003,2008,1,1,Persistence,Rolling,1,0
+Croatia,2004,2009,1,1,Persistence,Rolling,1,0
+Czechia,2000,2005,0,0,Persistence,Rolling,1,0
+Czechia,2001,2006,0,0,Persistence,Rolling,1,0
+Czechia,2002,2007,0,0,Persistence,Rolling,1,0
+Czechia,2003,2008,0,0,Persistence,Rolling,1,0
+Czechia,2004,2009,0,0,Persistence,Rolling,1,0
+Denmark,2000,2005,1,1,Persistence,Rolling,1,0
+Denmark,2001,2006,1,1,Persistence,Rolling,1,0
+Denmark,2002,2007,1,1,Persistence,Rolling,1,0
+Denmark,2003,2008,1,1,Persistence,Rolling,1,0
+Denmark,2004,2009,1,1,Persistence,Rolling,1,0
+Ecuador,2000,2005,1,1,Persistence,Rolling,1,0
+Ecuador,2001,2006,1,1,Persistence,Rolling,1,0
+Ecuador,2002,2007,1,1,Persistence,Rolling,1,0
+Ecuador,2003,2008,1,1,Persistence,Rolling,1,0
+Ecuador,2004,2009,1,1,Persistence,Rolling,1,0
+Egypt,2000,2005,1,1,Persistence,Rolling,1,0
+Egypt,2001,2006,0,1,Persistence,Rolling,1,0
+Egypt,2002,2007,0,1,Persistence,Rolling,1,0
+Egypt,2003,2008,0,1,Persistence,Rolling,1,0
+Egypt,2004,2009,0,1,Persistence,Rolling,1,0
+Estonia,2000,2005,0,0,Persistence,Rolling,1,0
+Estonia,2001,2006,0,0,Persistence,Rolling,1,0
+Estonia,2002,2007,0,0,Persistence,Rolling,1,0
+Estonia,2003,2008,0,0,Persistence,Rolling,1,0
+Estonia,2004,2009,0,0,Persistence,Rolling,1,0
+Finland,2000,2005,1,1,Persistence,Rolling,1,0
+Finland,2001,2006,1,1,Persistence,Rolling,1,0
+Finland,2002,2007,1,1,Persistence,Rolling,1,0
+Finland,2003,2008,1,1,Persistence,Rolling,1,0
+Finland,2004,2009,1,1,Persistence,Rolling,1,0
+France,2000,2005,1,1,Persistence,Rolling,1,0
+France,2001,2006,1,1,Persistence,Rolling,1,0
+France,2002,2007,1,1,Persistence,Rolling,1,0
+France,2003,2008,1,1,Persistence,Rolling,1,0
+France,2004,2009,1,1,Persistence,Rolling,1,0
+Germany,2000,2005,0,0,Persistence,Rolling,1,0
+Germany,2001,2006,1,0,Persistence,Rolling,1,0
+Germany,2002,2007,1,0,Persistence,Rolling,1,0
+Germany,2003,2008,1,0,Persistence,Rolling,1,0
+Germany,2004,2009,1,0,Persistence,Rolling,1,0
+Greece,2000,2005,0,0,Persistence,Rolling,1,0
+Greece,2001,2006,0,0,Persistence,Rolling,1,0
+Greece,2002,2007,0,0,Persistence,Rolling,1,0
+Greece,2003,2008,0,0,Persistence,Rolling,1,0
+Greece,2004,2009,0,0,Persistence,Rolling,1,0
+Hungary,2000,2005,0,0,Persistence,Rolling,1,0
+Hungary,2001,2006,0,0,Persistence,Rolling,1,0
+Hungary,2002,2007,0,0,Persistence,Rolling,1,0
+Hungary,2003,2008,0,0,Persistence,Rolling,1,0
+Hungary,2004,2009,0,0,Persistence,Rolling,1,0
+India,2000,2005,1,1,Persistence,Rolling,1,0
+India,2001,2006,1,0,Persistence,Rolling,1,0
+India,2002,2007,1,0,Persistence,Rolling,1,0
+India,2003,2008,1,1,Persistence,Rolling,1,0
+India,2004,2009,1,1,Persistence,Rolling,1,0
+Indonesia,2000,2005,0,0,Persistence,Rolling,1,0
+Indonesia,2001,2006,0,0,Persistence,Rolling,1,0
+Indonesia,2002,2007,0,0,Persistence,Rolling,1,0
+Indonesia,2003,2008,0,0,Persistence,Rolling,1,0
+Indonesia,2004,2009,0,0,Persistence,Rolling,1,0
+Iran,2000,2005,0,0,Persistence,Rolling,1,0
+Iran,2001,2006,0,0,Persistence,Rolling,1,0
+Iran,2002,2007,0,0,Persistence,Rolling,1,0
+Iran,2003,2008,0,0,Persistence,Rolling,1,0
+Iran,2004,2009,0,0,Persistence,Rolling,1,0
+Ireland,2000,2005,0,0,Persistence,Rolling,1,0
+Ireland,2001,2006,0,0,Persistence,Rolling,1,0
+Ireland,2002,2007,0,0,Persistence,Rolling,1,0
+Ireland,2003,2008,0,0,Persistence,Rolling,1,0
+Ireland,2004,2009,1,0,Persistence,Rolling,1,0
+Israel,2000,2005,0,0,Persistence,Rolling,1,0
+Israel,2001,2006,0,0,Persistence,Rolling,1,0
+Israel,2002,2007,0,0,Persistence,Rolling,1,0
+Israel,2003,2008,0,0,Persistence,Rolling,1,0
+Israel,2004,2009,0,0,Persistence,Rolling,1,0
+Italy,2000,2005,1,1,Persistence,Rolling,1,0
+Italy,2001,2006,1,1,Persistence,Rolling,1,0
+Italy,2002,2007,1,1,Persistence,Rolling,1,0
+Italy,2003,2008,1,1,Persistence,Rolling,1,0
+Italy,2004,2009,1,1,Persistence,Rolling,1,0
+Japan,2000,2005,0,0,Persistence,Rolling,1,0
+Japan,2001,2006,0,0,Persistence,Rolling,1,0
+Japan,2002,2007,0,0,Persistence,Rolling,1,0
+Japan,2003,2008,0,1,Persistence,Rolling,1,0
+Japan,2004,2009,0,0,Persistence,Rolling,1,0
+Kazakhstan,2000,2005,0,0,Persistence,Rolling,1,0
+Kazakhstan,2001,2006,0,0,Persistence,Rolling,1,0
+Kazakhstan,2002,2007,0,1,Persistence,Rolling,1,0
+Kazakhstan,2003,2008,0,1,Persistence,Rolling,1,0
+Kazakhstan,2004,2009,0,0,Persistence,Rolling,1,0
+Latvia,2000,2005,1,1,Persistence,Rolling,1,0
+Latvia,2001,2006,1,1,Persistence,Rolling,1,0
+Latvia,2002,2007,1,1,Persistence,Rolling,1,0
+Latvia,2003,2008,1,1,Persistence,Rolling,1,0
+Latvia,2004,2009,1,1,Persistence,Rolling,1,0
+Lithuania,2000,2005,0,0,Persistence,Rolling,1,0
+Lithuania,2001,2006,0,0,Persistence,Rolling,1,0
+Lithuania,2002,2007,0,0,Persistence,Rolling,1,0
+Lithuania,2003,2008,0,0,Persistence,Rolling,1,0
+Lithuania,2004,2009,0,0,Persistence,Rolling,1,0
+Luxembourg,2000,2005,0,0,Persistence,Rolling,1,0
+Luxembourg,2001,2006,0,0,Persistence,Rolling,1,0
+Luxembourg,2002,2007,0,0,Persistence,Rolling,1,0
+Luxembourg,2003,2008,0,0,Persistence,Rolling,1,0
+Luxembourg,2004,2009,0,0,Persistence,Rolling,1,0
+Malaysia,2000,2005,0,0,Persistence,Rolling,1,0
+Malaysia,2001,2006,0,0,Persistence,Rolling,1,0
+Malaysia,2002,2007,0,0,Persistence,Rolling,1,0
+Malaysia,2003,2008,0,0,Persistence,Rolling,1,0
+Malaysia,2004,2009,0,0,Persistence,Rolling,1,0
+Mexico,2000,2005,0,1,Persistence,Rolling,1,0
+Mexico,2001,2006,0,1,Persistence,Rolling,1,0
+Mexico,2002,2007,0,0,Persistence,Rolling,1,0
+Mexico,2003,2008,1,0,Persistence,Rolling,1,0
+Mexico,2004,2009,0,0,Persistence,Rolling,1,0
+Morocco,2000,2005,0,0,Persistence,Rolling,1,0
+Morocco,2001,2006,0,0,Persistence,Rolling,1,0
+Morocco,2002,2007,0,0,Persistence,Rolling,1,0
+Morocco,2003,2008,0,0,Persistence,Rolling,1,0
+Morocco,2004,2009,0,0,Persistence,Rolling,1,0
+Netherlands,2000,2005,0,0,Persistence,Rolling,1,0
+Netherlands,2001,2006,0,0,Persistence,Rolling,1,0
+Netherlands,2002,2007,0,0,Persistence,Rolling,1,0
+Netherlands,2003,2008,0,0,Persistence,Rolling,1,0
+Netherlands,2004,2009,0,0,Persistence,Rolling,1,0
+New Zealand,2000,2005,1,1,Persistence,Rolling,1,0
+New Zealand,2001,2006,1,1,Persistence,Rolling,1,0
+New Zealand,2002,2007,1,1,Persistence,Rolling,1,0
+New Zealand,2003,2008,1,1,Persistence,Rolling,1,0
+New Zealand,2004,2009,1,1,Persistence,Rolling,1,0
+North Macedonia,2000,2005,1,1,Persistence,Rolling,1,0
+North Macedonia,2001,2006,1,1,Persistence,Rolling,1,0
+North Macedonia,2002,2007,1,1,Persistence,Rolling,1,0
+North Macedonia,2003,2008,1,1,Persistence,Rolling,1,0
+North Macedonia,2004,2009,1,1,Persistence,Rolling,1,0
+Norway,2000,2005,1,1,Persistence,Rolling,1,0
+Norway,2001,2006,1,1,Persistence,Rolling,1,0
+Norway,2002,2007,1,1,Persistence,Rolling,1,0
+Norway,2003,2008,1,1,Persistence,Rolling,1,0
+Norway,2004,2009,1,1,Persistence,Rolling,1,0
+Pakistan,2000,2005,1,1,Persistence,Rolling,1,0
+Pakistan,2001,2006,1,1,Persistence,Rolling,1,0
+Pakistan,2002,2007,1,1,Persistence,Rolling,1,0
+Pakistan,2003,2008,1,1,Persistence,Rolling,1,0
+Pakistan,2004,2009,1,1,Persistence,Rolling,1,0
+Peru,2000,2005,1,1,Persistence,Rolling,1,0
+Peru,2001,2006,1,1,Persistence,Rolling,1,0
+Peru,2002,2007,1,1,Persistence,Rolling,1,0
+Peru,2003,2008,1,1,Persistence,Rolling,1,0
+Peru,2004,2009,1,1,Persistence,Rolling,1,0
+Philippines,2000,2005,1,1,Persistence,Rolling,1,0
+Philippines,2001,2006,1,1,Persistence,Rolling,1,0
+Philippines,2002,2007,1,1,Persistence,Rolling,1,0
+Philippines,2003,2008,1,1,Persistence,Rolling,1,0
+Philippines,2004,2009,1,1,Persistence,Rolling,1,0
+Poland,2000,2005,0,0,Persistence,Rolling,1,0
+Poland,2001,2006,0,0,Persistence,Rolling,1,0
+Poland,2002,2007,0,0,Persistence,Rolling,1,0
+Poland,2003,2008,0,0,Persistence,Rolling,1,0
+Poland,2004,2009,0,0,Persistence,Rolling,1,0
+Portugal,2000,2005,1,1,Persistence,Rolling,1,0
+Portugal,2001,2006,1,1,Persistence,Rolling,1,0
+Portugal,2002,2007,1,1,Persistence,Rolling,1,0
+Portugal,2003,2008,1,1,Persistence,Rolling,1,0
+Portugal,2004,2009,1,1,Persistence,Rolling,1,0
+Romania,2000,2005,1,1,Persistence,Rolling,1,0
+Romania,2001,2006,1,1,Persistence,Rolling,1,0
+Romania,2002,2007,1,1,Persistence,Rolling,1,0
+Romania,2003,2008,1,1,Persistence,Rolling,1,0
+Romania,2004,2009,1,1,Persistence,Rolling,1,0
+Russia,2000,2005,1,1,Persistence,Rolling,1,0
+Russia,2001,2006,1,1,Persistence,Rolling,1,0
+Russia,2002,2007,1,1,Persistence,Rolling,1,0
+Russia,2003,2008,0,1,Persistence,Rolling,1,0
+Russia,2004,2009,0,1,Persistence,Rolling,1,0
+Slovakia,2000,2005,1,1,Persistence,Rolling,1,0
+Slovakia,2001,2006,1,1,Persistence,Rolling,1,0
+Slovakia,2002,2007,1,1,Persistence,Rolling,1,0
+Slovakia,2003,2008,1,0,Persistence,Rolling,1,0
+Slovakia,2004,2009,1,1,Persistence,Rolling,1,0
+Slovenia,2000,2005,1,1,Persistence,Rolling,1,0
+Slovenia,2001,2006,1,1,Persistence,Rolling,1,0
+Slovenia,2002,2007,1,1,Persistence,Rolling,1,0
+Slovenia,2003,2008,1,1,Persistence,Rolling,1,0
+Slovenia,2004,2009,1,1,Persistence,Rolling,1,0
+South Africa,2000,2005,0,0,Persistence,Rolling,1,0
+South Africa,2001,2006,0,0,Persistence,Rolling,1,0
+South Africa,2002,2007,0,0,Persistence,Rolling,1,0
+South Africa,2003,2008,0,0,Persistence,Rolling,1,0
+South Africa,2004,2009,0,0,Persistence,Rolling,1,0
+South Korea,2000,2005,0,0,Persistence,Rolling,1,0
+South Korea,2001,2006,0,0,Persistence,Rolling,1,0
+South Korea,2002,2007,0,0,Persistence,Rolling,1,0
+South Korea,2003,2008,0,0,Persistence,Rolling,1,0
+South Korea,2004,2009,0,0,Persistence,Rolling,1,0
+Spain,2000,2005,1,1,Persistence,Rolling,1,0
+Spain,2001,2006,1,1,Persistence,Rolling,1,0
+Spain,2002,2007,1,1,Persistence,Rolling,1,0
+Spain,2003,2008,1,1,Persistence,Rolling,1,0
+Spain,2004,2009,1,1,Persistence,Rolling,1,0
+Sweden,2000,2005,1,1,Persistence,Rolling,1,0
+Sweden,2001,2006,1,1,Persistence,Rolling,1,0
+Sweden,2002,2007,1,1,Persistence,Rolling,1,0
+Sweden,2003,2008,1,1,Persistence,Rolling,1,0
+Sweden,2004,2009,1,1,Persistence,Rolling,1,0
+Switzerland,2000,2005,1,1,Persistence,Rolling,1,0
+Switzerland,2001,2006,1,1,Persistence,Rolling,1,0
+Switzerland,2002,2007,1,1,Persistence,Rolling,1,0
+Switzerland,2003,2008,1,1,Persistence,Rolling,1,0
+Switzerland,2004,2009,1,1,Persistence,Rolling,1,0
+Taiwan,2000,2005,0,0,Persistence,Rolling,1,0
+Taiwan,2001,2006,0,0,Persistence,Rolling,1,0
+Taiwan,2002,2007,0,0,Persistence,Rolling,1,0
+Taiwan,2003,2008,0,0,Persistence,Rolling,1,0
+Taiwan,2004,2009,0,0,Persistence,Rolling,1,0
+Thailand,2000,2005,0,0,Persistence,Rolling,1,0
+Thailand,2001,2006,0,0,Persistence,Rolling,1,0
+Thailand,2002,2007,0,0,Persistence,Rolling,1,0
+Thailand,2003,2008,0,0,Persistence,Rolling,1,0
+Thailand,2004,2009,0,0,Persistence,Rolling,1,0
+Turkey,2000,2005,1,1,Persistence,Rolling,1,0
+Turkey,2001,2006,1,1,Persistence,Rolling,1,0
+Turkey,2002,2007,1,1,Persistence,Rolling,1,0
+Turkey,2003,2008,1,1,Persistence,Rolling,1,0
+Turkey,2004,2009,1,1,Persistence,Rolling,1,0
+Ukraine,2000,2005,0,0,Persistence,Rolling,1,0
+Ukraine,2001,2006,0,0,Persistence,Rolling,1,0
+Ukraine,2002,2007,0,0,Persistence,Rolling,1,0
+Ukraine,2003,2008,0,0,Persistence,Rolling,1,0
+Ukraine,2004,2009,0,0,Persistence,Rolling,1,0
+United Kingdom,2000,2005,0,0,Persistence,Rolling,1,0
+United Kingdom,2001,2006,0,0,Persistence,Rolling,1,0
+United Kingdom,2002,2007,0,0,Persistence,Rolling,1,0
+United Kingdom,2003,2008,0,0,Persistence,Rolling,1,0
+United Kingdom,2004,2009,0,0,Persistence,Rolling,1,0
+United States,2000,2005,0,0,Persistence,Rolling,1,0
+United States,2001,2006,0,0,Persistence,Rolling,1,0
+United States,2002,2007,0,0,Persistence,Rolling,1,0
+United States,2003,2008,0,0,Persistence,Rolling,1,0
+United States,2004,2009,0,0,Persistence,Rolling,1,0
+Uzbekistan,2000,2005,0,0,Persistence,Rolling,1,0
+Uzbekistan,2001,2006,0,0,Persistence,Rolling,1,0
+Uzbekistan,2002,2007,0,0,Persistence,Rolling,1,0
+Uzbekistan,2003,2008,0,0,Persistence,Rolling,1,0
+Uzbekistan,2004,2009,0,0,Persistence,Rolling,1,0
+Venezuela,2000,2005,1,1,Persistence,Rolling,1,0
+Venezuela,2001,2006,1,1,Persistence,Rolling,1,0
+Venezuela,2002,2007,1,1,Persistence,Rolling,1,0
+Venezuela,2003,2008,1,1,Persistence,Rolling,1,0
+Venezuela,2004,2009,1,1,Persistence,Rolling,1,0
+Vietnam,2000,2005,1,1,Persistence,Rolling,1,0
+Vietnam,2001,2006,1,1,Persistence,Rolling,1,0
+Vietnam,2002,2007,1,1,Persistence,Rolling,1,0
+Vietnam,2003,2008,1,1,Persistence,Rolling,1,0
+Vietnam,2004,2009,1,1,Persistence,Rolling,1,0
+Algeria,2005,2010,0,0,Persistence,Rolling,2,0
+Algeria,2006,2011,0,0,Persistence,Rolling,2,0
+Algeria,2007,2012,0,0,Persistence,Rolling,2,0
+Algeria,2008,2013,0,0,Persistence,Rolling,2,0
+Algeria,2009,2014,0,0,Persistence,Rolling,2,0
+Argentina,2005,2010,1,1,Persistence,Rolling,2,0
+Argentina,2006,2011,1,1,Persistence,Rolling,2,0
+Argentina,2007,2012,1,1,Persistence,Rolling,2,0
+Argentina,2008,2013,1,1,Persistence,Rolling,2,0
+Argentina,2009,2014,1,1,Persistence,Rolling,2,0
+Australia,2005,2010,0,0,Persistence,Rolling,2,0
+Australia,2006,2011,0,0,Persistence,Rolling,2,0
+Australia,2007,2012,0,0,Persistence,Rolling,2,0
+Australia,2008,2013,0,0,Persistence,Rolling,2,0
+Australia,2009,2014,0,0,Persistence,Rolling,2,0
+Austria,2005,2010,1,1,Persistence,Rolling,2,0
+Austria,2006,2011,1,1,Persistence,Rolling,2,0
+Austria,2007,2012,1,1,Persistence,Rolling,2,0
+Austria,2008,2013,1,1,Persistence,Rolling,2,0
+Austria,2009,2014,1,1,Persistence,Rolling,2,0
+Azerbaijan,2005,2010,1,0,Persistence,Rolling,2,0
+Azerbaijan,2006,2011,0,0,Persistence,Rolling,2,0
+Azerbaijan,2007,2012,0,0,Persistence,Rolling,2,0
+Azerbaijan,2008,2013,0,0,Persistence,Rolling,2,0
+Azerbaijan,2009,2014,0,0,Persistence,Rolling,2,0
+Bangladesh,2005,2010,0,0,Persistence,Rolling,2,0
+Bangladesh,2006,2011,0,0,Persistence,Rolling,2,0
+Bangladesh,2007,2012,0,0,Persistence,Rolling,2,0
+Bangladesh,2008,2013,0,0,Persistence,Rolling,2,0
+Bangladesh,2009,2014,0,0,Persistence,Rolling,2,0
+Belarus,2005,2010,0,0,Persistence,Rolling,2,0
+Belarus,2006,2011,0,0,Persistence,Rolling,2,0
+Belarus,2007,2012,0,0,Persistence,Rolling,2,0
+Belarus,2008,2013,0,0,Persistence,Rolling,2,0
+Belarus,2009,2014,0,0,Persistence,Rolling,2,0
+Belgium,2005,2010,0,0,Persistence,Rolling,2,0
+Belgium,2006,2011,0,0,Persistence,Rolling,2,0
+Belgium,2007,2012,0,0,Persistence,Rolling,2,0
+Belgium,2008,2013,0,0,Persistence,Rolling,2,0
+Belgium,2009,2014,0,0,Persistence,Rolling,2,0
+Brazil,2005,2010,1,1,Persistence,Rolling,2,0
+Brazil,2006,2011,1,1,Persistence,Rolling,2,0
+Brazil,2007,2012,1,1,Persistence,Rolling,2,0
+Brazil,2008,2013,1,1,Persistence,Rolling,2,0
+Brazil,2009,2014,1,1,Persistence,Rolling,2,0
+Bulgaria,2005,2010,1,0,Persistence,Rolling,2,0
+Bulgaria,2006,2011,0,0,Persistence,Rolling,2,0
+Bulgaria,2007,2012,1,0,Persistence,Rolling,2,0
+Bulgaria,2008,2013,1,0,Persistence,Rolling,2,0
+Bulgaria,2009,2014,1,0,Persistence,Rolling,2,0
+Canada,2005,2010,1,1,Persistence,Rolling,2,0
+Canada,2006,2011,1,1,Persistence,Rolling,2,0
+Canada,2007,2012,1,1,Persistence,Rolling,2,0
+Canada,2008,2013,1,1,Persistence,Rolling,2,0
+Canada,2009,2014,1,1,Persistence,Rolling,2,0
+Chile,2005,2010,1,1,Persistence,Rolling,2,0
+Chile,2006,2011,1,1,Persistence,Rolling,2,0
+Chile,2007,2012,1,1,Persistence,Rolling,2,0
+Chile,2008,2013,1,1,Persistence,Rolling,2,0
+Chile,2009,2014,1,1,Persistence,Rolling,2,0
+China,2005,2010,1,1,Persistence,Rolling,2,0
+China,2006,2011,1,1,Persistence,Rolling,2,0
+China,2007,2012,1,0,Persistence,Rolling,2,0
+China,2008,2013,1,1,Persistence,Rolling,2,0
+China,2009,2014,1,1,Persistence,Rolling,2,0
+Colombia,2005,2010,1,1,Persistence,Rolling,2,0
+Colombia,2006,2011,1,1,Persistence,Rolling,2,0
+Colombia,2007,2012,1,1,Persistence,Rolling,2,0
+Colombia,2008,2013,1,1,Persistence,Rolling,2,0
+Colombia,2009,2014,1,1,Persistence,Rolling,2,0
+Croatia,2005,2010,1,1,Persistence,Rolling,2,0
+Croatia,2006,2011,1,1,Persistence,Rolling,2,0
+Croatia,2007,2012,1,1,Persistence,Rolling,2,0
+Croatia,2008,2013,1,1,Persistence,Rolling,2,0
+Croatia,2009,2014,1,1,Persistence,Rolling,2,0
+Czechia,2005,2010,0,0,Persistence,Rolling,2,0
+Czechia,2006,2011,0,0,Persistence,Rolling,2,0
+Czechia,2007,2012,0,0,Persistence,Rolling,2,0
+Czechia,2008,2013,0,0,Persistence,Rolling,2,0
+Czechia,2009,2014,0,0,Persistence,Rolling,2,0
+Denmark,2005,2010,1,1,Persistence,Rolling,2,0
+Denmark,2006,2011,1,1,Persistence,Rolling,2,0
+Denmark,2007,2012,1,1,Persistence,Rolling,2,0
+Denmark,2008,2013,1,1,Persistence,Rolling,2,0
+Denmark,2009,2014,1,1,Persistence,Rolling,2,0
+Ecuador,2005,2010,1,1,Persistence,Rolling,2,0
+Ecuador,2006,2011,1,1,Persistence,Rolling,2,0
+Ecuador,2007,2012,1,1,Persistence,Rolling,2,0
+Ecuador,2008,2013,1,1,Persistence,Rolling,2,0
+Ecuador,2009,2014,1,1,Persistence,Rolling,2,0
+Egypt,2005,2010,0,1,Persistence,Rolling,2,0
+Egypt,2006,2011,0,0,Persistence,Rolling,2,0
+Egypt,2007,2012,0,0,Persistence,Rolling,2,0
+Egypt,2008,2013,0,0,Persistence,Rolling,2,0
+Egypt,2009,2014,0,0,Persistence,Rolling,2,0
+Estonia,2005,2010,0,0,Persistence,Rolling,2,0
+Estonia,2006,2011,0,0,Persistence,Rolling,2,0
+Estonia,2007,2012,0,0,Persistence,Rolling,2,0
+Estonia,2008,2013,0,0,Persistence,Rolling,2,0
+Estonia,2009,2014,0,0,Persistence,Rolling,2,0
+Finland,2005,2010,1,1,Persistence,Rolling,2,0
+Finland,2006,2011,1,1,Persistence,Rolling,2,0
+Finland,2007,2012,1,1,Persistence,Rolling,2,0
+Finland,2008,2013,1,1,Persistence,Rolling,2,0
+Finland,2009,2014,1,1,Persistence,Rolling,2,0
+France,2005,2010,1,1,Persistence,Rolling,2,0
+France,2006,2011,1,1,Persistence,Rolling,2,0
+France,2007,2012,1,1,Persistence,Rolling,2,0
+France,2008,2013,1,1,Persistence,Rolling,2,0
+France,2009,2014,1,1,Persistence,Rolling,2,0
+Germany,2005,2010,1,0,Persistence,Rolling,2,0
+Germany,2006,2011,1,1,Persistence,Rolling,2,0
+Germany,2007,2012,1,1,Persistence,Rolling,2,0
+Germany,2008,2013,1,1,Persistence,Rolling,2,0
+Germany,2009,2014,1,1,Persistence,Rolling,2,0
+Greece,2005,2010,1,0,Persistence,Rolling,2,0
+Greece,2006,2011,0,0,Persistence,Rolling,2,0
+Greece,2007,2012,1,0,Persistence,Rolling,2,0
+Greece,2008,2013,1,0,Persistence,Rolling,2,0
+Greece,2009,2014,1,0,Persistence,Rolling,2,0
+Hong Kong,2008,2013,0,0,Persistence,Rolling,2,0
+Hong Kong,2009,2014,0,0,Persistence,Rolling,2,0
+Hungary,2005,2010,0,0,Persistence,Rolling,2,0
+Hungary,2006,2011,0,0,Persistence,Rolling,2,0
+Hungary,2007,2012,0,0,Persistence,Rolling,2,0
+Hungary,2008,2013,0,0,Persistence,Rolling,2,0
+Hungary,2009,2014,0,0,Persistence,Rolling,2,0
+India,2005,2010,0,1,Persistence,Rolling,2,0
+India,2006,2011,1,1,Persistence,Rolling,2,0
+India,2007,2012,0,1,Persistence,Rolling,2,0
+India,2008,2013,0,1,Persistence,Rolling,2,0
+India,2009,2014,0,1,Persistence,Rolling,2,0
+Indonesia,2005,2010,0,0,Persistence,Rolling,2,0
+Indonesia,2006,2011,0,0,Persistence,Rolling,2,0
+Indonesia,2007,2012,0,0,Persistence,Rolling,2,0
+Indonesia,2008,2013,0,0,Persistence,Rolling,2,0
+Indonesia,2009,2014,0,0,Persistence,Rolling,2,0
+Iran,2005,2010,0,0,Persistence,Rolling,2,0
+Iran,2006,2011,0,0,Persistence,Rolling,2,0
+Iran,2007,2012,0,0,Persistence,Rolling,2,0
+Iran,2008,2013,0,0,Persistence,Rolling,2,0
+Iran,2009,2014,0,0,Persistence,Rolling,2,0
+Ireland,2005,2010,0,0,Persistence,Rolling,2,0
+Ireland,2006,2011,1,0,Persistence,Rolling,2,0
+Ireland,2007,2012,1,0,Persistence,Rolling,2,0
+Ireland,2008,2013,1,0,Persistence,Rolling,2,0
+Ireland,2009,2014,1,1,Persistence,Rolling,2,0
+Israel,2005,2010,0,0,Persistence,Rolling,2,0
+Israel,2006,2011,0,0,Persistence,Rolling,2,0
+Israel,2007,2012,0,0,Persistence,Rolling,2,0
+Israel,2008,2013,0,0,Persistence,Rolling,2,0
+Israel,2009,2014,0,0,Persistence,Rolling,2,0
+Italy,2005,2010,1,1,Persistence,Rolling,2,0
+Italy,2006,2011,1,1,Persistence,Rolling,2,0
+Italy,2007,2012,1,1,Persistence,Rolling,2,0
+Italy,2008,2013,1,1,Persistence,Rolling,2,0
+Italy,2009,2014,1,1,Persistence,Rolling,2,0
+Japan,2005,2010,0,0,Persistence,Rolling,2,0
+Japan,2006,2011,0,0,Persistence,Rolling,2,0
+Japan,2007,2012,0,0,Persistence,Rolling,2,0
+Japan,2008,2013,0,0,Persistence,Rolling,2,0
+Japan,2009,2014,0,0,Persistence,Rolling,2,0
+Kazakhstan,2005,2010,0,0,Persistence,Rolling,2,0
+Kazakhstan,2006,2011,0,0,Persistence,Rolling,2,0
+Kazakhstan,2007,2012,0,0,Persistence,Rolling,2,0
+Kazakhstan,2008,2013,0,0,Persistence,Rolling,2,0
+Kazakhstan,2009,2014,0,0,Persistence,Rolling,2,0
+Latvia,2005,2010,1,1,Persistence,Rolling,2,0
+Latvia,2006,2011,1,1,Persistence,Rolling,2,0
+Latvia,2007,2012,1,1,Persistence,Rolling,2,0
+Latvia,2008,2013,1,1,Persistence,Rolling,2,0
+Latvia,2009,2014,1,1,Persistence,Rolling,2,0
+Lithuania,2005,2010,0,0,Persistence,Rolling,2,0
+Lithuania,2006,2011,0,0,Persistence,Rolling,2,0
+Lithuania,2007,2012,0,0,Persistence,Rolling,2,0
+Lithuania,2008,2013,0,0,Persistence,Rolling,2,0
+Lithuania,2009,2014,0,0,Persistence,Rolling,2,0
+Luxembourg,2005,2010,0,0,Persistence,Rolling,2,0
+Luxembourg,2006,2011,0,0,Persistence,Rolling,2,0
+Luxembourg,2007,2012,0,0,Persistence,Rolling,2,0
+Luxembourg,2008,2013,0,0,Persistence,Rolling,2,0
+Luxembourg,2009,2014,0,0,Persistence,Rolling,2,0
+Malaysia,2005,2010,0,0,Persistence,Rolling,2,0
+Malaysia,2006,2011,0,0,Persistence,Rolling,2,0
+Malaysia,2007,2012,0,0,Persistence,Rolling,2,0
+Malaysia,2008,2013,0,0,Persistence,Rolling,2,0
+Malaysia,2009,2014,0,0,Persistence,Rolling,2,0
+Mexico,2005,2010,0,0,Persistence,Rolling,2,0
+Mexico,2006,2011,0,0,Persistence,Rolling,2,0
+Mexico,2007,2012,0,0,Persistence,Rolling,2,0
+Mexico,2008,2013,0,1,Persistence,Rolling,2,0
+Mexico,2009,2014,0,0,Persistence,Rolling,2,0
+Morocco,2005,2010,0,0,Persistence,Rolling,2,0
+Morocco,2006,2011,0,0,Persistence,Rolling,2,0
+Morocco,2007,2012,0,0,Persistence,Rolling,2,0
+Morocco,2008,2013,0,0,Persistence,Rolling,2,0
+Morocco,2009,2014,0,0,Persistence,Rolling,2,0
+Netherlands,2005,2010,0,0,Persistence,Rolling,2,0
+Netherlands,2006,2011,0,0,Persistence,Rolling,2,0
+Netherlands,2007,2012,0,0,Persistence,Rolling,2,0
+Netherlands,2008,2013,0,0,Persistence,Rolling,2,0
+Netherlands,2009,2014,0,0,Persistence,Rolling,2,0
+New Zealand,2005,2010,1,1,Persistence,Rolling,2,0
+New Zealand,2006,2011,1,1,Persistence,Rolling,2,0
+New Zealand,2007,2012,1,1,Persistence,Rolling,2,0
+New Zealand,2008,2013,1,1,Persistence,Rolling,2,0
+New Zealand,2009,2014,1,1,Persistence,Rolling,2,0
+North Macedonia,2005,2010,1,1,Persistence,Rolling,2,0
+North Macedonia,2006,2011,1,1,Persistence,Rolling,2,0
+North Macedonia,2007,2012,1,1,Persistence,Rolling,2,0
+North Macedonia,2008,2013,1,1,Persistence,Rolling,2,0
+North Macedonia,2009,2014,1,1,Persistence,Rolling,2,0
+Norway,2005,2010,1,1,Persistence,Rolling,2,0
+Norway,2006,2011,1,1,Persistence,Rolling,2,0
+Norway,2007,2012,1,1,Persistence,Rolling,2,0
+Norway,2008,2013,1,1,Persistence,Rolling,2,0
+Norway,2009,2014,1,1,Persistence,Rolling,2,0
+Pakistan,2005,2010,1,1,Persistence,Rolling,2,0
+Pakistan,2006,2011,1,1,Persistence,Rolling,2,0
+Pakistan,2007,2012,0,1,Persistence,Rolling,2,0
+Pakistan,2008,2013,1,1,Persistence,Rolling,2,0
+Pakistan,2009,2014,1,1,Persistence,Rolling,2,0
+Peru,2005,2010,1,1,Persistence,Rolling,2,0
+Peru,2006,2011,1,1,Persistence,Rolling,2,0
+Peru,2007,2012,1,1,Persistence,Rolling,2,0
+Peru,2008,2013,1,1,Persistence,Rolling,2,0
+Peru,2009,2014,1,1,Persistence,Rolling,2,0
+Philippines,2005,2010,1,1,Persistence,Rolling,2,0
+Philippines,2006,2011,1,1,Persistence,Rolling,2,0
+Philippines,2007,2012,1,1,Persistence,Rolling,2,0
+Philippines,2008,2013,1,1,Persistence,Rolling,2,0
+Philippines,2009,2014,1,1,Persistence,Rolling,2,0
+Poland,2005,2010,0,0,Persistence,Rolling,2,0
+Poland,2006,2011,0,0,Persistence,Rolling,2,0
+Poland,2007,2012,0,0,Persistence,Rolling,2,0
+Poland,2008,2013,0,0,Persistence,Rolling,2,0
+Poland,2009,2014,0,0,Persistence,Rolling,2,0
+Portugal,2005,2010,1,1,Persistence,Rolling,2,0
+Portugal,2006,2011,1,1,Persistence,Rolling,2,0
+Portugal,2007,2012,1,1,Persistence,Rolling,2,0
+Portugal,2008,2013,1,1,Persistence,Rolling,2,0
+Portugal,2009,2014,1,1,Persistence,Rolling,2,0
+Romania,2005,2010,1,1,Persistence,Rolling,2,0
+Romania,2006,2011,1,1,Persistence,Rolling,2,0
+Romania,2007,2012,1,1,Persistence,Rolling,2,0
+Romania,2008,2013,1,1,Persistence,Rolling,2,0
+Romania,2009,2014,1,1,Persistence,Rolling,2,0
+Russia,2005,2010,0,1,Persistence,Rolling,2,0
+Russia,2006,2011,0,1,Persistence,Rolling,2,0
+Russia,2007,2012,0,1,Persistence,Rolling,2,0
+Russia,2008,2013,0,0,Persistence,Rolling,2,0
+Russia,2009,2014,0,0,Persistence,Rolling,2,0
+Slovakia,2005,2010,1,1,Persistence,Rolling,2,0
+Slovakia,2006,2011,1,1,Persistence,Rolling,2,0
+Slovakia,2007,2012,1,1,Persistence,Rolling,2,0
+Slovakia,2008,2013,1,1,Persistence,Rolling,2,0
+Slovakia,2009,2014,1,1,Persistence,Rolling,2,0
+Slovenia,2005,2010,1,1,Persistence,Rolling,2,0
+Slovenia,2006,2011,1,1,Persistence,Rolling,2,0
+Slovenia,2007,2012,1,1,Persistence,Rolling,2,0
+Slovenia,2008,2013,1,1,Persistence,Rolling,2,0
+Slovenia,2009,2014,1,1,Persistence,Rolling,2,0
+South Africa,2005,2010,0,0,Persistence,Rolling,2,0
+South Africa,2006,2011,0,0,Persistence,Rolling,2,0
+South Africa,2007,2012,0,0,Persistence,Rolling,2,0
+South Africa,2008,2013,0,0,Persistence,Rolling,2,0
+South Africa,2009,2014,0,0,Persistence,Rolling,2,0
+South Korea,2005,2010,0,0,Persistence,Rolling,2,0
+South Korea,2006,2011,0,0,Persistence,Rolling,2,0
+South Korea,2007,2012,0,0,Persistence,Rolling,2,0
+South Korea,2008,2013,0,0,Persistence,Rolling,2,0
+South Korea,2009,2014,0,0,Persistence,Rolling,2,0
+Spain,2005,2010,1,1,Persistence,Rolling,2,0
+Spain,2006,2011,1,1,Persistence,Rolling,2,0
+Spain,2007,2012,1,1,Persistence,Rolling,2,0
+Spain,2008,2013,1,1,Persistence,Rolling,2,0
+Spain,2009,2014,1,1,Persistence,Rolling,2,0
+Sweden,2005,2010,1,1,Persistence,Rolling,2,0
+Sweden,2006,2011,1,1,Persistence,Rolling,2,0
+Sweden,2007,2012,1,1,Persistence,Rolling,2,0
+Sweden,2008,2013,1,1,Persistence,Rolling,2,0
+Sweden,2009,2014,1,1,Persistence,Rolling,2,0
+Switzerland,2005,2010,1,1,Persistence,Rolling,2,0
+Switzerland,2006,2011,1,1,Persistence,Rolling,2,0
+Switzerland,2007,2012,1,1,Persistence,Rolling,2,0
+Switzerland,2008,2013,1,1,Persistence,Rolling,2,0
+Switzerland,2009,2014,1,1,Persistence,Rolling,2,0
+Taiwan,2005,2010,0,0,Persistence,Rolling,2,0
+Taiwan,2006,2011,0,0,Persistence,Rolling,2,0
+Taiwan,2007,2012,0,0,Persistence,Rolling,2,0
+Taiwan,2008,2013,0,0,Persistence,Rolling,2,0
+Taiwan,2009,2014,0,0,Persistence,Rolling,2,0
+Thailand,2005,2010,0,0,Persistence,Rolling,2,0
+Thailand,2006,2011,0,0,Persistence,Rolling,2,0
+Thailand,2007,2012,0,0,Persistence,Rolling,2,0
+Thailand,2008,2013,0,0,Persistence,Rolling,2,0
+Thailand,2009,2014,0,0,Persistence,Rolling,2,0
+Turkey,2005,2010,1,1,Persistence,Rolling,2,0
+Turkey,2006,2011,1,1,Persistence,Rolling,2,0
+Turkey,2007,2012,1,1,Persistence,Rolling,2,0
+Turkey,2008,2013,1,1,Persistence,Rolling,2,0
+Turkey,2009,2014,1,1,Persistence,Rolling,2,0
+Ukraine,2005,2010,0,0,Persistence,Rolling,2,0
+Ukraine,2006,2011,0,0,Persistence,Rolling,2,0
+Ukraine,2007,2012,0,0,Persistence,Rolling,2,0
+Ukraine,2008,2013,0,0,Persistence,Rolling,2,0
+Ukraine,2009,2014,0,0,Persistence,Rolling,2,0
+United Kingdom,2005,2010,0,0,Persistence,Rolling,2,0
+United Kingdom,2006,2011,0,0,Persistence,Rolling,2,0
+United Kingdom,2007,2012,0,0,Persistence,Rolling,2,0
+United Kingdom,2008,2013,0,0,Persistence,Rolling,2,0
+United Kingdom,2009,2014,0,0,Persistence,Rolling,2,0
+United States,2005,2010,0,0,Persistence,Rolling,2,0
+United States,2006,2011,1,0,Persistence,Rolling,2,0
+United States,2007,2012,1,0,Persistence,Rolling,2,0
+United States,2008,2013,0,0,Persistence,Rolling,2,0
+United States,2009,2014,0,0,Persistence,Rolling,2,0
+Uzbekistan,2005,2010,0,0,Persistence,Rolling,2,0
+Uzbekistan,2006,2011,0,0,Persistence,Rolling,2,0
+Uzbekistan,2007,2012,0,0,Persistence,Rolling,2,0
+Uzbekistan,2008,2013,0,0,Persistence,Rolling,2,0
+Uzbekistan,2009,2014,0,0,Persistence,Rolling,2,0
+Venezuela,2005,2010,1,1,Persistence,Rolling,2,0
+Venezuela,2006,2011,1,1,Persistence,Rolling,2,0
+Venezuela,2007,2012,1,1,Persistence,Rolling,2,0
+Venezuela,2008,2013,1,1,Persistence,Rolling,2,0
+Venezuela,2009,2014,1,1,Persistence,Rolling,2,0
+Vietnam,2005,2010,1,1,Persistence,Rolling,2,0
+Vietnam,2006,2011,1,1,Persistence,Rolling,2,0
+Vietnam,2007,2012,1,1,Persistence,Rolling,2,0
+Vietnam,2008,2013,1,1,Persistence,Rolling,2,0
+Vietnam,2009,2014,1,1,Persistence,Rolling,2,0
+Algeria,2010,2015,0,0,Persistence,Rolling,3,0
+Algeria,2011,2016,0,0,Persistence,Rolling,3,0
+Algeria,2012,2017,0,0,Persistence,Rolling,3,0
+Algeria,2013,2018,0,0,Persistence,Rolling,3,0
+Algeria,2014,2019,0,0,Persistence,Rolling,3,0
+Argentina,2010,2015,1,1,Persistence,Rolling,3,0
+Argentina,2011,2016,1,1,Persistence,Rolling,3,0
+Argentina,2012,2017,1,1,Persistence,Rolling,3,0
+Argentina,2013,2018,1,1,Persistence,Rolling,3,0
+Argentina,2014,2019,1,1,Persistence,Rolling,3,0
+Australia,2010,2015,0,0,Persistence,Rolling,3,0
+Australia,2011,2016,0,0,Persistence,Rolling,3,0
+Australia,2012,2017,0,0,Persistence,Rolling,3,0
+Australia,2013,2018,0,0,Persistence,Rolling,3,0
+Australia,2014,2019,0,0,Persistence,Rolling,3,0
+Austria,2010,2015,1,1,Persistence,Rolling,3,0
+Austria,2011,2016,1,1,Persistence,Rolling,3,0
+Austria,2012,2017,1,1,Persistence,Rolling,3,0
+Austria,2013,2018,1,1,Persistence,Rolling,3,0
+Austria,2014,2019,1,1,Persistence,Rolling,3,0
+Azerbaijan,2010,2015,0,1,Persistence,Rolling,3,0
+Azerbaijan,2011,2016,0,0,Persistence,Rolling,3,0
+Azerbaijan,2012,2017,0,0,Persistence,Rolling,3,0
+Azerbaijan,2013,2018,0,0,Persistence,Rolling,3,0
+Azerbaijan,2014,2019,0,0,Persistence,Rolling,3,0
+Bangladesh,2010,2015,0,0,Persistence,Rolling,3,0
+Bangladesh,2011,2016,0,0,Persistence,Rolling,3,0
+Bangladesh,2012,2017,0,0,Persistence,Rolling,3,0
+Bangladesh,2013,2018,0,0,Persistence,Rolling,3,0
+Bangladesh,2014,2019,0,0,Persistence,Rolling,3,0
+Belarus,2010,2015,0,0,Persistence,Rolling,3,0
+Belarus,2011,2016,0,0,Persistence,Rolling,3,0
+Belarus,2012,2017,0,0,Persistence,Rolling,3,0
+Belarus,2013,2018,0,0,Persistence,Rolling,3,0
+Belarus,2014,2019,0,0,Persistence,Rolling,3,0
+Belgium,2010,2015,0,0,Persistence,Rolling,3,0
+Belgium,2011,2016,0,0,Persistence,Rolling,3,0
+Belgium,2012,2017,0,0,Persistence,Rolling,3,0
+Belgium,2013,2018,0,0,Persistence,Rolling,3,0
+Belgium,2014,2019,0,0,Persistence,Rolling,3,0
+Brazil,2010,2015,1,1,Persistence,Rolling,3,0
+Brazil,2011,2016,1,1,Persistence,Rolling,3,0
+Brazil,2012,2017,1,1,Persistence,Rolling,3,0
+Brazil,2013,2018,1,1,Persistence,Rolling,3,0
+Brazil,2014,2019,1,1,Persistence,Rolling,3,0
+Bulgaria,2010,2015,1,1,Persistence,Rolling,3,0
+Bulgaria,2011,2016,0,0,Persistence,Rolling,3,0
+Bulgaria,2012,2017,0,1,Persistence,Rolling,3,0
+Bulgaria,2013,2018,1,1,Persistence,Rolling,3,0
+Bulgaria,2014,2019,0,1,Persistence,Rolling,3,0
+Canada,2010,2015,1,1,Persistence,Rolling,3,0
+Canada,2011,2016,1,1,Persistence,Rolling,3,0
+Canada,2012,2017,1,1,Persistence,Rolling,3,0
+Canada,2013,2018,1,1,Persistence,Rolling,3,0
+Canada,2014,2019,1,1,Persistence,Rolling,3,0
+Chile,2010,2015,1,1,Persistence,Rolling,3,0
+Chile,2011,2016,1,1,Persistence,Rolling,3,0
+Chile,2012,2017,1,1,Persistence,Rolling,3,0
+Chile,2013,2018,1,1,Persistence,Rolling,3,0
+Chile,2014,2019,1,1,Persistence,Rolling,3,0
+China,2010,2015,1,1,Persistence,Rolling,3,0
+China,2011,2016,1,1,Persistence,Rolling,3,0
+China,2012,2017,1,1,Persistence,Rolling,3,0
+China,2013,2018,1,1,Persistence,Rolling,3,0
+China,2014,2019,1,1,Persistence,Rolling,3,0
+Colombia,2010,2015,1,1,Persistence,Rolling,3,0
+Colombia,2011,2016,1,1,Persistence,Rolling,3,0
+Colombia,2012,2017,1,1,Persistence,Rolling,3,0
+Colombia,2013,2018,1,1,Persistence,Rolling,3,0
+Colombia,2014,2019,1,1,Persistence,Rolling,3,0
+Croatia,2010,2015,1,1,Persistence,Rolling,3,0
+Croatia,2011,2016,1,1,Persistence,Rolling,3,0
+Croatia,2012,2017,1,1,Persistence,Rolling,3,0
+Croatia,2013,2018,1,1,Persistence,Rolling,3,0
+Croatia,2014,2019,1,1,Persistence,Rolling,3,0
+Czechia,2010,2015,0,0,Persistence,Rolling,3,0
+Czechia,2011,2016,0,0,Persistence,Rolling,3,0
+Czechia,2012,2017,0,0,Persistence,Rolling,3,0
+Czechia,2013,2018,0,0,Persistence,Rolling,3,0
+Czechia,2014,2019,0,0,Persistence,Rolling,3,0
+Denmark,2010,2015,1,1,Persistence,Rolling,3,0
+Denmark,2011,2016,1,1,Persistence,Rolling,3,0
+Denmark,2012,2017,1,1,Persistence,Rolling,3,0
+Denmark,2013,2018,1,1,Persistence,Rolling,3,0
+Denmark,2014,2019,1,1,Persistence,Rolling,3,0
+Ecuador,2010,2015,1,1,Persistence,Rolling,3,0
+Ecuador,2011,2016,1,1,Persistence,Rolling,3,0
+Ecuador,2012,2017,1,1,Persistence,Rolling,3,0
+Ecuador,2013,2018,1,1,Persistence,Rolling,3,0
+Ecuador,2014,2019,1,1,Persistence,Rolling,3,0
+Egypt,2010,2015,0,0,Persistence,Rolling,3,0
+Egypt,2011,2016,0,0,Persistence,Rolling,3,0
+Egypt,2012,2017,0,0,Persistence,Rolling,3,0
+Egypt,2013,2018,0,0,Persistence,Rolling,3,0
+Egypt,2014,2019,0,0,Persistence,Rolling,3,0
+Estonia,2010,2015,0,0,Persistence,Rolling,3,0
+Estonia,2011,2016,0,0,Persistence,Rolling,3,0
+Estonia,2012,2017,0,0,Persistence,Rolling,3,0
+Estonia,2013,2018,0,0,Persistence,Rolling,3,0
+Estonia,2014,2019,0,0,Persistence,Rolling,3,0
+Finland,2010,2015,1,1,Persistence,Rolling,3,0
+Finland,2011,2016,1,1,Persistence,Rolling,3,0
+Finland,2012,2017,1,1,Persistence,Rolling,3,0
+Finland,2013,2018,1,1,Persistence,Rolling,3,0
+Finland,2014,2019,1,1,Persistence,Rolling,3,0
+France,2010,2015,0,1,Persistence,Rolling,3,0
+France,2011,2016,1,1,Persistence,Rolling,3,0
+France,2012,2017,1,1,Persistence,Rolling,3,0
+France,2013,2018,1,1,Persistence,Rolling,3,0
+France,2014,2019,1,1,Persistence,Rolling,3,0
+Germany,2010,2015,1,1,Persistence,Rolling,3,0
+Germany,2011,2016,1,1,Persistence,Rolling,3,0
+Germany,2012,2017,1,1,Persistence,Rolling,3,0
+Germany,2013,2018,1,1,Persistence,Rolling,3,0
+Germany,2014,2019,1,1,Persistence,Rolling,3,0
+Greece,2010,2015,1,1,Persistence,Rolling,3,0
+Greece,2011,2016,1,0,Persistence,Rolling,3,0
+Greece,2012,2017,1,1,Persistence,Rolling,3,0
+Greece,2013,2018,1,1,Persistence,Rolling,3,0
+Greece,2014,2019,1,1,Persistence,Rolling,3,0
+Hong Kong,2010,2015,0,0,Persistence,Rolling,3,0
+Hong Kong,2011,2016,0,0,Persistence,Rolling,3,0
+Hong Kong,2012,2017,0,0,Persistence,Rolling,3,0
+Hong Kong,2013,2018,0,0,Persistence,Rolling,3,0
+Hong Kong,2014,2019,0,0,Persistence,Rolling,3,0
+Hungary,2010,2015,0,0,Persistence,Rolling,3,0
+Hungary,2011,2016,0,0,Persistence,Rolling,3,0
+Hungary,2012,2017,0,0,Persistence,Rolling,3,0
+Hungary,2013,2018,0,0,Persistence,Rolling,3,0
+Hungary,2014,2019,0,0,Persistence,Rolling,3,0
+India,2010,2015,0,0,Persistence,Rolling,3,0
+India,2011,2016,0,1,Persistence,Rolling,3,0
+India,2012,2017,0,0,Persistence,Rolling,3,0
+India,2013,2018,0,0,Persistence,Rolling,3,0
+India,2014,2019,0,0,Persistence,Rolling,3,0
+Indonesia,2010,2015,0,0,Persistence,Rolling,3,0
+Indonesia,2011,2016,0,0,Persistence,Rolling,3,0
+Indonesia,2012,2017,0,0,Persistence,Rolling,3,0
+Indonesia,2013,2018,0,0,Persistence,Rolling,3,0
+Indonesia,2014,2019,0,0,Persistence,Rolling,3,0
+Iran,2010,2015,0,0,Persistence,Rolling,3,0
+Iran,2011,2016,0,0,Persistence,Rolling,3,0
+Iran,2012,2017,0,0,Persistence,Rolling,3,0
+Iran,2013,2018,0,0,Persistence,Rolling,3,0
+Iran,2014,2019,0,0,Persistence,Rolling,3,0
+Ireland,2010,2015,1,0,Persistence,Rolling,3,0
+Ireland,2011,2016,1,1,Persistence,Rolling,3,0
+Ireland,2012,2017,1,1,Persistence,Rolling,3,0
+Ireland,2013,2018,1,1,Persistence,Rolling,3,0
+Ireland,2014,2019,1,1,Persistence,Rolling,3,0
+Israel,2010,2015,0,0,Persistence,Rolling,3,0
+Israel,2011,2016,0,0,Persistence,Rolling,3,0
+Israel,2012,2017,0,0,Persistence,Rolling,3,0
+Israel,2013,2018,0,0,Persistence,Rolling,3,0
+Israel,2014,2019,0,0,Persistence,Rolling,3,0
+Italy,2010,2015,1,1,Persistence,Rolling,3,0
+Italy,2011,2016,1,1,Persistence,Rolling,3,0
+Italy,2012,2017,1,1,Persistence,Rolling,3,0
+Italy,2013,2018,1,1,Persistence,Rolling,3,0
+Italy,2014,2019,1,1,Persistence,Rolling,3,0
+Japan,2010,2015,0,0,Persistence,Rolling,3,0
+Japan,2011,2016,0,0,Persistence,Rolling,3,0
+Japan,2012,2017,0,0,Persistence,Rolling,3,0
+Japan,2013,2018,0,0,Persistence,Rolling,3,0
+Japan,2014,2019,0,0,Persistence,Rolling,3,0
+Kazakhstan,2010,2015,0,0,Persistence,Rolling,3,0
+Kazakhstan,2011,2016,0,0,Persistence,Rolling,3,0
+Kazakhstan,2012,2017,0,0,Persistence,Rolling,3,0
+Kazakhstan,2013,2018,0,0,Persistence,Rolling,3,0
+Kazakhstan,2014,2019,0,0,Persistence,Rolling,3,0
+Latvia,2010,2015,1,1,Persistence,Rolling,3,0
+Latvia,2011,2016,1,1,Persistence,Rolling,3,0
+Latvia,2012,2017,1,1,Persistence,Rolling,3,0
+Latvia,2013,2018,1,1,Persistence,Rolling,3,0
+Latvia,2014,2019,1,1,Persistence,Rolling,3,0
+Lithuania,2010,2015,0,0,Persistence,Rolling,3,0
+Lithuania,2011,2016,0,0,Persistence,Rolling,3,0
+Lithuania,2012,2017,1,0,Persistence,Rolling,3,0
+Lithuania,2013,2018,1,0,Persistence,Rolling,3,0
+Lithuania,2014,2019,1,0,Persistence,Rolling,3,0
+Luxembourg,2010,2015,0,0,Persistence,Rolling,3,0
+Luxembourg,2011,2016,0,0,Persistence,Rolling,3,0
+Luxembourg,2012,2017,0,0,Persistence,Rolling,3,0
+Luxembourg,2013,2018,0,0,Persistence,Rolling,3,0
+Luxembourg,2014,2019,0,0,Persistence,Rolling,3,0
+Malaysia,2010,2015,0,0,Persistence,Rolling,3,0
+Malaysia,2011,2016,0,0,Persistence,Rolling,3,0
+Malaysia,2012,2017,0,0,Persistence,Rolling,3,0
+Malaysia,2013,2018,0,0,Persistence,Rolling,3,0
+Malaysia,2014,2019,0,0,Persistence,Rolling,3,0
+Mexico,2010,2015,0,0,Persistence,Rolling,3,0
+Mexico,2011,2016,0,0,Persistence,Rolling,3,0
+Mexico,2012,2017,0,0,Persistence,Rolling,3,0
+Mexico,2013,2018,0,0,Persistence,Rolling,3,0
+Mexico,2014,2019,0,0,Persistence,Rolling,3,0
+Morocco,2010,2015,0,0,Persistence,Rolling,3,0
+Morocco,2011,2016,0,0,Persistence,Rolling,3,0
+Morocco,2012,2017,0,0,Persistence,Rolling,3,0
+Morocco,2013,2018,0,0,Persistence,Rolling,3,0
+Morocco,2014,2019,0,0,Persistence,Rolling,3,0
+Netherlands,2010,2015,0,0,Persistence,Rolling,3,0
+Netherlands,2011,2016,0,0,Persistence,Rolling,3,0
+Netherlands,2012,2017,0,0,Persistence,Rolling,3,0
+Netherlands,2013,2018,0,0,Persistence,Rolling,3,0
+Netherlands,2014,2019,0,0,Persistence,Rolling,3,0
+New Zealand,2010,2015,1,1,Persistence,Rolling,3,0
+New Zealand,2011,2016,1,1,Persistence,Rolling,3,0
+New Zealand,2012,2017,1,1,Persistence,Rolling,3,0
+New Zealand,2013,2018,1,1,Persistence,Rolling,3,0
+New Zealand,2014,2019,1,1,Persistence,Rolling,3,0
+North Macedonia,2010,2015,1,1,Persistence,Rolling,3,0
+North Macedonia,2011,2016,1,1,Persistence,Rolling,3,0
+North Macedonia,2012,2017,1,1,Persistence,Rolling,3,0
+North Macedonia,2013,2018,1,1,Persistence,Rolling,3,0
+North Macedonia,2014,2019,1,1,Persistence,Rolling,3,0
+Norway,2010,2015,1,1,Persistence,Rolling,3,0
+Norway,2011,2016,1,1,Persistence,Rolling,3,0
+Norway,2012,2017,1,1,Persistence,Rolling,3,0
+Norway,2013,2018,1,1,Persistence,Rolling,3,0
+Norway,2014,2019,1,1,Persistence,Rolling,3,0
+Pakistan,2010,2015,1,1,Persistence,Rolling,3,0
+Pakistan,2011,2016,1,1,Persistence,Rolling,3,0
+Pakistan,2012,2017,0,0,Persistence,Rolling,3,0
+Pakistan,2013,2018,0,1,Persistence,Rolling,3,0
+Pakistan,2014,2019,0,1,Persistence,Rolling,3,0
+Peru,2010,2015,1,1,Persistence,Rolling,3,0
+Peru,2011,2016,1,1,Persistence,Rolling,3,0
+Peru,2012,2017,1,1,Persistence,Rolling,3,0
+Peru,2013,2018,1,1,Persistence,Rolling,3,0
+Peru,2014,2019,1,1,Persistence,Rolling,3,0
+Philippines,2010,2015,1,1,Persistence,Rolling,3,0
+Philippines,2011,2016,1,1,Persistence,Rolling,3,0
+Philippines,2012,2017,1,1,Persistence,Rolling,3,0
+Philippines,2013,2018,1,1,Persistence,Rolling,3,0
+Philippines,2014,2019,1,1,Persistence,Rolling,3,0
+Poland,2010,2015,0,0,Persistence,Rolling,3,0
+Poland,2011,2016,0,0,Persistence,Rolling,3,0
+Poland,2012,2017,0,0,Persistence,Rolling,3,0
+Poland,2013,2018,0,0,Persistence,Rolling,3,0
+Poland,2014,2019,0,0,Persistence,Rolling,3,0
+Portugal,2010,2015,1,1,Persistence,Rolling,3,0
+Portugal,2011,2016,1,1,Persistence,Rolling,3,0
+Portugal,2012,2017,1,1,Persistence,Rolling,3,0
+Portugal,2013,2018,1,1,Persistence,Rolling,3,0
+Portugal,2014,2019,1,1,Persistence,Rolling,3,0
+Romania,2010,2015,1,1,Persistence,Rolling,3,0
+Romania,2011,2016,1,1,Persistence,Rolling,3,0
+Romania,2012,2017,1,1,Persistence,Rolling,3,0
+Romania,2013,2018,1,1,Persistence,Rolling,3,0
+Romania,2014,2019,1,1,Persistence,Rolling,3,0
+Russia,2010,2015,0,0,Persistence,Rolling,3,0
+Russia,2011,2016,0,0,Persistence,Rolling,3,0
+Russia,2012,2017,0,0,Persistence,Rolling,3,0
+Russia,2013,2018,0,0,Persistence,Rolling,3,0
+Russia,2014,2019,0,0,Persistence,Rolling,3,0
+Slovakia,2010,2015,1,1,Persistence,Rolling,3,0
+Slovakia,2011,2016,1,1,Persistence,Rolling,3,0
+Slovakia,2012,2017,1,1,Persistence,Rolling,3,0
+Slovakia,2013,2018,0,1,Persistence,Rolling,3,0
+Slovakia,2014,2019,1,1,Persistence,Rolling,3,0
+Slovenia,2010,2015,1,1,Persistence,Rolling,3,0
+Slovenia,2011,2016,1,1,Persistence,Rolling,3,0
+Slovenia,2012,2017,1,1,Persistence,Rolling,3,0
+Slovenia,2013,2018,1,1,Persistence,Rolling,3,0
+Slovenia,2014,2019,1,1,Persistence,Rolling,3,0
+South Africa,2010,2015,0,0,Persistence,Rolling,3,0
+South Africa,2011,2016,0,0,Persistence,Rolling,3,0
+South Africa,2012,2017,0,0,Persistence,Rolling,3,0
+South Africa,2013,2018,0,0,Persistence,Rolling,3,0
+South Africa,2014,2019,0,0,Persistence,Rolling,3,0
+South Korea,2010,2015,0,0,Persistence,Rolling,3,0
+South Korea,2011,2016,0,0,Persistence,Rolling,3,0
+South Korea,2012,2017,0,0,Persistence,Rolling,3,0
+South Korea,2013,2018,0,0,Persistence,Rolling,3,0
+South Korea,2014,2019,0,0,Persistence,Rolling,3,0
+Spain,2010,2015,1,1,Persistence,Rolling,3,0
+Spain,2011,2016,1,1,Persistence,Rolling,3,0
+Spain,2012,2017,1,1,Persistence,Rolling,3,0
+Spain,2013,2018,1,1,Persistence,Rolling,3,0
+Spain,2014,2019,1,1,Persistence,Rolling,3,0
+Sweden,2010,2015,1,1,Persistence,Rolling,3,0
+Sweden,2011,2016,1,1,Persistence,Rolling,3,0
+Sweden,2012,2017,1,1,Persistence,Rolling,3,0
+Sweden,2013,2018,1,1,Persistence,Rolling,3,0
+Sweden,2014,2019,1,1,Persistence,Rolling,3,0
+Switzerland,2010,2015,1,1,Persistence,Rolling,3,0
+Switzerland,2011,2016,1,1,Persistence,Rolling,3,0
+Switzerland,2012,2017,1,1,Persistence,Rolling,3,0
+Switzerland,2013,2018,1,1,Persistence,Rolling,3,0
+Switzerland,2014,2019,1,1,Persistence,Rolling,3,0
+Taiwan,2010,2015,0,0,Persistence,Rolling,3,0
+Taiwan,2011,2016,0,0,Persistence,Rolling,3,0
+Taiwan,2012,2017,0,0,Persistence,Rolling,3,0
+Taiwan,2013,2018,0,0,Persistence,Rolling,3,0
+Taiwan,2014,2019,0,0,Persistence,Rolling,3,0
+Thailand,2010,2015,0,0,Persistence,Rolling,3,0
+Thailand,2011,2016,0,0,Persistence,Rolling,3,0
+Thailand,2012,2017,0,0,Persistence,Rolling,3,0
+Thailand,2013,2018,0,0,Persistence,Rolling,3,0
+Thailand,2014,2019,0,0,Persistence,Rolling,3,0
+Trinidad and Tobago,2010,2015,0,0,Persistence,Rolling,3,0
+Trinidad and Tobago,2011,2016,0,0,Persistence,Rolling,3,0
+Trinidad and Tobago,2012,2017,0,0,Persistence,Rolling,3,0
+Trinidad and Tobago,2013,2018,0,0,Persistence,Rolling,3,0
+Trinidad and Tobago,2014,2019,0,0,Persistence,Rolling,3,0
+Turkey,2010,2015,1,1,Persistence,Rolling,3,0
+Turkey,2011,2016,1,1,Persistence,Rolling,3,0
+Turkey,2012,2017,1,1,Persistence,Rolling,3,0
+Turkey,2013,2018,1,1,Persistence,Rolling,3,0
+Turkey,2014,2019,1,1,Persistence,Rolling,3,0
+Ukraine,2010,2015,0,0,Persistence,Rolling,3,0
+Ukraine,2011,2016,0,0,Persistence,Rolling,3,0
+Ukraine,2012,2017,0,0,Persistence,Rolling,3,0
+Ukraine,2013,2018,0,0,Persistence,Rolling,3,0
+Ukraine,2014,2019,0,0,Persistence,Rolling,3,0
+United Kingdom,2010,2015,1,0,Persistence,Rolling,3,0
+United Kingdom,2011,2016,1,0,Persistence,Rolling,3,0
+United Kingdom,2012,2017,1,0,Persistence,Rolling,3,0
+United Kingdom,2013,2018,1,0,Persistence,Rolling,3,0
+United Kingdom,2014,2019,1,0,Persistence,Rolling,3,0
+United States,2010,2015,0,0,Persistence,Rolling,3,0
+United States,2011,2016,0,1,Persistence,Rolling,3,0
+United States,2012,2017,0,1,Persistence,Rolling,3,0
+United States,2013,2018,0,0,Persistence,Rolling,3,0
+United States,2014,2019,0,0,Persistence,Rolling,3,0
+Uzbekistan,2010,2015,0,0,Persistence,Rolling,3,0
+Uzbekistan,2011,2016,0,0,Persistence,Rolling,3,0
+Uzbekistan,2012,2017,0,0,Persistence,Rolling,3,0
+Uzbekistan,2013,2018,0,0,Persistence,Rolling,3,0
+Uzbekistan,2014,2019,0,0,Persistence,Rolling,3,0
+Venezuela,2010,2015,1,1,Persistence,Rolling,3,0
+Venezuela,2011,2016,1,1,Persistence,Rolling,3,0
+Venezuela,2012,2017,1,1,Persistence,Rolling,3,0
+Venezuela,2013,2018,1,1,Persistence,Rolling,3,0
+Venezuela,2014,2019,1,1,Persistence,Rolling,3,0
+Vietnam,2010,2015,1,1,Persistence,Rolling,3,0
+Vietnam,2011,2016,1,1,Persistence,Rolling,3,0
+Vietnam,2012,2017,1,1,Persistence,Rolling,3,0
+Vietnam,2013,2018,1,1,Persistence,Rolling,3,0
+Vietnam,2014,2019,1,1,Persistence,Rolling,3,0
+Algeria,2015,2020,0,0,Persistence,Rolling,4,0
+Algeria,2016,2021,0,0,Persistence,Rolling,4,0
+Algeria,2017,2022,0,0,Persistence,Rolling,4,0
+Argentina,2015,2020,1,1,Persistence,Rolling,4,0
+Argentina,2016,2021,0,1,Persistence,Rolling,4,0
+Argentina,2017,2022,1,1,Persistence,Rolling,4,0
+Australia,2015,2020,0,0,Persistence,Rolling,4,0
+Australia,2016,2021,1,0,Persistence,Rolling,4,0
+Australia,2017,2022,1,0,Persistence,Rolling,4,0
+Austria,2015,2020,1,1,Persistence,Rolling,4,0
+Austria,2016,2021,1,1,Persistence,Rolling,4,0
+Austria,2017,2022,1,1,Persistence,Rolling,4,0
+Azerbaijan,2015,2020,0,0,Persistence,Rolling,4,0
+Azerbaijan,2016,2021,0,0,Persistence,Rolling,4,0
+Azerbaijan,2017,2022,0,0,Persistence,Rolling,4,0
+Bangladesh,2015,2020,0,0,Persistence,Rolling,4,0
+Bangladesh,2016,2021,0,0,Persistence,Rolling,4,0
+Bangladesh,2017,2022,0,0,Persistence,Rolling,4,0
+Belarus,2015,2020,0,0,Persistence,Rolling,4,0
+Belarus,2016,2021,0,0,Persistence,Rolling,4,0
+Belarus,2017,2022,0,0,Persistence,Rolling,4,0
+Belgium,2015,2020,0,0,Persistence,Rolling,4,0
+Belgium,2016,2021,0,0,Persistence,Rolling,4,0
+Belgium,2017,2022,0,0,Persistence,Rolling,4,0
+Brazil,2015,2020,1,1,Persistence,Rolling,4,0
+Brazil,2016,2021,1,1,Persistence,Rolling,4,0
+Brazil,2017,2022,1,1,Persistence,Rolling,4,0
+Bulgaria,2015,2020,0,1,Persistence,Rolling,4,0
+Bulgaria,2016,2021,1,0,Persistence,Rolling,4,0
+Bulgaria,2017,2022,0,0,Persistence,Rolling,4,0
+Canada,2015,2020,1,1,Persistence,Rolling,4,0
+Canada,2016,2021,1,1,Persistence,Rolling,4,0
+Canada,2017,2022,1,1,Persistence,Rolling,4,0
+Chile,2015,2020,1,1,Persistence,Rolling,4,0
+Chile,2016,2021,1,1,Persistence,Rolling,4,0
+Chile,2017,2022,1,1,Persistence,Rolling,4,0
+China,2015,2020,1,1,Persistence,Rolling,4,0
+China,2016,2021,1,1,Persistence,Rolling,4,0
+China,2017,2022,1,1,Persistence,Rolling,4,0
+Colombia,2015,2020,1,1,Persistence,Rolling,4,0
+Colombia,2016,2021,1,1,Persistence,Rolling,4,0
+Colombia,2017,2022,1,1,Persistence,Rolling,4,0
+Croatia,2015,2020,1,1,Persistence,Rolling,4,0
+Croatia,2016,2021,1,1,Persistence,Rolling,4,0
+Croatia,2017,2022,1,1,Persistence,Rolling,4,0
+Czechia,2015,2020,0,0,Persistence,Rolling,4,0
+Czechia,2016,2021,0,0,Persistence,Rolling,4,0
+Czechia,2017,2022,0,0,Persistence,Rolling,4,0
+Denmark,2015,2020,1,1,Persistence,Rolling,4,0
+Denmark,2016,2021,1,1,Persistence,Rolling,4,0
+Denmark,2017,2022,1,1,Persistence,Rolling,4,0
+Ecuador,2015,2020,1,1,Persistence,Rolling,4,0
+Ecuador,2016,2021,1,1,Persistence,Rolling,4,0
+Ecuador,2017,2022,1,1,Persistence,Rolling,4,0
+Egypt,2015,2020,0,0,Persistence,Rolling,4,0
+Egypt,2016,2021,0,0,Persistence,Rolling,4,0
+Egypt,2017,2022,0,0,Persistence,Rolling,4,0
+Estonia,2015,2020,1,0,Persistence,Rolling,4,0
+Estonia,2016,2021,1,0,Persistence,Rolling,4,0
+Estonia,2017,2022,1,0,Persistence,Rolling,4,0
+Finland,2015,2020,1,1,Persistence,Rolling,4,0
+Finland,2016,2021,1,1,Persistence,Rolling,4,0
+Finland,2017,2022,1,1,Persistence,Rolling,4,0
+France,2015,2020,1,0,Persistence,Rolling,4,0
+France,2016,2021,1,1,Persistence,Rolling,4,0
+France,2017,2022,1,1,Persistence,Rolling,4,0
+Germany,2015,2020,1,1,Persistence,Rolling,4,0
+Germany,2016,2021,1,1,Persistence,Rolling,4,0
+Germany,2017,2022,1,1,Persistence,Rolling,4,0
+Greece,2015,2020,1,1,Persistence,Rolling,4,0
+Greece,2016,2021,1,1,Persistence,Rolling,4,0
+Greece,2017,2022,1,1,Persistence,Rolling,4,0
+Hong Kong,2015,2020,0,0,Persistence,Rolling,4,0
+Hong Kong,2016,2021,0,0,Persistence,Rolling,4,0
+Hong Kong,2017,2022,0,0,Persistence,Rolling,4,0
+Hungary,2015,2020,0,0,Persistence,Rolling,4,0
+Hungary,2016,2021,0,0,Persistence,Rolling,4,0
+Hungary,2017,2022,0,0,Persistence,Rolling,4,0
+India,2015,2020,0,0,Persistence,Rolling,4,0
+India,2016,2021,0,0,Persistence,Rolling,4,0
+India,2017,2022,0,0,Persistence,Rolling,4,0
+Indonesia,2015,2020,0,0,Persistence,Rolling,4,0
+Indonesia,2016,2021,0,0,Persistence,Rolling,4,0
+Indonesia,2017,2022,0,0,Persistence,Rolling,4,0
+Iran,2015,2020,0,0,Persistence,Rolling,4,0
+Iran,2016,2021,0,0,Persistence,Rolling,4,0
+Iran,2017,2022,0,0,Persistence,Rolling,4,0
+Ireland,2015,2020,1,1,Persistence,Rolling,4,0
+Ireland,2016,2021,1,1,Persistence,Rolling,4,0
+Ireland,2017,2022,1,1,Persistence,Rolling,4,0
+Israel,2015,2020,0,0,Persistence,Rolling,4,0
+Israel,2016,2021,0,0,Persistence,Rolling,4,0
+Israel,2017,2022,0,0,Persistence,Rolling,4,0
+Italy,2015,2020,1,1,Persistence,Rolling,4,0
+Italy,2016,2021,1,1,Persistence,Rolling,4,0
+Italy,2017,2022,1,1,Persistence,Rolling,4,0
+Japan,2015,2020,0,0,Persistence,Rolling,4,0
+Japan,2016,2021,0,0,Persistence,Rolling,4,0
+Japan,2017,2022,0,0,Persistence,Rolling,4,0
+Kazakhstan,2015,2020,0,0,Persistence,Rolling,4,0
+Kazakhstan,2016,2021,0,0,Persistence,Rolling,4,0
+Kazakhstan,2017,2022,0,0,Persistence,Rolling,4,0
+Latvia,2015,2020,1,1,Persistence,Rolling,4,0
+Latvia,2016,2021,1,1,Persistence,Rolling,4,0
+Latvia,2017,2022,1,1,Persistence,Rolling,4,0
+Lithuania,2015,2020,0,0,Persistence,Rolling,4,0
+Lithuania,2016,2021,0,0,Persistence,Rolling,4,0
+Lithuania,2017,2022,0,1,Persistence,Rolling,4,0
+Luxembourg,2015,2020,0,0,Persistence,Rolling,4,0
+Luxembourg,2016,2021,0,0,Persistence,Rolling,4,0
+Luxembourg,2017,2022,0,0,Persistence,Rolling,4,0
+Malaysia,2015,2020,0,0,Persistence,Rolling,4,0
+Malaysia,2016,2021,0,0,Persistence,Rolling,4,0
+Malaysia,2017,2022,0,0,Persistence,Rolling,4,0
+Mexico,2015,2020,0,0,Persistence,Rolling,4,0
+Mexico,2016,2021,0,0,Persistence,Rolling,4,0
+Mexico,2017,2022,0,0,Persistence,Rolling,4,0
+Morocco,2015,2020,0,0,Persistence,Rolling,4,0
+Morocco,2016,2021,0,0,Persistence,Rolling,4,0
+Morocco,2017,2022,0,0,Persistence,Rolling,4,0
+Netherlands,2015,2020,0,0,Persistence,Rolling,4,0
+Netherlands,2016,2021,0,0,Persistence,Rolling,4,0
+Netherlands,2017,2022,1,0,Persistence,Rolling,4,0
+New Zealand,2015,2020,1,1,Persistence,Rolling,4,0
+New Zealand,2016,2021,1,1,Persistence,Rolling,4,0
+New Zealand,2017,2022,1,1,Persistence,Rolling,4,0
+North Macedonia,2015,2020,1,1,Persistence,Rolling,4,0
+North Macedonia,2016,2021,1,1,Persistence,Rolling,4,0
+North Macedonia,2017,2022,1,1,Persistence,Rolling,4,0
+Norway,2015,2020,1,1,Persistence,Rolling,4,0
+Norway,2016,2021,1,1,Persistence,Rolling,4,0
+Norway,2017,2022,1,1,Persistence,Rolling,4,0
+Pakistan,2015,2020,1,1,Persistence,Rolling,4,0
+Pakistan,2016,2021,0,1,Persistence,Rolling,4,0
+Pakistan,2017,2022,0,0,Persistence,Rolling,4,0
+Peru,2015,2020,1,1,Persistence,Rolling,4,0
+Peru,2016,2021,1,1,Persistence,Rolling,4,0
+Peru,2017,2022,1,1,Persistence,Rolling,4,0
+Philippines,2015,2020,1,1,Persistence,Rolling,4,0
+Philippines,2016,2021,1,1,Persistence,Rolling,4,0
+Philippines,2017,2022,0,1,Persistence,Rolling,4,0
+Poland,2015,2020,0,0,Persistence,Rolling,4,0
+Poland,2016,2021,0,0,Persistence,Rolling,4,0
+Poland,2017,2022,0,0,Persistence,Rolling,4,0
+Portugal,2015,2020,1,1,Persistence,Rolling,4,0
+Portugal,2016,2021,1,1,Persistence,Rolling,4,0
+Portugal,2017,2022,1,1,Persistence,Rolling,4,0
+Romania,2015,2020,1,1,Persistence,Rolling,4,0
+Romania,2016,2021,1,1,Persistence,Rolling,4,0
+Romania,2017,2022,1,1,Persistence,Rolling,4,0
+Russia,2015,2020,0,0,Persistence,Rolling,4,0
+Russia,2016,2021,0,0,Persistence,Rolling,4,0
+Russia,2017,2022,0,0,Persistence,Rolling,4,0
+Slovakia,2015,2020,0,1,Persistence,Rolling,4,0
+Slovakia,2016,2021,0,1,Persistence,Rolling,4,0
+Slovakia,2017,2022,0,1,Persistence,Rolling,4,0
+Slovenia,2015,2020,1,1,Persistence,Rolling,4,0
+Slovenia,2016,2021,1,1,Persistence,Rolling,4,0
+Slovenia,2017,2022,1,1,Persistence,Rolling,4,0
+South Africa,2015,2020,0,0,Persistence,Rolling,4,0
+South Africa,2016,2021,0,0,Persistence,Rolling,4,0
+South Africa,2017,2022,0,0,Persistence,Rolling,4,0
+South Korea,2015,2020,0,0,Persistence,Rolling,4,0
+South Korea,2016,2021,0,0,Persistence,Rolling,4,0
+South Korea,2017,2022,0,0,Persistence,Rolling,4,0
+Spain,2015,2020,1,1,Persistence,Rolling,4,0
+Spain,2016,2021,1,1,Persistence,Rolling,4,0
+Spain,2017,2022,1,1,Persistence,Rolling,4,0
+Sweden,2015,2020,1,1,Persistence,Rolling,4,0
+Sweden,2016,2021,1,1,Persistence,Rolling,4,0
+Sweden,2017,2022,1,1,Persistence,Rolling,4,0
+Switzerland,2015,2020,1,1,Persistence,Rolling,4,0
+Switzerland,2016,2021,1,1,Persistence,Rolling,4,0
+Switzerland,2017,2022,1,1,Persistence,Rolling,4,0
+Taiwan,2015,2020,0,0,Persistence,Rolling,4,0
+Taiwan,2016,2021,0,0,Persistence,Rolling,4,0
+Taiwan,2017,2022,0,0,Persistence,Rolling,4,0
+Thailand,2015,2020,0,0,Persistence,Rolling,4,0
+Thailand,2016,2021,0,0,Persistence,Rolling,4,0
+Thailand,2017,2022,0,0,Persistence,Rolling,4,0
+Trinidad and Tobago,2015,2020,0,0,Persistence,Rolling,4,0
+Trinidad and Tobago,2016,2021,0,0,Persistence,Rolling,4,0
+Trinidad and Tobago,2017,2022,0,0,Persistence,Rolling,4,0
+Turkey,2015,2020,1,1,Persistence,Rolling,4,0
+Turkey,2016,2021,1,1,Persistence,Rolling,4,0
+Turkey,2017,2022,1,1,Persistence,Rolling,4,0
+Ukraine,2015,2020,0,0,Persistence,Rolling,4,0
+Ukraine,2016,2021,0,0,Persistence,Rolling,4,0
+Ukraine,2017,2022,0,0,Persistence,Rolling,4,0
+United Kingdom,2015,2020,1,1,Persistence,Rolling,4,0
+United Kingdom,2016,2021,1,1,Persistence,Rolling,4,0
+United Kingdom,2017,2022,1,1,Persistence,Rolling,4,0
+United States,2015,2020,0,0,Persistence,Rolling,4,0
+United States,2016,2021,0,0,Persistence,Rolling,4,0
+United States,2017,2022,0,0,Persistence,Rolling,4,0
+Uzbekistan,2015,2020,0,0,Persistence,Rolling,4,0
+Uzbekistan,2016,2021,0,0,Persistence,Rolling,4,0
+Uzbekistan,2017,2022,0,0,Persistence,Rolling,4,0
+Venezuela,2015,2020,1,1,Persistence,Rolling,4,0
+Venezuela,2016,2021,1,1,Persistence,Rolling,4,0
+Venezuela,2017,2022,1,1,Persistence,Rolling,4,0
+Vietnam,2015,2020,1,1,Persistence,Rolling,4,0
+Vietnam,2016,2021,1,1,Persistence,Rolling,4,0
+Vietnam,2017,2022,1,1,Persistence,Rolling,4,0

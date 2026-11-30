@@ -1,0 +1,5 @@
+Design,Model,RMSE_mean,RMSE_sd_folds,MAE_mean,R2_mean,R2_sd_folds
+Expanding,Last known share,2.883,1.176,1.559,0.944,0.045
+Expanding,Training mean,12.985,0.311,9.337,-0.023,0.024
+Rolling,Last known share,2.836,0.868,1.556,0.948,0.032
+Rolling,Training mean,12.865,0.2,9.491,-0.005,0.005

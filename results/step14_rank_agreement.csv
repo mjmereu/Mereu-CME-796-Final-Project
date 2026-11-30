@@ -1,0 +1,25 @@
+Q,design,Set,pair,spearman,top5_overlap
+Q1,Expanding,A (leaky),Ridge/Logit vs RF,0.76,2
+Q1,Expanding,A (leaky),Ridge/Logit vs XGB,0.67,2
+Q1,Expanding,A (leaky),RF vs XGB,0.85,4
+Q1,Expanding,B,Ridge/Logit vs RF,0.62,3
+Q1,Expanding,B,Ridge/Logit vs XGB,0.43,2
+Q1,Expanding,B,RF vs XGB,0.88,4
+Q1,Rolling,A (leaky),Ridge/Logit vs RF,0.69,2
+Q1,Rolling,A (leaky),Ridge/Logit vs XGB,0.73,3
+Q1,Rolling,A (leaky),RF vs XGB,0.93,4
+Q1,Rolling,B,Ridge/Logit vs RF,0.68,4
+Q1,Rolling,B,Ridge/Logit vs XGB,0.55,3
+Q1,Rolling,B,RF vs XGB,0.89,4
+Q2,Expanding,A (leaky),Ridge/Logit vs RF,0.75,3
+Q2,Expanding,A (leaky),Ridge/Logit vs XGB,0.76,3
+Q2,Expanding,A (leaky),RF vs XGB,0.97,5
+Q2,Expanding,B,Ridge/Logit vs RF,0.28,2
+Q2,Expanding,B,Ridge/Logit vs XGB,0.26,2
+Q2,Expanding,B,RF vs XGB,0.9,4
+Q2,Rolling,A (leaky),Ridge/Logit vs RF,0.81,4
+Q2,Rolling,A (leaky),Ridge/Logit vs XGB,0.81,3
+Q2,Rolling,A (leaky),RF vs XGB,0.94,4
+Q2,Rolling,B,Ridge/Logit vs RF,0.89,5
+Q2,Rolling,B,Ridge/Logit vs XGB,0.84,5
+Q2,Rolling,B,RF vs XGB,0.92,5

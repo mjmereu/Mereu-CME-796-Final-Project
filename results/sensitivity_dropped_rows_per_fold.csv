@@ -1,0 +1,18 @@
+Q,design,fold,n_test,n_dropped,n_countries_dropped,countries
+Q1,Expanding,1,330,0,0,
+Q1,Expanding,2,336,3,3,"Iceland, Sri Lanka, Trinidad and Tobago"
+Q1,Expanding,3,340,0,0,
+Q1,Expanding,4,206,2,1,Iraq
+Q1,Rolling,1,349,12,3,"Hong Kong, North Macedonia, Portugal"
+Q1,Rolling,2,330,0,0,
+Q1,Rolling,3,334,4,3,"Hong Kong, Iceland, Sri Lanka"
+Q1,Rolling,4,340,5,1,Trinidad and Tobago
+Q1,Rolling,5,274,2,1,Iraq
+Q2,Expanding,1,330,10,2,"North Macedonia, Portugal"
+Q2,Expanding,2,334,4,2,"Hong Kong, Trinidad and Tobago"
+Q2,Expanding,3,340,10,2,"Hong Kong, Trinidad and Tobago"
+Q2,Expanding,4,136,0,0,
+Q2,Rolling,1,330,10,2,"North Macedonia, Portugal"
+Q2,Rolling,2,332,2,1,Hong Kong
+Q2,Rolling,3,340,10,2,"Hong Kong, Trinidad and Tobago"
+Q2,Rolling,4,204,3,1,Trinidad and Tobago

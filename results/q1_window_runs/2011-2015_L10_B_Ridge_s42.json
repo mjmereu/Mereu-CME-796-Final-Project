@@ -1,0 +1,1 @@
+{"q": "Q1", "block": "2011-2015", "L": "10", "train_start": 2001, "train_end": 2010, "n_train": 666, "n_test": 340, "featset": "B", "model": "Ridge", "seed": 42, "RMSE": 12.83923491946166, "MAE": 9.31950353647942, "R2": -0.01524132149465629, "Clipped": 0, "inner_cv_rmse": 12.593306139321442, "best_params": {"est__alpha": 50014.798288569255}, "seconds": 0.233245849609375}

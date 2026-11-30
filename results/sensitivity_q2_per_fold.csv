@@ -1,0 +1,113 @@
+design,fold,Set,model,subset,n,Acc,F1
+Expanding,1,-,Persistence,all rows,330.0,0.9152,0.9152
+Expanding,1,-,Persistence,seen countries only,320.0,0.9125,0.9097
+Expanding,1,A (leaky),Logit,all rows,330.0,0.8727,0.88
+Expanding,1,A (leaky),Logit,seen countries only,320.0,0.875,0.8795
+Expanding,1,A (leaky),RF,all rows,330.0,0.6988,0.7403
+Expanding,1,A (leaky),RF,seen countries only,320.0,0.6894,0.726
+Expanding,1,A (leaky),XGB,all rows,330.0,0.7491,0.7793
+Expanding,1,A (leaky),XGB,seen countries only,320.0,0.7556,0.7827
+Expanding,1,B,Logit,all rows,330.0,0.5333,0.5674
+Expanding,1,B,Logit,seen countries only,320.0,0.5344,0.563
+Expanding,1,B,RF,all rows,330.0,0.6824,0.6835
+Expanding,1,B,RF,seen countries only,320.0,0.6856,0.6809
+Expanding,1,B,XGB,all rows,330.0,0.6927,0.7064
+Expanding,1,B,XGB,seen countries only,320.0,0.6906,0.6982
+Expanding,2,-,Persistence,all rows,334.0,0.9311,0.9313
+Expanding,2,-,Persistence,seen countries only,330.0,0.9303,0.9313
+Expanding,2,A (leaky),Logit,all rows,334.0,0.8892,0.8958
+Expanding,2,A (leaky),Logit,seen countries only,330.0,0.8879,0.8958
+Expanding,2,A (leaky),RF,all rows,334.0,0.7072,0.7318
+Expanding,2,A (leaky),RF,seen countries only,330.0,0.7121,0.7374
+Expanding,2,A (leaky),XGB,all rows,334.0,0.7928,0.8037
+Expanding,2,A (leaky),XGB,seen countries only,330.0,0.7939,0.8065
+Expanding,2,B,Logit,all rows,334.0,0.6078,0.7002
+Expanding,2,B,Logit,seen countries only,330.0,0.6121,0.7051
+Expanding,2,B,RF,all rows,334.0,0.6437,0.6646
+Expanding,2,B,RF,seen countries only,330.0,0.6491,0.6706
+Expanding,2,B,XGB,all rows,334.0,0.6617,0.6829
+Expanding,2,B,XGB,seen countries only,330.0,0.6673,0.6891
+Expanding,3,-,Persistence,all rows,340.0,0.9412,0.9412
+Expanding,3,-,Persistence,seen countries only,330.0,0.9394,0.9412
+Expanding,3,A (leaky),Logit,all rows,340.0,0.8618,0.8773
+Expanding,3,A (leaky),Logit,seen countries only,330.0,0.8576,0.8773
+Expanding,3,A (leaky),RF,all rows,340.0,0.7959,0.8106
+Expanding,3,A (leaky),RF,seen countries only,330.0,0.8048,0.8218
+Expanding,3,A (leaky),XGB,all rows,340.0,0.8518,0.8552
+Expanding,3,A (leaky),XGB,seen countries only,330.0,0.8533,0.8601
+Expanding,3,B,Logit,all rows,340.0,0.5618,0.6796
+Expanding,3,B,Logit,seen countries only,330.0,0.5636,0.687
+Expanding,3,B,RF,all rows,340.0,0.6794,0.7177
+Expanding,3,B,RF,seen countries only,330.0,0.6848,0.727
+Expanding,3,B,XGB,all rows,340.0,0.6759,0.7134
+Expanding,3,B,XGB,seen countries only,330.0,0.6842,0.7246
+Expanding,4,-,Persistence,all rows,136.0,0.9118,0.9118
+Expanding,4,-,Persistence,seen countries only,136.0,0.9118,0.9118
+Expanding,4,A (leaky),Logit,all rows,136.0,0.8088,0.8333
+Expanding,4,A (leaky),Logit,seen countries only,136.0,0.8088,0.8333
+Expanding,4,A (leaky),RF,all rows,136.0,0.7529,0.7771
+Expanding,4,A (leaky),RF,seen countries only,136.0,0.7529,0.7771
+Expanding,4,A (leaky),XGB,all rows,136.0,0.8059,0.8151
+Expanding,4,A (leaky),XGB,seen countries only,136.0,0.8059,0.8151
+Expanding,4,B,Logit,all rows,136.0,0.5074,0.6339
+Expanding,4,B,Logit,seen countries only,136.0,0.5074,0.6339
+Expanding,4,B,RF,all rows,136.0,0.6926,0.7394
+Expanding,4,B,RF,seen countries only,136.0,0.6926,0.7394
+Expanding,4,B,XGB,all rows,136.0,0.6838,0.7302
+Expanding,4,B,XGB,seen countries only,136.0,0.6838,0.7302
+Rolling,1,-,Persistence,all rows,330.0,0.9303,0.9301
+Rolling,1,-,Persistence,seen countries only,320.0,0.9281,0.9256
+Rolling,1,A (leaky),Logit,all rows,330.0,0.8758,0.8839
+Rolling,1,A (leaky),Logit,seen countries only,320.0,0.8781,0.8836
+Rolling,1,A (leaky),RF,all rows,330.0,0.7412,0.7748
+Rolling,1,A (leaky),RF,seen countries only,320.0,0.7375,0.7671
+Rolling,1,A (leaky),XGB,all rows,330.0,0.7582,0.788
+Rolling,1,A (leaky),XGB,seen countries only,320.0,0.7575,0.7837
+Rolling,1,B,Logit,all rows,330.0,0.5545,0.5859
+Rolling,1,B,Logit,seen countries only,320.0,0.5562,0.5824
+Rolling,1,B,RF,all rows,330.0,0.6909,0.7129
+Rolling,1,B,RF,seen countries only,320.0,0.6912,0.7081
+Rolling,1,B,XGB,all rows,330.0,0.7218,0.7402
+Rolling,1,B,XGB,seen countries only,320.0,0.7175,0.73
+Rolling,2,-,Persistence,all rows,332.0,0.9217,0.9222
+Rolling,2,-,Persistence,seen countries only,330.0,0.9212,0.9222
+Rolling,2,A (leaky),Logit,all rows,332.0,0.9337,0.9345
+Rolling,2,A (leaky),Logit,seen countries only,330.0,0.9333,0.9345
+Rolling,2,A (leaky),RF,all rows,332.0,0.6434,0.6856
+Rolling,2,A (leaky),RF,seen countries only,330.0,0.6473,0.6892
+Rolling,2,A (leaky),XGB,all rows,332.0,0.7512,0.7748
+Rolling,2,A (leaky),XGB,seen countries only,330.0,0.7558,0.7791
+Rolling,2,B,Logit,all rows,332.0,0.6024,0.6765
+Rolling,2,B,Logit,seen countries only,330.0,0.6061,0.6798
+Rolling,2,B,RF,all rows,332.0,0.6807,0.7047
+Rolling,2,B,RF,seen countries only,330.0,0.6848,0.7086
+Rolling,2,B,XGB,all rows,332.0,0.6886,0.7123
+Rolling,2,B,XGB,seen countries only,330.0,0.6927,0.7162
+Rolling,3,-,Persistence,all rows,340.0,0.9412,0.9412
+Rolling,3,-,Persistence,seen countries only,330.0,0.9394,0.9412
+Rolling,3,A (leaky),Logit,all rows,340.0,0.8412,0.8622
+Rolling,3,A (leaky),Logit,seen countries only,330.0,0.8364,0.8622
+Rolling,3,A (leaky),RF,all rows,340.0,0.8259,0.829
+Rolling,3,A (leaky),RF,seen countries only,330.0,0.8297,0.8363
+Rolling,3,A (leaky),XGB,all rows,340.0,0.8576,0.8618
+Rolling,3,A (leaky),XGB,seen countries only,330.0,0.8582,0.8657
+Rolling,3,B,Logit,all rows,340.0,0.6265,0.691
+Rolling,3,B,Logit,seen countries only,330.0,0.6303,0.6995
+Rolling,3,B,RF,all rows,340.0,0.7112,0.7439
+Rolling,3,B,RF,seen countries only,330.0,0.7224,0.7569
+Rolling,3,B,XGB,all rows,340.0,0.7129,0.7444
+Rolling,3,B,XGB,seen countries only,330.0,0.7267,0.759
+Rolling,4,-,Persistence,all rows,204.0,0.9216,0.9216
+Rolling,4,-,Persistence,seen countries only,201.0,0.9204,0.9216
+Rolling,4,A (leaky),Logit,all rows,204.0,0.7892,0.8201
+Rolling,4,A (leaky),Logit,seen countries only,201.0,0.7861,0.8201
+Rolling,4,A (leaky),RF,all rows,204.0,0.8069,0.8201
+Rolling,4,A (leaky),RF,seen countries only,201.0,0.804,0.8201
+Rolling,4,A (leaky),XGB,all rows,204.0,0.7824,0.8004
+Rolling,4,A (leaky),XGB,seen countries only,201.0,0.7791,0.8004
+Rolling,4,B,Logit,all rows,204.0,0.598,0.6746
+Rolling,4,B,Logit,seen countries only,201.0,0.607,0.6827
+Rolling,4,B,RF,all rows,204.0,0.6784,0.7043
+Rolling,4,B,RF,seen countries only,201.0,0.6736,0.7043
+Rolling,4,B,XGB,all rows,204.0,0.6676,0.6966
+Rolling,4,B,XGB,seen countries only,201.0,0.6716,0.7022

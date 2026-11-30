@@ -1,0 +1,341 @@
+country,year,actual,predicted,design,fold,featset,model,seed
+Algeria,2011,0.235,0.0,Expanding,3,A,Ridge,42
+Algeria,2012,0.225,0.0,Expanding,3,A,Ridge,42
+Algeria,2013,0.065,0.0,Expanding,3,A,Ridge,42
+Algeria,2014,0.118,0.0,Expanding,3,A,Ridge,42
+Algeria,2015,0.097,0.0,Expanding,3,A,Ridge,42
+Argentina,2011,10.914,10.786510316786092,Expanding,3,A,Ridge,42
+Argentina,2012,10.177,9.664104733116668,Expanding,3,A,Ridge,42
+Argentina,2013,10.94,10.850054244401774,Expanding,3,A,Ridge,42
+Argentina,2014,11.039,10.57463406764934,Expanding,3,A,Ridge,42
+Argentina,2015,10.893,10.011365900055585,Expanding,3,A,Ridge,42
+Australia,2011,5.688,8.393743467020236,Expanding,3,A,Ridge,42
+Australia,2012,5.688,8.16024340554482,Expanding,3,A,Ridge,42
+Australia,2013,6.512,9.741016526815729,Expanding,3,A,Ridge,42
+Australia,2014,5.967,9.728594915687815,Expanding,3,A,Ridge,42
+Australia,2015,6.282,9.609459401858953,Expanding,3,A,Ridge,42
+Austria,2011,30.51,30.898674403129085,Expanding,3,A,Ridge,42
+Austria,2012,35.895,35.75223254234766,Expanding,3,A,Ridge,42
+Austria,2013,35.275,36.781810679148556,Expanding,3,A,Ridge,42
+Austria,2014,36.643,38.277684209931124,Expanding,3,A,Ridge,42
+Austria,2015,35.003,35.98540657350283,Expanding,3,A,Ridge,42
+Azerbaijan,2011,5.035,3.209828440881097,Expanding,3,A,Ridge,42
+Azerbaijan,2012,3.303,0.8470207970092574,Expanding,3,A,Ridge,42
+Azerbaijan,2013,2.765,0.1703671153788271,Expanding,3,A,Ridge,42
+Azerbaijan,2014,2.424,0.0,Expanding,3,A,Ridge,42
+Azerbaijan,2015,2.747,0.5537380707941324,Expanding,3,A,Ridge,42
+Bangladesh,2011,0.952,0.0,Expanding,3,A,Ridge,42
+Bangladesh,2012,0.813,0.0,Expanding,3,A,Ridge,42
+Bangladesh,2013,0.768,0.0,Expanding,3,A,Ridge,42
+Bangladesh,2014,0.63,0.0,Expanding,3,A,Ridge,42
+Bangladesh,2015,0.773,0.0,Expanding,3,A,Ridge,42
+Belarus,2011,0.249,0.0,Expanding,3,A,Ridge,42
+Belarus,2012,0.263,0.0,Expanding,3,A,Ridge,42
+Belarus,2013,0.315,0.0,Expanding,3,A,Ridge,42
+Belarus,2014,0.304,0.0,Expanding,3,A,Ridge,42
+Belarus,2015,0.357,0.0,Expanding,3,A,Ridge,42
+Belgium,2011,4.078,8.791848704689153,Expanding,3,A,Ridge,42
+Belgium,2012,5.148,9.922858274919534,Expanding,3,A,Ridge,42
+Belgium,2013,5.46,10.90001642711282,Expanding,3,A,Ridge,42
+Belgium,2014,6.152,11.450066932820052,Expanding,3,A,Ridge,42
+Belgium,2015,6.798,13.029424203254717,Expanding,3,A,Ridge,42
+Brazil,2011,43.935,38.45631603573011,Expanding,3,A,Ridge,42
+Brazil,2012,41.7,36.11981282757657,Expanding,3,A,Ridge,42
+Brazil,2013,39.927,33.56768977357248,Expanding,3,A,Ridge,42
+Brazil,2014,38.843,31.967005720030134,Expanding,3,A,Ridge,42
+Brazil,2015,40.034,32.65095388485102,Expanding,3,A,Ridge,42
+Bulgaria,2011,4.928,4.424588723323803,Expanding,3,A,Ridge,42
+Bulgaria,2012,7.307,5.848673423242879,Expanding,3,A,Ridge,42
+Bulgaria,2013,10.177,8.081741362705355,Expanding,3,A,Ridge,42
+Bulgaria,2014,10.105,8.090130342854863,Expanding,3,A,Ridge,42
+Bulgaria,2015,11.299,9.026754510937717,Expanding,3,A,Ridge,42
+Canada,2011,28.648,35.85282861251733,Expanding,3,A,Ridge,42
+Canada,2012,29.004,36.115169038278836,Expanding,3,A,Ridge,42
+Canada,2013,28.981,36.515738624743264,Expanding,3,A,Ridge,42
+Canada,2014,28.198,36.109992594356584,Expanding,3,A,Ridge,42
+Canada,2015,28.815,36.2911902427446,Expanding,3,A,Ridge,42
+Chile,2011,18.481,14.23262637084055,Expanding,3,A,Ridge,42
+Chile,2012,18.747,13.303508613135762,Expanding,3,A,Ridge,42
+Chile,2013,18.797,12.709708852182677,Expanding,3,A,Ridge,42
+Chile,2014,20.392,15.755685454113216,Expanding,3,A,Ridge,42
+Chile,2015,21.905,16.656798826692302,Expanding,3,A,Ridge,42
+China,2011,7.084,2.511084429087873,Expanding,3,A,Ridge,42
+China,2012,8.522,3.7120944416234813,Expanding,3,A,Ridge,42
+China,2013,8.958,3.4403347568113176,Expanding,3,A,Ridge,42
+China,2014,10.229,4.209193699665139,Expanding,3,A,Ridge,42
+China,2015,10.833,4.771109421352767,Expanding,3,A,Ridge,42
+Colombia,2011,32.644,35.81451329406103,Expanding,3,A,Ridge,42
+Colombia,2012,30.217,33.46801939755419,Expanding,3,A,Ridge,42
+Colombia,2013,27.414,29.42027867433588,Expanding,3,A,Ridge,42
+Colombia,2014,26.403,29.432674789352582,Expanding,3,A,Ridge,42
+Colombia,2015,27.785,27.13814362214922,Expanding,3,A,Ridge,42
+Croatia,2011,15.51,19.442972647217932,Expanding,3,A,Ridge,42
+Croatia,2012,16.895,21.22024082507125,Expanding,3,A,Ridge,42
+Croatia,2013,26.756,29.742146570661657,Expanding,3,A,Ridge,42
+Croatia,2014,28.476,32.49205148506112,Expanding,3,A,Ridge,42
+Croatia,2015,22.672,28.791914942868917,Expanding,3,A,Ridge,42
+Czechia,2011,4.91,6.6033087300862165,Expanding,3,A,Ridge,42
+Czechia,2012,5.372,7.157488815055006,Expanding,3,A,Ridge,42
+Czechia,2013,6.218,7.786624613639475,Expanding,3,A,Ridge,42
+Czechia,2014,6.416,7.554095353687803,Expanding,3,A,Ridge,42
+Czechia,2015,6.633,7.878078538075595,Expanding,3,A,Ridge,42
+Denmark,2011,19.854,19.41788948981864,Expanding,3,A,Ridge,42
+Denmark,2012,22.672,22.901932422053626,Expanding,3,A,Ridge,42
+Denmark,2013,23.113,22.040673248154228,Expanding,3,A,Ridge,42
+Denmark,2014,26.705,26.441683726458415,Expanding,3,A,Ridge,42
+Denmark,2015,28.598,30.575517303356065,Expanding,3,A,Ridge,42
+Ecuador,2011,19.213,23.509171345129197,Expanding,3,A,Ridge,42
+Ecuador,2012,19.858,23.033501484617815,Expanding,3,A,Ridge,42
+Ecuador,2013,17.395,20.199137982153673,Expanding,3,A,Ridge,42
+Ecuador,2014,17.305,20.646383613799348,Expanding,3,A,Ridge,42
+Ecuador,2015,19.69,22.23200761496607,Expanding,3,A,Ridge,42
+Egypt,2011,4.332,0.8899947649818571,Expanding,3,A,Ridge,42
+Egypt,2012,4.18,0.5756699997657932,Expanding,3,A,Ridge,42
+Egypt,2013,4.177,0.45505670988065106,Expanding,3,A,Ridge,42
+Egypt,2014,4.182,0.42858182091828745,Expanding,3,A,Ridge,42
+Egypt,2015,4.329,0.20444610706083566,Expanding,3,A,Ridge,42
+Estonia,2011,5.003,2.916227236837491,Expanding,3,A,Ridge,42
+Estonia,2012,6.187,4.269294553139643,Expanding,3,A,Ridge,42
+Estonia,2013,4.876,3.3870189603784056,Expanding,3,A,Ridge,42
+Estonia,2014,5.823,4.2668775758355775,Expanding,3,A,Ridge,42
+Estonia,2015,6.9,5.931120093823633,Expanding,3,A,Ridge,42
+Finland,2011,21.067,19.169191673427022,Expanding,3,A,Ridge,42
+Finland,2012,25.105,22.797691098412464,Expanding,3,A,Ridge,42
+Finland,2013,22.766,20.285123586399692,Expanding,3,A,Ridge,42
+Finland,2014,24.83,21.694042888146143,Expanding,3,A,Ridge,42
+Finland,2015,28.262,24.330313199202692,Expanding,3,A,Ridge,42
+France,2011,7.218,9.025460039623386,Expanding,3,A,Ridge,42
+France,2012,9.078,10.455279845504496,Expanding,3,A,Ridge,42
+France,2013,10.291,11.479864595501533,Expanding,3,A,Ridge,42
+France,2014,10.269,11.257028704365812,Expanding,3,A,Ridge,42
+France,2015,9.986,10.760089763397614,Expanding,3,A,Ridge,42
+Germany,2011,10.567,10.902421947086932,Expanding,3,A,Ridge,42
+Germany,2012,11.9,12.202562735633624,Expanding,3,A,Ridge,42
+Germany,2013,12.063,12.736089913140319,Expanding,3,A,Ridge,42
+Germany,2014,13.335,13.557885555011532,Expanding,3,A,Ridge,42
+Germany,2015,14.878,15.115604296406971,Expanding,3,A,Ridge,42
+Greece,2011,6.399,5.948107103153138,Expanding,3,A,Ridge,42
+Greece,2012,8.402,7.230298816970641,Expanding,3,A,Ridge,42
+Greece,2013,12.436,10.965778679381383,Expanding,3,A,Ridge,42
+Greece,2014,11.32,10.274386133182242,Expanding,3,A,Ridge,42
+Greece,2015,13.46,12.431952337903736,Expanding,3,A,Ridge,42
+Hong Kong,2011,0.138,1.205846389186524,Expanding,3,A,Ridge,42
+Hong Kong,2012,0.062,1.0120445147503698,Expanding,3,A,Ridge,42
+Hong Kong,2013,0.086,1.1502063091698886,Expanding,3,A,Ridge,42
+Hong Kong,2014,0.073,1.0753714000892316,Expanding,3,A,Ridge,42
+Hong Kong,2015,0.085,1.0691598787931902,Expanding,3,A,Ridge,42
+Hungary,2011,3.755,4.540155671803756,Expanding,3,A,Ridge,42
+Hungary,2012,3.899,4.6465695391823,Expanding,3,A,Ridge,42
+Hungary,2013,4.214,5.63075365728022,Expanding,3,A,Ridge,42
+Hungary,2014,4.927,6.442606587383275,Expanding,3,A,Ridge,42
+Hungary,2015,4.698,6.521851745083318,Expanding,3,A,Ridge,42
+India,2011,7.575,7.567236019099877,Expanding,3,A,Ridge,42
+India,2012,6.83,6.674679034888836,Expanding,3,A,Ridge,42
+India,2013,7.454,7.346165856430552,Expanding,3,A,Ridge,42
+India,2014,7.481,7.081360860162006,Expanding,3,A,Ridge,42
+India,2015,7.282,6.545362323972055,Expanding,3,A,Ridge,42
+Indonesia,2011,3.479,4.728809449358462,Expanding,3,A,Ridge,42
+Indonesia,2012,3.576,4.4606303490211285,Expanding,3,A,Ridge,42
+Indonesia,2013,4.456,4.948678330970041,Expanding,3,A,Ridge,42
+Indonesia,2014,4.606,4.392210505630157,Expanding,3,A,Ridge,42
+Indonesia,2015,3.919,4.115979354068026,Expanding,3,A,Ridge,42
+Iran,2011,1.191,0.0,Expanding,3,A,Ridge,42
+Iran,2012,1.373,0.8807568643868695,Expanding,3,A,Ridge,42
+Iran,2013,1.53,0.4391877568731033,Expanding,3,A,Ridge,42
+Iran,2014,1.45,0.38944932457616943,Expanding,3,A,Ridge,42
+Iran,2015,1.316,0.0,Expanding,3,A,Ridge,42
+Ireland,2011,9.5,9.471734705961518,Expanding,3,A,Ridge,42
+Ireland,2012,9.308,9.109355977642618,Expanding,3,A,Ridge,42
+Ireland,2013,10.138,10.236438810317466,Expanding,3,A,Ridge,42
+Ireland,2014,11.478,11.612261906799418,Expanding,3,A,Ridge,42
+Ireland,2015,13.121,13.38812882968681,Expanding,3,A,Ridge,42
+Israel,2011,0.368,0.0,Expanding,3,A,Ridge,42
+Israel,2012,0.526,0.0,Expanding,3,A,Ridge,42
+Israel,2013,0.614,0.36011032845374835,Expanding,3,A,Ridge,42
+Israel,2014,1.052,0.3585840473535242,Expanding,3,A,Ridge,42
+Israel,2015,1.35,0.5185515685885438,Expanding,3,A,Ridge,42
+Italy,2011,12.443,11.536674185139876,Expanding,3,A,Ridge,42
+Italy,2012,14.166,13.199937541602917,Expanding,3,A,Ridge,42
+Italy,2013,17.611,16.878890432294373,Expanding,3,A,Ridge,42
+Italy,2014,19.74,18.748903689461677,Expanding,3,A,Ridge,42
+Italy,2015,17.51,16.432730428908943,Expanding,3,A,Ridge,42
+Japan,2011,5.777,4.704387290228016,Expanding,3,A,Ridge,42
+Japan,2012,5.693,3.8096492103692405,Expanding,3,A,Ridge,42
+Japan,2013,6.179,4.937998147804637,Expanding,3,A,Ridge,42
+Japan,2014,6.999,5.467758467514251,Expanding,3,A,Ridge,42
+Japan,2015,8.143,5.8755325731109895,Expanding,3,A,Ridge,42
+Kazakhstan,2011,3.119,4.192744062297772,Expanding,3,A,Ridge,42
+Kazakhstan,2012,2.857,4.123388573603943,Expanding,3,A,Ridge,42
+Kazakhstan,2013,2.863,4.167489770002438,Expanding,3,A,Ridge,42
+Kazakhstan,2014,2.9,4.497230875429346,Expanding,3,A,Ridge,42
+Kazakhstan,2015,3.962,4.538507516846361,Expanding,3,A,Ridge,42
+Latvia,2011,19.912,20.982563173786588,Expanding,3,A,Ridge,42
+Latvia,2012,25.26,29.141277566062925,Expanding,3,A,Ridge,42
+Latvia,2013,22.861,24.116609577305773,Expanding,3,A,Ridge,42
+Latvia,2014,19.858,22.850833931053288,Expanding,3,A,Ridge,42
+Latvia,2015,19.562,21.227306846176994,Expanding,3,A,Ridge,42
+Lithuania,2011,5.338,10.801292463371132,Expanding,3,A,Ridge,42
+Lithuania,2012,5.895,10.559635028802463,Expanding,3,A,Ridge,42
+Lithuania,2013,7.896,15.621039602338698,Expanding,3,A,Ridge,42
+Lithuania,2014,8.228,18.192690488150628,Expanding,3,A,Ridge,42
+Lithuania,2015,8.653,17.521525722825608,Expanding,3,A,Ridge,42
+Luxembourg,2011,2.554,8.305006880253579,Expanding,3,A,Ridge,42
+Luxembourg,2012,2.986,9.070568035928591,Expanding,3,A,Ridge,42
+Luxembourg,2013,3.662,12.44670272187195,Expanding,3,A,Ridge,42
+Luxembourg,2014,4.359,12.860605247218436,Expanding,3,A,Ridge,42
+Luxembourg,2015,5.03,17.805285363989903,Expanding,3,A,Ridge,42
+Malaysia,2011,2.888,2.1384735513674684,Expanding,3,A,Ridge,42
+Malaysia,2012,3.035,2.5571473494780026,Expanding,3,A,Ridge,42
+Malaysia,2013,3.52,3.1186947478906912,Expanding,3,A,Ridge,42
+Malaysia,2014,3.88,3.410887268690386,Expanding,3,A,Ridge,42
+Malaysia,2015,4.051,3.8292632555141806,Expanding,3,A,Ridge,42
+Mexico,2011,5.663,6.38349948420218,Expanding,3,A,Ridge,42
+Mexico,2012,5.237,5.534343663600653,Expanding,3,A,Ridge,42
+Mexico,2013,4.869,5.183019784351109,Expanding,3,A,Ridge,42
+Mexico,2014,6.484,7.196858213251435,Expanding,3,A,Ridge,42
+Mexico,2015,5.891,6.11824102091635,Expanding,3,A,Ridge,42
+Morocco,2011,3.635,2.3902738043865224,Expanding,3,A,Ridge,42
+Morocco,2012,3.104,1.618615765963332,Expanding,3,A,Ridge,42
+Morocco,2013,5.095,4.873597430346388,Expanding,3,A,Ridge,42
+Morocco,2014,4.446,3.774833613864357,Expanding,3,A,Ridge,42
+Morocco,2015,5.377,4.8004158345012495,Expanding,3,A,Ridge,42
+Netherlands,2011,3.662,7.72219153302337,Expanding,3,A,Ridge,42
+Netherlands,2012,3.789,8.370430351180362,Expanding,3,A,Ridge,42
+Netherlands,2013,3.741,8.104905900986587,Expanding,3,A,Ridge,42
+Netherlands,2014,3.787,7.729207002169829,Expanding,3,A,Ridge,42
+Netherlands,2015,4.163,8.673034399057801,Expanding,3,A,Ridge,42
+New Zealand,2011,39.608,36.07701971967818,Expanding,3,A,Ridge,42
+New Zealand,2012,36.964,34.156770883086736,Expanding,3,A,Ridge,42
+New Zealand,2013,36.982,35.36837155553721,Expanding,3,A,Ridge,42
+New Zealand,2014,37.563,37.699820973181595,Expanding,3,A,Ridge,42
+New Zealand,2015,38.142,37.94687795804821,Expanding,3,A,Ridge,42
+North Macedonia,2011,11.624,7.7982436045640675,Expanding,3,A,Ridge,42
+North Macedonia,2012,9.058,5.929506985898004,Expanding,3,A,Ridge,42
+North Macedonia,2013,14.4,10.562075236792895,Expanding,3,A,Ridge,42
+North Macedonia,2014,12.526,9.3565709366245,Expanding,3,A,Ridge,42
+North Macedonia,2015,18.577,15.233549004914968,Expanding,3,A,Ridge,42
+Norway,2011,66.572,50.862536786817415,Expanding,3,A,Ridge,42
+Norway,2012,70.37,52.962024612349865,Expanding,3,A,Ridge,42
+Norway,2013,67.783,50.96472167034368,Expanding,3,A,Ridge,42
+Norway,2014,69.146,51.92479686473409,Expanding,3,A,Ridge,42
+Norway,2015,69.148,51.6975079688943,Expanding,3,A,Ridge,42
+Pakistan,2011,11.411,11.921535415824772,Expanding,3,A,Ridge,42
+Pakistan,2012,4.318,11.756600978144817,Expanding,3,A,Ridge,42
+Pakistan,2013,11.523,12.726512597497683,Expanding,3,A,Ridge,42
+Pakistan,2014,11.496,12.462477076105067,Expanding,3,A,Ridge,42
+Pakistan,2015,11.175,12.761417315652022,Expanding,3,A,Ridge,42
+Peru,2011,25.768,23.929467978860465,Expanding,3,A,Ridge,42
+Peru,2012,25.905,23.18174535766459,Expanding,3,A,Ridge,42
+Peru,2013,26.089,22.375998974543943,Expanding,3,A,Ridge,42
+Peru,2014,25.84,21.63348332671056,Expanding,3,A,Ridge,42
+Peru,2015,25.961,21.920769522581672,Expanding,3,A,Ridge,42
+Philippines,2011,16.142,11.049775564442022,Expanding,3,A,Ridge,42
+Philippines,2012,16.418,10.840234606931945,Expanding,3,A,Ridge,42
+Philippines,2013,14.806,9.89146448175012,Expanding,3,A,Ridge,42
+Philippines,2014,13.994,9.563609506053762,Expanding,3,A,Ridge,42
+Philippines,2015,13.525,9.618726335713015,Expanding,3,A,Ridge,42
+Poland,2011,4.043,3.5533033109369105,Expanding,3,A,Ridge,42
+Poland,2012,5.229,4.614084594293742,Expanding,3,A,Ridge,42
+Poland,2013,5.171,4.725437740543484,Expanding,3,A,Ridge,42
+Poland,2014,6.056,5.505755840667903,Expanding,3,A,Ridge,42
+Poland,2015,6.562,6.147553880524282,Expanding,3,A,Ridge,42
+Portugal,2011,24.511,20.119701343767538,Expanding,3,A,Ridge,42
+Portugal,2012,21.702,18.307521685334457,Expanding,3,A,Ridge,42
+Portugal,2013,29.106,26.484695311526032,Expanding,3,A,Ridge,42
+Portugal,2014,30.293,27.18543470160103,Expanding,3,A,Ridge,42
+Portugal,2015,24.459,20.708903600930135,Expanding,3,A,Ridge,42
+Romania,2011,11.563,12.0364412868887,Expanding,3,A,Ridge,42
+Romania,2012,10.953,11.617781666033583,Expanding,3,A,Ridge,42
+Romania,2013,15.374,16.00613877548974,Expanding,3,A,Ridge,42
+Romania,2014,18.303,19.18558595344911,Expanding,3,A,Ridge,42
+Romania,2015,18.997,18.27970942534701,Expanding,3,A,Ridge,42
+Russia,2011,5.585,7.206848335485994,Expanding,3,A,Ridge,42
+Russia,2012,5.531,7.194178803160554,Expanding,3,A,Ridge,42
+Russia,2013,6.163,8.015874284024424,Expanding,3,A,Ridge,42
+Russia,2014,5.857,7.720183537237789,Expanding,3,A,Ridge,42
+Russia,2015,5.737,7.443719411277826,Expanding,3,A,Ridge,42
+Slovakia,2011,7.831,10.181600813233704,Expanding,3,A,Ridge,42
+Slovakia,2012,8.703,11.06339569426683,Expanding,3,A,Ridge,42
+Slovakia,2013,9.726,12.509730862500291,Expanding,3,A,Ridge,42
+Slovakia,2014,10.568,12.82764809561022,Expanding,3,A,Ridge,42
+Slovakia,2015,10.29,12.5535334982651,Expanding,3,A,Ridge,42
+Slovenia,2011,13.345,13.555649386204248,Expanding,3,A,Ridge,42
+Slovenia,2012,15.392,14.954880272301958,Expanding,3,A,Ridge,42
+Slovenia,2013,18.214,17.064818336175513,Expanding,3,A,Ridge,42
+Slovenia,2014,22.34,20.330887171900706,Expanding,3,A,Ridge,42
+Slovenia,2015,16.312,15.087870472545141,Expanding,3,A,Ridge,42
+South Africa,2011,0.731,0.0,Expanding,3,A,Ridge,42
+South Africa,2012,0.354,0.0,Expanding,3,A,Ridge,42
+South Africa,2013,0.409,0.0,Expanding,3,A,Ridge,42
+South Africa,2014,0.849,0.10726342981357462,Expanding,3,A,Ridge,42
+South Africa,2015,1.356,0.3097061016685494,Expanding,3,A,Ridge,42
+South Korea,2011,0.745,4.356727246872178,Expanding,3,A,Ridge,42
+South Korea,2012,0.771,4.170100919397144,Expanding,3,A,Ridge,42
+South Korea,2013,1.001,4.239700198703226,Expanding,3,A,Ridge,42
+South Korea,2014,1.187,4.796449078870724,Expanding,3,A,Ridge,42
+South Korea,2015,1.351,4.981838037316695,Expanding,3,A,Ridge,42
+Spain,2011,15.473,14.432898296891617,Expanding,3,A,Ridge,42
+Spain,2012,15.89,14.631185088898139,Expanding,3,A,Ridge,42
+Spain,2013,19.901,19.12873415102294,Expanding,3,A,Ridge,42
+Spain,2014,20.089,19.239632501868833,Expanding,3,A,Ridge,42
+Spain,2015,17.508,16.785701455871404,Expanding,3,A,Ridge,42
+Sweden,2011,39.87,30.47327768501946,Expanding,3,A,Ridge,42
+Sweden,2012,43.306,32.237443577560505,Expanding,3,A,Ridge,42
+Sweden,2013,38.955,28.917775473156254,Expanding,3,A,Ridge,42
+Sweden,2014,40.649,30.13464727262718,Expanding,3,A,Ridge,42
+Sweden,2015,46.612,33.556291848623886,Expanding,3,A,Ridge,42
+Switzerland,2011,28.473,26.812480701123643,Expanding,3,A,Ridge,42
+Switzerland,2012,31.886,29.546189077792633,Expanding,3,A,Ridge,42
+Switzerland,2013,31.022,29.118339511999395,Expanding,3,A,Ridge,42
+Switzerland,2014,32.349,28.764735664819554,Expanding,3,A,Ridge,42
+Switzerland,2015,33.335,29.918712405440253,Expanding,3,A,Ridge,42
+Taiwan,2011,1.669,4.496704630046767,Expanding,3,A,Ridge,42
+Taiwan,2012,2.054,4.677761095743426,Expanding,3,A,Ridge,42
+Taiwan,2013,2.045,4.781792854912362,Expanding,3,A,Ridge,42
+Taiwan,2014,1.756,4.633461953918696,Expanding,3,A,Ridge,42
+Taiwan,2015,1.833,4.488170308094452,Expanding,3,A,Ridge,42
+Thailand,2011,3.575,0.8629656358177371,Expanding,3,A,Ridge,42
+Thailand,2012,3.89,1.2146274753657291,Expanding,3,A,Ridge,42
+Thailand,2013,3.981,0.7569656291267464,Expanding,3,A,Ridge,42
+Thailand,2014,4.389,1.173287259194554,Expanding,3,A,Ridge,42
+Thailand,2015,4.316,0.8915415112115905,Expanding,3,A,Ridge,42
+Trinidad and Tobago,2011,0.005,2.9075476737917754,Expanding,3,A,Ridge,42
+Trinidad and Tobago,2012,0.005,2.7804187394138085,Expanding,3,A,Ridge,42
+Trinidad and Tobago,2013,0.005,2.82001714674544,Expanding,3,A,Ridge,42
+Trinidad and Tobago,2014,0.006,2.96255149754257,Expanding,3,A,Ridge,42
+Trinidad and Tobago,2015,0.007,2.2378035513479,Expanding,3,A,Ridge,42
+Turkey,2011,11.927,9.759416362341781,Expanding,3,A,Ridge,42
+Turkey,2012,12.582,10.55744569564758,Expanding,3,A,Ridge,42
+Turkey,2013,13.62,11.1102136509542,Expanding,3,A,Ridge,42
+Turkey,2014,9.879,7.4225988201086786,Expanding,3,A,Ridge,42
+Turkey,2015,14.111,12.867807948153725,Expanding,3,A,Ridge,42
+Ukraine,2011,2.099,2.034146465584879,Expanding,3,A,Ridge,42
+Ukraine,2012,2.139,1.983077923773502,Expanding,3,A,Ridge,42
+Ukraine,2013,3.047,2.986237696854486,Expanding,3,A,Ridge,42
+Ukraine,2014,2.324,2.090952963431789,Expanding,3,A,Ridge,42
+Ukraine,2015,1.953,1.480215865111802,Expanding,3,A,Ridge,42
+United Kingdom,2011,4.92,5.276538544569931,Expanding,3,A,Ridge,42
+United Kingdom,2012,5.467,6.472271951281532,Expanding,3,A,Ridge,42
+United Kingdom,2013,6.971,8.092114489641414,Expanding,3,A,Ridge,42
+United Kingdom,2014,8.895,9.62099522722492,Expanding,3,A,Ridge,42
+United Kingdom,2015,10.982,12.286907183887413,Expanding,3,A,Ridge,42
+United States,2011,6.897,4.103665858776836,Expanding,3,A,Ridge,42
+United States,2012,6.886,3.543665376241764,Expanding,3,A,Ridge,42
+United States,2013,7.135,3.9330737734558863,Expanding,3,A,Ridge,42
+United States,2014,7.263,4.029336357806812,Expanding,3,A,Ridge,42
+United States,2015,7.469,3.7995643793280784,Expanding,3,A,Ridge,42
+Uzbekistan,2011,2.824,0.7561958963638915,Expanding,3,A,Ridge,42
+Uzbekistan,2012,3.209,2.0319523895081915,Expanding,3,A,Ridge,42
+Uzbekistan,2013,3.134,1.111388776470017,Expanding,3,A,Ridge,42
+Uzbekistan,2014,2.972,1.6993969793415165,Expanding,3,A,Ridge,42
+Uzbekistan,2015,3.013,2.2659019063986943,Expanding,3,A,Ridge,42
+Venezuela,2011,23.652,31.20900145664027,Expanding,3,A,Ridge,42
+Venezuela,2012,22.079,29.443694208067495,Expanding,3,A,Ridge,42
+Venezuela,2013,21.721,29.99051573545075,Expanding,3,A,Ridge,42
+Venezuela,2014,22.202,27.51007609834062,Expanding,3,A,Ridge,42
+Venezuela,2015,20.806,26.680849626756746,Expanding,3,A,Ridge,42
+Vietnam,2011,19.027,15.640506971826385,Expanding,3,A,Ridge,42
+Vietnam,2012,23.462,18.23872932169961,Expanding,3,A,Ridge,42
+Vietnam,2013,23.955,18.14037853310529,Expanding,3,A,Ridge,42
+Vietnam,2014,23.183,17.08823339188357,Expanding,3,A,Ridge,42
+Vietnam,2015,18.647,13.21619957509337,Expanding,3,A,Ridge,42

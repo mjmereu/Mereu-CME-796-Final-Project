@@ -1,0 +1,337 @@
+country,year,actual,predicted,design,fold,featset,model,seed
+Algeria,2006,0.163,15.907497,Expanding,2,B,XGB,45
+Algeria,2007,0.16,15.731068,Expanding,2,B,XGB,45
+Algeria,2008,0.188,14.152787,Expanding,2,B,XGB,45
+Algeria,2009,0.213,12.440338,Expanding,2,B,XGB,45
+Algeria,2010,0.115,13.236059,Expanding,2,B,XGB,45
+Argentina,2006,13.45,12.123635,Expanding,2,B,XGB,45
+Argentina,2007,10.613,12.630477,Expanding,2,B,XGB,45
+Argentina,2008,10.447,12.204449,Expanding,2,B,XGB,45
+Argentina,2009,11.798,12.858502,Expanding,2,B,XGB,45
+Argentina,2010,11.65,12.81322,Expanding,2,B,XGB,45
+Australia,2006,4.233,4.6161847,Expanding,2,B,XGB,45
+Australia,2007,3.977,4.6161847,Expanding,2,B,XGB,45
+Australia,2008,3.681,4.6161847,Expanding,2,B,XGB,45
+Australia,2009,3.92,4.6161847,Expanding,2,B,XGB,45
+Australia,2010,4.313,4.6161847,Expanding,2,B,XGB,45
+Austria,2006,28.572,20.180353,Expanding,2,B,XGB,45
+Austria,2007,30.967,19.757805,Expanding,2,B,XGB,45
+Austria,2008,31.33,20.301197,Expanding,2,B,XGB,45
+Austria,2009,34.317,18.770746,Expanding,2,B,XGB,45
+Austria,2010,31.599,20.090147,Expanding,2,B,XGB,45
+Azerbaijan,2006,4.366,11.269105,Expanding,2,B,XGB,45
+Azerbaijan,2007,4.425,14.7292795,Expanding,2,B,XGB,45
+Azerbaijan,2008,4.116,15.617923,Expanding,2,B,XGB,45
+Azerbaijan,2009,4.931,16.139975,Expanding,2,B,XGB,45
+Azerbaijan,2010,7.42,14.743801,Expanding,2,B,XGB,45
+Bangladesh,2006,1.048,10.483574,Expanding,2,B,XGB,45
+Bangladesh,2007,1.022,11.0884075,Expanding,2,B,XGB,45
+Bangladesh,2008,1.224,10.440367,Expanding,2,B,XGB,45
+Bangladesh,2009,0.513,10.246692,Expanding,2,B,XGB,45
+Bangladesh,2010,0.864,10.583909,Expanding,2,B,XGB,45
+Belarus,2006,0.036,8.815773,Expanding,2,B,XGB,45
+Belarus,2007,0.05,8.815773,Expanding,2,B,XGB,45
+Belarus,2008,0.1,8.92013,Expanding,2,B,XGB,45
+Belarus,2009,0.197,8.88739,Expanding,2,B,XGB,45
+Belarus,2010,0.257,8.786725,Expanding,2,B,XGB,45
+Belgium,2006,1.21,6.421319,Expanding,2,B,XGB,45
+Belgium,2007,1.415,4.2339983,Expanding,2,B,XGB,45
+Belgium,2008,1.764,4.2675114,Expanding,2,B,XGB,45
+Belgium,2009,2.555,4.8821874,Expanding,2,B,XGB,45
+Belgium,2010,3.191,4.073933,Expanding,2,B,XGB,45
+Brazil,2006,42.398,19.510715,Expanding,2,B,XGB,45
+Brazil,2007,43.479,17.01131,Expanding,2,B,XGB,45
+Brazil,2008,42.632,16.057898,Expanding,2,B,XGB,45
+Brazil,2009,45.542,17.563099,Expanding,2,B,XGB,45
+Brazil,2010,43.858,16.07085,Expanding,2,B,XGB,45
+Bulgaria,2006,5.032,8.998837,Expanding,2,B,XGB,45
+Bulgaria,2007,3.548,9.1328335,Expanding,2,B,XGB,45
+Bulgaria,2008,3.626,8.960957,Expanding,2,B,XGB,45
+Bulgaria,2009,5.167,9.012995,Expanding,2,B,XGB,45
+Bulgaria,2010,7.689,8.960957,Expanding,2,B,XGB,45
+Canada,2006,27.618,24.974691,Expanding,2,B,XGB,45
+Canada,2007,27.695,25.368668,Expanding,2,B,XGB,45
+Canada,2008,28.591,25.375349,Expanding,2,B,XGB,45
+Canada,2009,29.211,21.0203,Expanding,2,B,XGB,45
+Canada,2010,27.808,21.085627,Expanding,2,B,XGB,45
+Chile,2006,22.958,15.653469,Expanding,2,B,XGB,45
+Chile,2007,19.44,15.558711,Expanding,2,B,XGB,45
+Chile,2008,21.595,16.105843,Expanding,2,B,XGB,45
+Chile,2009,22.961,16.585194,Expanding,2,B,XGB,45
+Chile,2010,19.836,15.967288,Expanding,2,B,XGB,45
+China,2006,5.578,6.2413054,Expanding,2,B,XGB,45
+China,2007,5.719,6.2413054,Expanding,2,B,XGB,45
+China,2008,7.269,6.245641,Expanding,2,B,XGB,45
+China,2009,6.936,5.9210324,Expanding,2,B,XGB,45
+China,2010,7.616,6.169572,Expanding,2,B,XGB,45
+Colombia,2006,32.251,12.151709,Expanding,2,B,XGB,45
+Colombia,2007,32.766,11.091456,Expanding,2,B,XGB,45
+Colombia,2008,32.606,10.305363,Expanding,2,B,XGB,45
+Colombia,2009,29.995,10.38158,Expanding,2,B,XGB,45
+Colombia,2010,28.606,10.305363,Expanding,2,B,XGB,45
+Croatia,2006,17.524,11.356789,Expanding,2,B,XGB,45
+Croatia,2007,12.393,12.493281,Expanding,2,B,XGB,45
+Croatia,2008,15.262,12.592677,Expanding,2,B,XGB,45
+Croatia,2009,19.717,12.132963,Expanding,2,B,XGB,45
+Croatia,2010,23.851,12.016104,Expanding,2,B,XGB,45
+Czechia,2006,1.99,7.128606,Expanding,2,B,XGB,45
+Czechia,2007,1.966,7.1097383,Expanding,2,B,XGB,45
+Czechia,2008,2.397,7.1291037,Expanding,2,B,XGB,45
+Czechia,2009,3.248,6.1645575,Expanding,2,B,XGB,45
+Czechia,2010,3.894,7.06858,Expanding,2,B,XGB,45
+Denmark,2006,10.851,13.021973,Expanding,2,B,XGB,45
+Denmark,2007,12.716,12.743696,Expanding,2,B,XGB,45
+Denmark,2008,13.08,12.867304,Expanding,2,B,XGB,45
+Denmark,2009,13.767,12.743696,Expanding,2,B,XGB,45
+Denmark,2010,16.117,12.748326,Expanding,2,B,XGB,45
+Ecuador,2006,16.252,16.156202,Expanding,2,B,XGB,45
+Ecuador,2007,19.557,16.769102,Expanding,2,B,XGB,45
+Ecuador,2008,22.618,16.388643,Expanding,2,B,XGB,45
+Ecuador,2009,18.929,16.732586,Expanding,2,B,XGB,45
+Ecuador,2010,15.956,16.156202,Expanding,2,B,XGB,45
+Egypt,2006,5.172,11.25441,Expanding,2,B,XGB,45
+Egypt,2007,5.363,11.25441,Expanding,2,B,XGB,45
+Egypt,2008,5.414,11.289724,Expanding,2,B,XGB,45
+Egypt,2009,4.801,11.418087,Expanding,2,B,XGB,45
+Egypt,2010,4.462,11.49785,Expanding,2,B,XGB,45
+Estonia,2006,0.612,6.5059013,Expanding,2,B,XGB,45
+Estonia,2007,0.597,11.803027,Expanding,2,B,XGB,45
+Estonia,2008,0.915,11.472464,Expanding,2,B,XGB,45
+Estonia,2009,2.821,4.9248776,Expanding,2,B,XGB,45
+Estonia,2010,4.513,9.600306,Expanding,2,B,XGB,45
+Finland,2006,17.649,21.450886,Expanding,2,B,XGB,45
+Finland,2007,18.95,21.73627,Expanding,2,B,XGB,45
+Finland,2008,22.497,21.596767,Expanding,2,B,XGB,45
+Finland,2009,19.204,18.882195,Expanding,2,B,XGB,45
+Finland,2010,19.707,21.450886,Expanding,2,B,XGB,45
+France,2006,5.97,9.2947855,Expanding,2,B,XGB,45
+France,2007,6.639,9.901225,Expanding,2,B,XGB,45
+France,2008,7.632,10.074328,Expanding,2,B,XGB,45
+France,2009,7.706,10.46462,Expanding,2,B,XGB,45
+France,2010,8.22,9.686322,Expanding,2,B,XGB,45
+Germany,2006,6.026,9.161958,Expanding,2,B,XGB,45
+Germany,2007,7.654,10.622463,Expanding,2,B,XGB,45
+Germany,2008,7.818,8.852755,Expanding,2,B,XGB,45
+Germany,2009,8.454,9.724135,Expanding,2,B,XGB,45
+Germany,2010,8.792,8.7498865,Expanding,2,B,XGB,45
+Greece,2006,5.45,12.451328,Expanding,2,B,XGB,45
+Greece,2007,3.345,13.071441,Expanding,2,B,XGB,45
+Greece,2008,4.134,13.172116,Expanding,2,B,XGB,45
+Greece,2009,5.996,13.249837,Expanding,2,B,XGB,45
+Greece,2010,8.132,13.149237,Expanding,2,B,XGB,45
+Hong Kong,2008,0.001,15.860829,Expanding,2,B,XGB,45
+Hong Kong,2009,0.001,15.452703,Expanding,2,B,XGB,45
+Hong Kong,2010,0.054,15.414961,Expanding,2,B,XGB,45
+Hungary,2006,1.593,5.1040044,Expanding,2,B,XGB,45
+Hungary,2007,2.089,5.1047606,Expanding,2,B,XGB,45
+Hungary,2008,3.152,7.7090387,Expanding,2,B,XGB,45
+Hungary,2009,4.023,8.708522,Expanding,2,B,XGB,45
+Hungary,2010,4.081,9.004544,Expanding,2,B,XGB,45
+Iceland,2007,74.302,4.9697046,Expanding,2,B,XGB,45
+India,2006,7.706,9.948621,Expanding,2,B,XGB,45
+India,2007,7.856,9.948621,Expanding,2,B,XGB,45
+India,2008,7.257,14.989337,Expanding,2,B,XGB,45
+India,2009,6.492,13.702124,Expanding,2,B,XGB,45
+India,2010,6.609,16.50015,Expanding,2,B,XGB,45
+Indonesia,2006,3.231,12.209592,Expanding,2,B,XGB,45
+Indonesia,2007,3.379,11.59518,Expanding,2,B,XGB,45
+Indonesia,2008,3.587,11.533626,Expanding,2,B,XGB,45
+Indonesia,2009,3.672,11.0311985,Expanding,2,B,XGB,45
+Indonesia,2010,4.403,10.954981,Expanding,2,B,XGB,45
+Iran,2006,2.501,4.457436,Expanding,2,B,XGB,45
+Iran,2007,2.271,4.495317,Expanding,2,B,XGB,45
+Iran,2008,0.923,4.495317,Expanding,2,B,XGB,45
+Iran,2009,0.816,4.538854,Expanding,2,B,XGB,45
+Iran,2010,1.196,4.7839923,Expanding,2,B,XGB,45
+Ireland,2006,3.656,13.667683,Expanding,2,B,XGB,45
+Ireland,2007,4.154,15.295221,Expanding,2,B,XGB,45
+Ireland,2008,5.489,14.505224,Expanding,2,B,XGB,45
+Ireland,2009,7.055,12.513615,Expanding,2,B,XGB,45
+Ireland,2010,6.468,14.568281,Expanding,2,B,XGB,45
+Israel,2006,0.069,11.396834,Expanding,2,B,XGB,45
+Israel,2007,0.061,11.587025,Expanding,2,B,XGB,45
+Israel,2008,0.07,11.781731,Expanding,2,B,XGB,45
+Israel,2009,0.154,11.946259,Expanding,2,B,XGB,45
+Israel,2010,0.23,12.760056,Expanding,2,B,XGB,45
+Italy,2006,6.73,8.560891,Expanding,2,B,XGB,45
+Italy,2007,6.432,8.502464,Expanding,2,B,XGB,45
+Italy,2008,8.195,8.684499,Expanding,2,B,XGB,45
+Italy,2009,10.586,8.560891,Expanding,2,B,XGB,45
+Italy,2010,11.431,8.38921,Expanding,2,B,XGB,45
+Japan,2006,5.31,8.747307,Expanding,2,B,XGB,45
+Japan,2007,4.764,9.679071,Expanding,2,B,XGB,45
+Japan,2008,4.833,10.894022,Expanding,2,B,XGB,45
+Japan,2009,5.023,10.433602,Expanding,2,B,XGB,45
+Japan,2010,5.724,10.270955,Expanding,2,B,XGB,45
+Kazakhstan,2006,4.047,6.282104,Expanding,2,B,XGB,45
+Kazakhstan,2007,3.818,6.3260007,Expanding,2,B,XGB,45
+Kazakhstan,2008,3.285,6.3745046,Expanding,2,B,XGB,45
+Kazakhstan,2009,3.355,6.410235,Expanding,2,B,XGB,45
+Kazakhstan,2010,3.624,6.3745046,Expanding,2,B,XGB,45
+Latvia,2006,17.916,14.585392,Expanding,2,B,XGB,45
+Latvia,2007,17.49,14.561912,Expanding,2,B,XGB,45
+Latvia,2008,19.6,13.500477,Expanding,2,B,XGB,45
+Latvia,2009,22.802,14.341744,Expanding,2,B,XGB,45
+Latvia,2010,20.997,11.238824,Expanding,2,B,XGB,45
+Lithuania,2006,1.643,8.86442,Expanding,2,B,XGB,45
+Lithuania,2007,2.323,8.456709,Expanding,2,B,XGB,45
+Lithuania,2008,2.503,8.814989,Expanding,2,B,XGB,45
+Lithuania,2009,2.831,8.814989,Expanding,2,B,XGB,45
+Lithuania,2010,4.735,17.141407,Expanding,2,B,XGB,45
+Luxembourg,2006,1.391,3.1784964,Expanding,2,B,XGB,45
+Luxembourg,2007,2.558,7.774495,Expanding,2,B,XGB,45
+Luxembourg,2008,2.665,10.105708,Expanding,2,B,XGB,45
+Luxembourg,2009,2.63,9.822751,Expanding,2,B,XGB,45
+Luxembourg,2010,2.5,9.822751,Expanding,2,B,XGB,45
+Malaysia,2006,2.377,4.538908,Expanding,2,B,XGB,45
+Malaysia,2007,2.181,4.538908,Expanding,2,B,XGB,45
+Malaysia,2008,2.678,4.538908,Expanding,2,B,XGB,45
+Malaysia,2009,2.629,4.5343866,Expanding,2,B,XGB,45
+Malaysia,2010,2.33,4.8633146,Expanding,2,B,XGB,45
+Mexico,2006,5.299,13.687477,Expanding,2,B,XGB,45
+Mexico,2007,4.92,15.603422,Expanding,2,B,XGB,45
+Mexico,2008,6.208,15.423196,Expanding,2,B,XGB,45
+Mexico,2009,4.632,14.19859,Expanding,2,B,XGB,45
+Mexico,2010,6.029,20.20239,Expanding,2,B,XGB,45
+Morocco,2006,2.015,15.406595,Expanding,2,B,XGB,45
+Morocco,2007,2.046,14.780494,Expanding,2,B,XGB,45
+Morocco,2008,1.894,14.17206,Expanding,2,B,XGB,45
+Morocco,2009,4.702,15.523438,Expanding,2,B,XGB,45
+Morocco,2010,5.875,14.505494,Expanding,2,B,XGB,45
+Netherlands,2006,2.315,4.3861594,Expanding,2,B,XGB,45
+Netherlands,2007,2.417,5.3543363,Expanding,2,B,XGB,45
+Netherlands,2008,2.913,4.3199854,Expanding,2,B,XGB,45
+Netherlands,2009,3.43,4.3199854,Expanding,2,B,XGB,45
+Netherlands,2010,3.136,4.3199854,Expanding,2,B,XGB,45
+New Zealand,2006,34.872,18.837135,Expanding,2,B,XGB,45
+New Zealand,2007,35.474,18.465078,Expanding,2,B,XGB,45
+New Zealand,2008,34.491,18.694086,Expanding,2,B,XGB,45
+New Zealand,2009,37.97,18.872152,Expanding,2,B,XGB,45
+New Zealand,2010,38.803,18.872152,Expanding,2,B,XGB,45
+North Macedonia,2006,14.141,11.368396,Expanding,2,B,XGB,45
+North Macedonia,2007,8.661,11.081082,Expanding,2,B,XGB,45
+North Macedonia,2008,7.438,11.731133,Expanding,2,B,XGB,45
+North Macedonia,2009,11.347,12.408918,Expanding,2,B,XGB,45
+North Macedonia,2010,19.775,11.349651,Expanding,2,B,XGB,45
+Norway,2006,66.739,32.33364,Expanding,2,B,XGB,45
+Norway,2007,69.299,34.461025,Expanding,2,B,XGB,45
+Norway,2008,70.057,28.424711,Expanding,2,B,XGB,45
+Norway,2009,67.998,27.049904,Expanding,2,B,XGB,45
+Norway,2010,65.738,20.501202,Expanding,2,B,XGB,45
+Pakistan,2006,12.633,11.779885,Expanding,2,B,XGB,45
+Pakistan,2007,12.365,12.585521,Expanding,2,B,XGB,45
+Pakistan,2008,10.553,13.8701,Expanding,2,B,XGB,45
+Pakistan,2009,10.886,13.40183,Expanding,2,B,XGB,45
+Pakistan,2010,11.175,11.081816,Expanding,2,B,XGB,45
+Peru,2006,34.891,15.226696,Expanding,2,B,XGB,45
+Peru,2007,31.92,15.073391,Expanding,2,B,XGB,45
+Peru,2008,28.834,14.942984,Expanding,2,B,XGB,45
+Peru,2009,29.686,15.246876,Expanding,2,B,XGB,45
+Peru,2010,26.665,15.230533,Expanding,2,B,XGB,45
+Philippines,2006,18.689,8.631014,Expanding,2,B,XGB,45
+Philippines,2007,16.632,8.092716,Expanding,2,B,XGB,45
+Philippines,2008,17.64,7.98628,Expanding,2,B,XGB,45
+Philippines,2009,17.199,7.7788286,Expanding,2,B,XGB,45
+Philippines,2010,14.876,7.324764,Expanding,2,B,XGB,45
+Poland,2006,1.249,4.373362,Expanding,2,B,XGB,45
+Poland,2007,1.562,4.373362,Expanding,2,B,XGB,45
+Poland,2008,2.208,4.373362,Expanding,2,B,XGB,45
+Poland,2009,3.066,5.4832253,Expanding,2,B,XGB,45
+Poland,2010,3.454,4.373362,Expanding,2,B,XGB,45
+Portugal,2006,15.573,13.136377,Expanding,2,B,XGB,45
+Portugal,2007,16.144,13.0779505,Expanding,2,B,XGB,45
+Portugal,2008,15.147,13.557723,Expanding,2,B,XGB,45
+Portugal,2009,18.849,13.035777,Expanding,2,B,XGB,45
+Portugal,2010,27.393,13.035777,Expanding,2,B,XGB,45
+Romania,2006,11.173,7.9320283,Expanding,2,B,XGB,45
+Romania,2007,10.139,8.405237,Expanding,2,B,XGB,45
+Romania,2008,10.973,16.236094,Expanding,2,B,XGB,45
+Romania,2009,11.454,17.054901,Expanding,2,B,XGB,45
+Romania,2010,14.469,17.26526,Expanding,2,B,XGB,45
+Russia,2006,6.31,5.5255938,Expanding,2,B,XGB,45
+Russia,2007,6.371,5.3145375,Expanding,2,B,XGB,45
+Russia,2008,5.867,5.488503,Expanding,2,B,XGB,45
+Russia,2009,6.485,5.354102,Expanding,2,B,XGB,45
+Russia,2010,5.932,5.488503,Expanding,2,B,XGB,45
+Slovakia,2006,6.482,8.71913,Expanding,2,B,XGB,45
+Slovakia,2007,7.169,8.931259,Expanding,2,B,XGB,45
+Slovakia,2008,6.531,8.751867,Expanding,2,B,XGB,45
+Slovakia,2009,7.752,8.813417,Expanding,2,B,XGB,45
+Slovakia,2010,8.702,8.647577,Expanding,2,B,XGB,45
+Slovenia,2006,12.315,9.123054,Expanding,2,B,XGB,45
+Slovenia,2007,11.383,8.960355,Expanding,2,B,XGB,45
+Slovenia,2008,13.359,9.651271,Expanding,2,B,XGB,45
+Slovenia,2009,16.353,9.123054,Expanding,2,B,XGB,45
+Slovenia,2010,15.926,8.960355,Expanding,2,B,XGB,45
+South Africa,2006,0.731,4.329879,Expanding,2,B,XGB,45
+South Africa,2007,0.76,4.2990403,Expanding,2,B,XGB,45
+South Africa,2008,0.39,4.2990403,Expanding,2,B,XGB,45
+South Africa,2009,0.409,4.294519,Expanding,2,B,XGB,45
+South Africa,2010,0.326,4.4901085,Expanding,2,B,XGB,45
+South Korea,2006,0.45,4.567302,Expanding,2,B,XGB,45
+South Korea,2007,0.504,4.567302,Expanding,2,B,XGB,45
+South Korea,2008,0.529,4.567302,Expanding,2,B,XGB,45
+South Korea,2009,0.57,4.602638,Expanding,2,B,XGB,45
+South Korea,2010,0.662,4.285497,Expanding,2,B,XGB,45
+Spain,2006,8.361,8.745226,Expanding,2,B,XGB,45
+Spain,2007,9.065,9.658188,Expanding,2,B,XGB,45
+Spain,2008,9.948,9.004927,Expanding,2,B,XGB,45
+Spain,2009,12.662,9.829869,Expanding,2,B,XGB,45
+Spain,2010,16.743,8.7030525,Expanding,2,B,XGB,45
+Sri Lanka,2007,16.629,11.856316,Expanding,2,B,XGB,45
+Sweden,2006,32.325,23.272198,Expanding,2,B,XGB,45
+Sweden,2007,34.601,23.272198,Expanding,2,B,XGB,45
+Sweden,2008,37.008,23.236471,Expanding,2,B,XGB,45
+Sweden,2009,39.18,23.330328,Expanding,2,B,XGB,45
+Sweden,2010,38.56,21.360386,Expanding,2,B,XGB,45
+Switzerland,2006,26.049,14.62564,Expanding,2,B,XGB,45
+Switzerland,2007,29.712,13.427663,Expanding,2,B,XGB,45
+Switzerland,2008,29.264,13.257277,Expanding,2,B,XGB,45
+Switzerland,2009,28.949,13.102633,Expanding,2,B,XGB,45
+Switzerland,2010,29.909,14.046503,Expanding,2,B,XGB,45
+Taiwan,2006,1.477,4.9061356,Expanding,2,B,XGB,45
+Taiwan,2007,1.599,4.9061356,Expanding,2,B,XGB,45
+Taiwan,2008,1.578,4.9061356,Expanding,2,B,XGB,45
+Taiwan,2009,1.525,4.6346064,Expanding,2,B,XGB,45
+Taiwan,2010,1.593,4.822209,Expanding,2,B,XGB,45
+Thailand,2006,2.977,11.68218,Expanding,2,B,XGB,45
+Thailand,2007,2.964,11.000345,Expanding,2,B,XGB,45
+Thailand,2008,3.019,11.545884,Expanding,2,B,XGB,45
+Thailand,2009,3.156,10.414338,Expanding,2,B,XGB,45
+Thailand,2010,2.904,10.33812,Expanding,2,B,XGB,45
+Trinidad and Tobago,2010,0.005,12.788078,Expanding,2,B,XGB,45
+Turkey,2006,11.477,11.2458935,Expanding,2,B,XGB,45
+Turkey,2007,8.792,12.124113,Expanding,2,B,XGB,45
+Turkey,2008,8.227,12.702758,Expanding,2,B,XGB,45
+Turkey,2009,8.93,12.016865,Expanding,2,B,XGB,45
+Turkey,2010,12.286,12.796952,Expanding,2,B,XGB,45
+Ukraine,2006,2.263,3.594897,Expanding,2,B,XGB,45
+Ukraine,2007,1.836,4.048633,Expanding,2,B,XGB,45
+Ukraine,2008,2.133,4.048633,Expanding,2,B,XGB,45
+Ukraine,2009,2.548,3.5412607,Expanding,2,B,XGB,45
+Ukraine,2010,2.61,3.5591664,Expanding,2,B,XGB,45
+United Kingdom,2006,2.121,9.829869,Expanding,2,B,XGB,45
+United Kingdom,2007,2.423,10.774935,Expanding,2,B,XGB,45
+United Kingdom,2008,2.91,10.774935,Expanding,2,B,XGB,45
+United Kingdom,2009,3.549,11.447688,Expanding,2,B,XGB,45
+United Kingdom,2010,3.671,9.80735,Expanding,2,B,XGB,45
+United States,2006,4.679,5.0611467,Expanding,2,B,XGB,45
+United States,2007,4.373,5.0611467,Expanding,2,B,XGB,45
+United States,2008,5.005,5.0611467,Expanding,2,B,XGB,45
+United States,2009,5.8,5.0611467,Expanding,2,B,XGB,45
+United States,2010,5.841,5.0611467,Expanding,2,B,XGB,45
+Uzbekistan,2006,3.159,5.8945475,Expanding,2,B,XGB,45
+Uzbekistan,2007,3.236,5.577421,Expanding,2,B,XGB,45
+Uzbekistan,2008,2.329,5.928288,Expanding,2,B,XGB,45
+Uzbekistan,2009,3.448,6.10575,Expanding,2,B,XGB,45
+Uzbekistan,2010,4.281,7.798083,Expanding,2,B,XGB,45
+Venezuela,2006,24.402,10.727262,Expanding,2,B,XGB,45
+Venezuela,2007,23.413,4.582445,Expanding,2,B,XGB,45
+Venezuela,2008,24.759,4.5746384,Expanding,2,B,XGB,45
+Venezuela,2009,24.416,6.7403846,Expanding,2,B,XGB,45
+Venezuela,2010,22.484,4.5343866,Expanding,2,B,XGB,45
+Vietnam,2006,16.607,15.616026,Expanding,2,B,XGB,45
+Vietnam,2007,17.202,14.826625,Expanding,2,B,XGB,45
+Vietnam,2008,16.01,14.727726,Expanding,2,B,XGB,45
+Vietnam,2009,17.948,15.23095,Expanding,2,B,XGB,45
+Vietnam,2010,14.712,11.766501,Expanding,2,B,XGB,45

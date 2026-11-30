@@ -1,0 +1,246 @@
+design,Set,model,year,Acc,n
+Expanding,-,Persistence,2001,0.9394,66.0
+Expanding,-,Persistence,2002,0.9242,66.0
+Expanding,-,Persistence,2003,0.8788,66.0
+Expanding,-,Persistence,2004,0.9394,66.0
+Expanding,-,Persistence,2005,0.8939,66.0
+Expanding,-,Persistence,2006,0.9545,66.0
+Expanding,-,Persistence,2007,0.8788,66.0
+Expanding,-,Persistence,2008,0.9254,67.0
+Expanding,-,Persistence,2009,0.9552,67.0
+Expanding,-,Persistence,2010,0.9412,68.0
+Expanding,-,Persistence,2011,0.9412,68.0
+Expanding,-,Persistence,2012,0.9412,68.0
+Expanding,-,Persistence,2013,0.9412,68.0
+Expanding,-,Persistence,2014,0.9412,68.0
+Expanding,-,Persistence,2015,0.9412,68.0
+Expanding,-,Persistence,2016,0.9118,68.0
+Expanding,-,Persistence,2017,0.9118,68.0
+Expanding,A (leaky),Logit,2001,0.8636,66.0
+Expanding,A (leaky),Logit,2002,0.8485,66.0
+Expanding,A (leaky),Logit,2003,0.9091,66.0
+Expanding,A (leaky),Logit,2004,0.8939,66.0
+Expanding,A (leaky),Logit,2005,0.8485,66.0
+Expanding,A (leaky),Logit,2006,0.9091,66.0
+Expanding,A (leaky),Logit,2007,0.8939,66.0
+Expanding,A (leaky),Logit,2008,0.8657,67.0
+Expanding,A (leaky),Logit,2009,0.9254,67.0
+Expanding,A (leaky),Logit,2010,0.8529,68.0
+Expanding,A (leaky),Logit,2011,0.8971,68.0
+Expanding,A (leaky),Logit,2012,0.8824,68.0
+Expanding,A (leaky),Logit,2013,0.8676,68.0
+Expanding,A (leaky),Logit,2014,0.8676,68.0
+Expanding,A (leaky),Logit,2015,0.7941,68.0
+Expanding,A (leaky),Logit,2016,0.8235,68.0
+Expanding,A (leaky),Logit,2017,0.7941,68.0
+Expanding,A (leaky),RF,2001,0.7333,66.0
+Expanding,A (leaky),RF,2002,0.7364,66.0
+Expanding,A (leaky),RF,2003,0.7152,66.0
+Expanding,A (leaky),RF,2004,0.6758,66.0
+Expanding,A (leaky),RF,2005,0.6333,66.0
+Expanding,A (leaky),RF,2006,0.7364,66.0
+Expanding,A (leaky),RF,2007,0.6727,66.0
+Expanding,A (leaky),RF,2008,0.7164,67.0
+Expanding,A (leaky),RF,2009,0.6925,67.0
+Expanding,A (leaky),RF,2010,0.7176,68.0
+Expanding,A (leaky),RF,2011,0.8529,68.0
+Expanding,A (leaky),RF,2012,0.7853,68.0
+Expanding,A (leaky),RF,2013,0.7853,68.0
+Expanding,A (leaky),RF,2014,0.7941,68.0
+Expanding,A (leaky),RF,2015,0.7618,68.0
+Expanding,A (leaky),RF,2016,0.7412,68.0
+Expanding,A (leaky),RF,2017,0.7647,68.0
+Expanding,A (leaky),XGB,2001,0.7697,66.0
+Expanding,A (leaky),XGB,2002,0.8,66.0
+Expanding,A (leaky),XGB,2003,0.7364,66.0
+Expanding,A (leaky),XGB,2004,0.7424,66.0
+Expanding,A (leaky),XGB,2005,0.697,66.0
+Expanding,A (leaky),XGB,2006,0.803,66.0
+Expanding,A (leaky),XGB,2007,0.7909,66.0
+Expanding,A (leaky),XGB,2008,0.7791,67.0
+Expanding,A (leaky),XGB,2009,0.803,67.0
+Expanding,A (leaky),XGB,2010,0.7882,68.0
+Expanding,A (leaky),XGB,2011,0.8882,68.0
+Expanding,A (leaky),XGB,2012,0.8529,68.0
+Expanding,A (leaky),XGB,2013,0.8324,68.0
+Expanding,A (leaky),XGB,2014,0.8735,68.0
+Expanding,A (leaky),XGB,2015,0.8118,68.0
+Expanding,A (leaky),XGB,2016,0.8088,68.0
+Expanding,A (leaky),XGB,2017,0.8029,68.0
+Expanding,B,Logit,2001,0.5303,66.0
+Expanding,B,Logit,2002,0.5,66.0
+Expanding,B,Logit,2003,0.5303,66.0
+Expanding,B,Logit,2004,0.5758,66.0
+Expanding,B,Logit,2005,0.5303,66.0
+Expanding,B,Logit,2006,0.6818,66.0
+Expanding,B,Logit,2007,0.6061,66.0
+Expanding,B,Logit,2008,0.6119,67.0
+Expanding,B,Logit,2009,0.5522,67.0
+Expanding,B,Logit,2010,0.5882,68.0
+Expanding,B,Logit,2011,0.5735,68.0
+Expanding,B,Logit,2012,0.5735,68.0
+Expanding,B,Logit,2013,0.5735,68.0
+Expanding,B,Logit,2014,0.5735,68.0
+Expanding,B,Logit,2015,0.5147,68.0
+Expanding,B,Logit,2016,0.5,68.0
+Expanding,B,Logit,2017,0.5147,68.0
+Expanding,B,RF,2001,0.7182,66.0
+Expanding,B,RF,2002,0.7091,66.0
+Expanding,B,RF,2003,0.7,66.0
+Expanding,B,RF,2004,0.6606,66.0
+Expanding,B,RF,2005,0.6242,66.0
+Expanding,B,RF,2006,0.7,66.0
+Expanding,B,RF,2007,0.6364,66.0
+Expanding,B,RF,2008,0.6269,67.0
+Expanding,B,RF,2009,0.6239,67.0
+Expanding,B,RF,2010,0.6324,68.0
+Expanding,B,RF,2011,0.7147,68.0
+Expanding,B,RF,2012,0.7,68.0
+Expanding,B,RF,2013,0.6735,68.0
+Expanding,B,RF,2014,0.6824,68.0
+Expanding,B,RF,2015,0.6265,68.0
+Expanding,B,RF,2016,0.6794,68.0
+Expanding,B,RF,2017,0.7059,68.0
+Expanding,B,XGB,2001,0.7182,66.0
+Expanding,B,XGB,2002,0.7242,66.0
+Expanding,B,XGB,2003,0.7,66.0
+Expanding,B,XGB,2004,0.6939,66.0
+Expanding,B,XGB,2005,0.6273,66.0
+Expanding,B,XGB,2006,0.7,66.0
+Expanding,B,XGB,2007,0.6576,66.0
+Expanding,B,XGB,2008,0.6567,67.0
+Expanding,B,XGB,2009,0.6448,67.0
+Expanding,B,XGB,2010,0.65,68.0
+Expanding,B,XGB,2011,0.7235,68.0
+Expanding,B,XGB,2012,0.6941,68.0
+Expanding,B,XGB,2013,0.6735,68.0
+Expanding,B,XGB,2014,0.6765,68.0
+Expanding,B,XGB,2015,0.6118,68.0
+Expanding,B,XGB,2016,0.6559,68.0
+Expanding,B,XGB,2017,0.7118,68.0
+Rolling,-,Persistence,2000,0.9697,66.0
+Rolling,-,Persistence,2001,0.9394,66.0
+Rolling,-,Persistence,2002,0.9242,66.0
+Rolling,-,Persistence,2003,0.8788,66.0
+Rolling,-,Persistence,2004,0.9394,66.0
+Rolling,-,Persistence,2005,0.8939,66.0
+Rolling,-,Persistence,2006,0.9545,66.0
+Rolling,-,Persistence,2007,0.8788,66.0
+Rolling,-,Persistence,2008,0.9254,67.0
+Rolling,-,Persistence,2009,0.9552,67.0
+Rolling,-,Persistence,2010,0.9412,68.0
+Rolling,-,Persistence,2011,0.9412,68.0
+Rolling,-,Persistence,2012,0.9412,68.0
+Rolling,-,Persistence,2013,0.9412,68.0
+Rolling,-,Persistence,2014,0.9412,68.0
+Rolling,-,Persistence,2015,0.9412,68.0
+Rolling,-,Persistence,2016,0.9118,68.0
+Rolling,-,Persistence,2017,0.9118,68.0
+Rolling,A (leaky),Logit,2000,0.9242,66.0
+Rolling,A (leaky),Logit,2001,0.8485,66.0
+Rolling,A (leaky),Logit,2002,0.8485,66.0
+Rolling,A (leaky),Logit,2003,0.8788,66.0
+Rolling,A (leaky),Logit,2004,0.8788,66.0
+Rolling,A (leaky),Logit,2005,0.9091,66.0
+Rolling,A (leaky),Logit,2006,0.9394,66.0
+Rolling,A (leaky),Logit,2007,0.9242,66.0
+Rolling,A (leaky),Logit,2008,0.9254,67.0
+Rolling,A (leaky),Logit,2009,0.9701,67.0
+Rolling,A (leaky),Logit,2010,0.8824,68.0
+Rolling,A (leaky),Logit,2011,0.8824,68.0
+Rolling,A (leaky),Logit,2012,0.8382,68.0
+Rolling,A (leaky),Logit,2013,0.8088,68.0
+Rolling,A (leaky),Logit,2014,0.7941,68.0
+Rolling,A (leaky),Logit,2015,0.7941,68.0
+Rolling,A (leaky),Logit,2016,0.8088,68.0
+Rolling,A (leaky),Logit,2017,0.7647,68.0
+Rolling,A (leaky),RF,2000,0.7667,66.0
+Rolling,A (leaky),RF,2001,0.7606,66.0
+Rolling,A (leaky),RF,2002,0.7364,66.0
+Rolling,A (leaky),RF,2003,0.7182,66.0
+Rolling,A (leaky),RF,2004,0.7242,66.0
+Rolling,A (leaky),RF,2005,0.6394,66.0
+Rolling,A (leaky),RF,2006,0.6758,66.0
+Rolling,A (leaky),RF,2007,0.603,66.0
+Rolling,A (leaky),RF,2008,0.6567,67.0
+Rolling,A (leaky),RF,2009,0.6418,67.0
+Rolling,A (leaky),RF,2010,0.8294,68.0
+Rolling,A (leaky),RF,2011,0.8559,68.0
+Rolling,A (leaky),RF,2012,0.8,68.0
+Rolling,A (leaky),RF,2013,0.8088,68.0
+Rolling,A (leaky),RF,2014,0.8353,68.0
+Rolling,A (leaky),RF,2015,0.8559,68.0
+Rolling,A (leaky),RF,2016,0.7941,68.0
+Rolling,A (leaky),RF,2017,0.7706,68.0
+Rolling,A (leaky),XGB,2000,0.8,66.0
+Rolling,A (leaky),XGB,2001,0.7758,66.0
+Rolling,A (leaky),XGB,2002,0.7485,66.0
+Rolling,A (leaky),XGB,2003,0.7273,66.0
+Rolling,A (leaky),XGB,2004,0.7394,66.0
+Rolling,A (leaky),XGB,2005,0.7424,66.0
+Rolling,A (leaky),XGB,2006,0.7758,66.0
+Rolling,A (leaky),XGB,2007,0.7515,66.0
+Rolling,A (leaky),XGB,2008,0.7433,67.0
+Rolling,A (leaky),XGB,2009,0.7433,67.0
+Rolling,A (leaky),XGB,2010,0.85,68.0
+Rolling,A (leaky),XGB,2011,0.8971,68.0
+Rolling,A (leaky),XGB,2012,0.85,68.0
+Rolling,A (leaky),XGB,2013,0.8412,68.0
+Rolling,A (leaky),XGB,2014,0.85,68.0
+Rolling,A (leaky),XGB,2015,0.8441,68.0
+Rolling,A (leaky),XGB,2016,0.7853,68.0
+Rolling,A (leaky),XGB,2017,0.7176,68.0
+Rolling,B,Logit,2000,0.5909,66.0
+Rolling,B,Logit,2001,0.5455,66.0
+Rolling,B,Logit,2002,0.5152,66.0
+Rolling,B,Logit,2003,0.5606,66.0
+Rolling,B,Logit,2004,0.5606,66.0
+Rolling,B,Logit,2005,0.5909,66.0
+Rolling,B,Logit,2006,0.6364,66.0
+Rolling,B,Logit,2007,0.5909,66.0
+Rolling,B,Logit,2008,0.597,67.0
+Rolling,B,Logit,2009,0.597,67.0
+Rolling,B,Logit,2010,0.6471,68.0
+Rolling,B,Logit,2011,0.6912,68.0
+Rolling,B,Logit,2012,0.5882,68.0
+Rolling,B,Logit,2013,0.5882,68.0
+Rolling,B,Logit,2014,0.6176,68.0
+Rolling,B,Logit,2015,0.6176,68.0
+Rolling,B,Logit,2016,0.5882,68.0
+Rolling,B,Logit,2017,0.5882,68.0
+Rolling,B,RF,2000,0.7697,66.0
+Rolling,B,RF,2001,0.7303,66.0
+Rolling,B,RF,2002,0.6576,66.0
+Rolling,B,RF,2003,0.6909,66.0
+Rolling,B,RF,2004,0.6061,66.0
+Rolling,B,RF,2005,0.6879,66.0
+Rolling,B,RF,2006,0.7212,66.0
+Rolling,B,RF,2007,0.6515,66.0
+Rolling,B,RF,2008,0.6746,67.0
+Rolling,B,RF,2009,0.6687,67.0
+Rolling,B,RF,2010,0.7441,68.0
+Rolling,B,RF,2011,0.7412,68.0
+Rolling,B,RF,2012,0.7324,68.0
+Rolling,B,RF,2013,0.6794,68.0
+Rolling,B,RF,2014,0.6588,68.0
+Rolling,B,RF,2015,0.6941,68.0
+Rolling,B,RF,2016,0.6706,68.0
+Rolling,B,RF,2017,0.6706,68.0
+Rolling,B,XGB,2000,0.7606,66.0
+Rolling,B,XGB,2001,0.7242,66.0
+Rolling,B,XGB,2002,0.6879,66.0
+Rolling,B,XGB,2003,0.7152,66.0
+Rolling,B,XGB,2004,0.7212,66.0
+Rolling,B,XGB,2005,0.6697,66.0
+Rolling,B,XGB,2006,0.7273,66.0
+Rolling,B,XGB,2007,0.6758,66.0
+Rolling,B,XGB,2008,0.6896,67.0
+Rolling,B,XGB,2009,0.6806,67.0
+Rolling,B,XGB,2010,0.7471,68.0
+Rolling,B,XGB,2011,0.7471,68.0
+Rolling,B,XGB,2012,0.7059,68.0
+Rolling,B,XGB,2013,0.6824,68.0
+Rolling,B,XGB,2014,0.6824,68.0
+Rolling,B,XGB,2015,0.6794,68.0
+Rolling,B,XGB,2016,0.6647,68.0
+Rolling,B,XGB,2017,0.6588,68.0

@@ -1,0 +1,1 @@
+{"design": "Rolling", "fold": 4, "featset": "A", "model": "RF", "seed": 44, "n_train": 334, "n_test": 340, "RMSE": 7.537331509610571, "MAE": 4.2303676488302395, "R2": 0.6455353837251108, "Clipped": 0, "inner_cv_rmse": 9.7571828326124, "best_params": {"est__n_estimators": 500, "est__min_samples_leaf": 5, "est__max_features": 1.0, "est__max_depth": 8}, "seconds": 7.615011930465698}

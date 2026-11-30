@@ -1,0 +1,1 @@
+{"design": "Rolling", "fold": 3, "featset": "B", "model": "Ridge", "seed": 42, "variant": "log1p", "n_train": 330, "n_test": 334, "RMSE": 12.92508530925242, "MAE": 9.376143980078892, "R2": 0.031541317974252636, "Clipped": 0, "inner_cv_rmse": 12.772116073892217, "best_params": {"est__alpha": 659.871107205407}, "seconds": 0.23254084587097168}

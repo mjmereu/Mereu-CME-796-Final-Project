@@ -1,0 +1,49 @@
+Q,design,Set,metric,A,B,n_countries,n_nonzero,median_diff_A_minus_B,better_by_median,p_raw,p_holm,family
+Q1,Expanding,B,MAE,Ridge,RF,71,71,0.838,RF,0.0004,0.0012,PRIMARY (Set B)
+Q1,Expanding,B,MAE,Ridge,XGB,71,71,1.248,XGB,0.00114,0.00227,PRIMARY (Set B)
+Q1,Expanding,B,MAE,RF,XGB,71,71,0.109,XGB,0.02861,0.02861,PRIMARY (Set B)
+Q1,Expanding,B,MAE,Ridge,Last known share,71,71,5.769,Last known share,0.0,0.0,PRIMARY (Set B)
+Q1,Expanding,B,MAE,RF,Last known share,71,71,4.385,Last known share,0.0,0.0,PRIMARY (Set B)
+Q1,Expanding,B,MAE,XGB,Last known share,71,71,3.776,Last known share,0.0,0.0,PRIMARY (Set B)
+Q2,Expanding,B,Acc,Logit,RF,68,59,-0.018,RF,0.01505,0.03011,PRIMARY (Set B)
+Q2,Expanding,B,Acc,Logit,XGB,68,56,-0.035,XGB,0.00736,0.02209,PRIMARY (Set B)
+Q2,Expanding,B,Acc,RF,XGB,68,48,0.0,tie,0.67033,0.67033,PRIMARY (Set B)
+Q2,Expanding,B,Acc,Logit,Persistence,68,53,-0.294,Persistence,0.0,0.0,PRIMARY (Set B)
+Q2,Expanding,B,Acc,RF,Persistence,68,53,-0.141,Persistence,0.0,0.0,PRIMARY (Set B)
+Q2,Expanding,B,Acc,XGB,Persistence,68,52,-0.146,Persistence,0.0,0.0,PRIMARY (Set B)
+Q1,Expanding,A (leaky),MAE,Ridge,RF,71,71,-2.208,Ridge,0.0,0.0,"SECONDARY (Set A, leaky)"
+Q1,Expanding,A (leaky),MAE,Ridge,XGB,71,71,-1.618,Ridge,0.0,0.0,"SECONDARY (Set A, leaky)"
+Q1,Expanding,A (leaky),MAE,RF,XGB,71,71,0.644,XGB,1e-05,1e-05,"SECONDARY (Set A, leaky)"
+Q1,Expanding,A (leaky),MAE,Ridge,Last known share,71,71,-0.297,Ridge,0.3653,0.3653,"SECONDARY (Set A, leaky)"
+Q1,Expanding,A (leaky),MAE,RF,Last known share,71,71,1.435,Last known share,0.0,0.0,"SECONDARY (Set A, leaky)"
+Q1,Expanding,A (leaky),MAE,XGB,Last known share,71,71,1.211,Last known share,0.0,0.0,"SECONDARY (Set A, leaky)"
+Q2,Expanding,A (leaky),Acc,Logit,RF,68,51,0.059,Logit,3e-05,0.00013,"SECONDARY (Set A, leaky)"
+Q2,Expanding,A (leaky),Acc,Logit,XGB,68,47,0.006,Logit,0.00315,0.0063,"SECONDARY (Set A, leaky)"
+Q2,Expanding,A (leaky),Acc,RF,XGB,68,53,-0.018,XGB,0.00046,0.00139,"SECONDARY (Set A, leaky)"
+Q2,Expanding,A (leaky),Acc,Logit,Persistence,68,28,0.0,tie,0.00521,0.0063,"SECONDARY (Set A, leaky)"
+Q2,Expanding,A (leaky),Acc,RF,Persistence,68,54,-0.118,Persistence,0.0,0.0,"SECONDARY (Set A, leaky)"
+Q2,Expanding,A (leaky),Acc,XGB,Persistence,68,49,-0.041,Persistence,0.0,0.0,"SECONDARY (Set A, leaky)"
+Q1,Rolling,B,MAE,Ridge,RF,75,75,1.394,RF,4e-05,0.00013,PRIMARY (Set B)
+Q1,Rolling,B,MAE,Ridge,XGB,75,75,1.385,XGB,4e-05,0.00013,PRIMARY (Set B)
+Q1,Rolling,B,MAE,RF,XGB,75,75,0.403,XGB,0.00623,0.00623,PRIMARY (Set B)
+Q1,Rolling,B,MAE,Ridge,Last known share,75,75,6.24,Last known share,0.0,0.0,PRIMARY (Set B)
+Q1,Rolling,B,MAE,RF,Last known share,75,75,4.656,Last known share,0.0,0.0,PRIMARY (Set B)
+Q1,Rolling,B,MAE,XGB,Last known share,75,75,3.973,Last known share,0.0,0.0,PRIMARY (Set B)
+Q2,Rolling,B,Acc,Logit,RF,68,59,-0.05,RF,0.00994,0.01988,PRIMARY (Set B)
+Q2,Rolling,B,Acc,Logit,XGB,68,61,-0.056,XGB,0.00319,0.00957,PRIMARY (Set B)
+Q2,Rolling,B,Acc,RF,XGB,68,53,0.0,tie,0.31695,0.31695,PRIMARY (Set B)
+Q2,Rolling,B,Acc,Logit,Persistence,68,57,-0.278,Persistence,0.0,0.0,PRIMARY (Set B)
+Q2,Rolling,B,Acc,RF,Persistence,68,50,-0.106,Persistence,0.0,0.0,PRIMARY (Set B)
+Q2,Rolling,B,Acc,XGB,Persistence,68,55,-0.117,Persistence,0.0,0.0,PRIMARY (Set B)
+Q1,Rolling,A (leaky),MAE,Ridge,RF,75,75,-2.541,Ridge,0.0,0.0,"SECONDARY (Set A, leaky)"
+Q1,Rolling,A (leaky),MAE,Ridge,XGB,75,75,-1.846,Ridge,0.0,0.0,"SECONDARY (Set A, leaky)"
+Q1,Rolling,A (leaky),MAE,RF,XGB,75,75,0.931,XGB,0.0,0.0,"SECONDARY (Set A, leaky)"
+Q1,Rolling,A (leaky),MAE,Ridge,Last known share,75,75,-0.085,Ridge,0.93267,0.93267,"SECONDARY (Set A, leaky)"
+Q1,Rolling,A (leaky),MAE,RF,Last known share,75,75,2.135,Last known share,0.0,0.0,"SECONDARY (Set A, leaky)"
+Q1,Rolling,A (leaky),MAE,XGB,Last known share,75,75,1.358,Last known share,0.0,0.0,"SECONDARY (Set A, leaky)"
+Q2,Rolling,A (leaky),Acc,Logit,RF,68,51,0.033,Logit,0.0001,0.00039,"SECONDARY (Set A, leaky)"
+Q2,Rolling,A (leaky),Acc,Logit,XGB,68,53,0.011,Logit,0.0008,0.00241,"SECONDARY (Set A, leaky)"
+Q2,Rolling,A (leaky),Acc,RF,XGB,68,52,0.0,tie,0.02217,0.02217,"SECONDARY (Set A, leaky)"
+Q2,Rolling,A (leaky),Acc,Logit,Persistence,68,28,0.0,tie,0.0081,0.01619,"SECONDARY (Set A, leaky)"
+Q2,Rolling,A (leaky),Acc,RF,Persistence,68,53,-0.111,Persistence,0.0,0.0,"SECONDARY (Set A, leaky)"
+Q2,Rolling,A (leaky),Acc,XGB,Persistence,68,53,-0.067,Persistence,0.0,0.0,"SECONDARY (Set A, leaky)"

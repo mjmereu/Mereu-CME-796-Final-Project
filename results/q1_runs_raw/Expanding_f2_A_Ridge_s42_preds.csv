@@ -1,0 +1,337 @@
+country,year,actual,predicted,design,fold,featset,model,seed
+Algeria,2006,0.163,0.0,Expanding,2,A,Ridge,42
+Algeria,2007,0.16,0.0,Expanding,2,A,Ridge,42
+Algeria,2008,0.188,0.0,Expanding,2,A,Ridge,42
+Algeria,2009,0.213,0.0,Expanding,2,A,Ridge,42
+Algeria,2010,0.115,0.0,Expanding,2,A,Ridge,42
+Argentina,2006,13.45,14.706523863165275,Expanding,2,A,Ridge,42
+Argentina,2007,10.613,11.546715292350349,Expanding,2,A,Ridge,42
+Argentina,2008,10.447,11.369332824467689,Expanding,2,A,Ridge,42
+Argentina,2009,11.798,12.578403054301095,Expanding,2,A,Ridge,42
+Argentina,2010,11.65,11.950200334562192,Expanding,2,A,Ridge,42
+Australia,2006,4.233,7.787452145247478,Expanding,2,A,Ridge,42
+Australia,2007,3.977,7.567815863357827,Expanding,2,A,Ridge,42
+Australia,2008,3.681,7.075532012961321,Expanding,2,A,Ridge,42
+Australia,2009,3.92,6.762667742501485,Expanding,2,A,Ridge,42
+Australia,2010,4.313,7.139093399962437,Expanding,2,A,Ridge,42
+Austria,2006,28.572,30.334471497141877,Expanding,2,A,Ridge,42
+Austria,2007,30.967,31.927930137964864,Expanding,2,A,Ridge,42
+Austria,2008,31.33,32.11027431000314,Expanding,2,A,Ridge,42
+Austria,2009,34.317,32.88142670337083,Expanding,2,A,Ridge,42
+Austria,2010,31.599,30.60519059683235,Expanding,2,A,Ridge,42
+Azerbaijan,2006,4.366,1.2001276057908292,Expanding,2,A,Ridge,42
+Azerbaijan,2007,4.425,1.5505337247866962,Expanding,2,A,Ridge,42
+Azerbaijan,2008,4.116,2.110572032073353,Expanding,2,A,Ridge,42
+Azerbaijan,2009,4.931,2.8013346590462866,Expanding,2,A,Ridge,42
+Azerbaijan,2010,7.42,5.864500426060105,Expanding,2,A,Ridge,42
+Bangladesh,2006,1.048,0.0,Expanding,2,A,Ridge,42
+Bangladesh,2007,1.022,0.0,Expanding,2,A,Ridge,42
+Bangladesh,2008,1.224,0.0,Expanding,2,A,Ridge,42
+Bangladesh,2009,0.513,0.0,Expanding,2,A,Ridge,42
+Bangladesh,2010,0.864,0.0,Expanding,2,A,Ridge,42
+Belarus,2006,0.036,0.0,Expanding,2,A,Ridge,42
+Belarus,2007,0.05,0.0,Expanding,2,A,Ridge,42
+Belarus,2008,0.1,0.0,Expanding,2,A,Ridge,42
+Belarus,2009,0.197,0.0,Expanding,2,A,Ridge,42
+Belarus,2010,0.257,0.0,Expanding,2,A,Ridge,42
+Belgium,2006,1.21,7.159480418134572,Expanding,2,A,Ridge,42
+Belgium,2007,1.415,7.434186835381626,Expanding,2,A,Ridge,42
+Belgium,2008,1.764,7.9373645518614575,Expanding,2,A,Ridge,42
+Belgium,2009,2.555,7.9064202127510095,Expanding,2,A,Ridge,42
+Belgium,2010,3.191,8.487230521647003,Expanding,2,A,Ridge,42
+Brazil,2006,42.398,37.31519564050652,Expanding,2,A,Ridge,42
+Brazil,2007,43.479,37.93919182606572,Expanding,2,A,Ridge,42
+Brazil,2008,42.632,36.09971018888499,Expanding,2,A,Ridge,42
+Brazil,2009,45.542,38.27263084233119,Expanding,2,A,Ridge,42
+Brazil,2010,43.858,36.29118806322462,Expanding,2,A,Ridge,42
+Bulgaria,2006,5.032,5.10155986207584,Expanding,2,A,Ridge,42
+Bulgaria,2007,3.548,3.854343604538718,Expanding,2,A,Ridge,42
+Bulgaria,2008,3.626,4.3157728328951155,Expanding,2,A,Ridge,42
+Bulgaria,2009,5.167,5.1083395572710515,Expanding,2,A,Ridge,42
+Bulgaria,2010,7.689,7.0895179263439845,Expanding,2,A,Ridge,42
+Canada,2006,27.618,34.29252640367206,Expanding,2,A,Ridge,42
+Canada,2007,27.695,34.73236821076521,Expanding,2,A,Ridge,42
+Canada,2008,28.591,35.233149236953324,Expanding,2,A,Ridge,42
+Canada,2009,29.211,35.130405580790374,Expanding,2,A,Ridge,42
+Canada,2010,27.808,34.69896693924571,Expanding,2,A,Ridge,42
+Chile,2006,22.958,21.636005482996065,Expanding,2,A,Ridge,42
+Chile,2007,19.44,15.431287421495865,Expanding,2,A,Ridge,42
+Chile,2008,21.595,17.00665492243086,Expanding,2,A,Ridge,42
+Chile,2009,22.961,17.602949382179965,Expanding,2,A,Ridge,42
+Chile,2010,19.836,14.946289028888286,Expanding,2,A,Ridge,42
+China,2006,5.578,2.6200467254696154,Expanding,2,A,Ridge,42
+China,2007,5.719,2.075420696176568,Expanding,2,A,Ridge,42
+China,2008,7.269,3.4841456278938097,Expanding,2,A,Ridge,42
+China,2009,6.936,2.5794633541004597,Expanding,2,A,Ridge,42
+China,2010,7.616,2.255993164898017,Expanding,2,A,Ridge,42
+Colombia,2006,32.251,33.44710227692054,Expanding,2,A,Ridge,42
+Colombia,2007,32.766,33.96675292527334,Expanding,2,A,Ridge,42
+Colombia,2008,32.606,35.09718304105227,Expanding,2,A,Ridge,42
+Colombia,2009,29.995,30.223902729277945,Expanding,2,A,Ridge,42
+Colombia,2010,28.606,29.494088787457898,Expanding,2,A,Ridge,42
+Croatia,2006,17.524,21.23729850955039,Expanding,2,A,Ridge,42
+Croatia,2007,12.393,15.117578120842941,Expanding,2,A,Ridge,42
+Croatia,2008,15.262,19.067900839980737,Expanding,2,A,Ridge,42
+Croatia,2009,19.717,23.486686855491506,Expanding,2,A,Ridge,42
+Croatia,2010,23.851,26.97781947784614,Expanding,2,A,Ridge,42
+Czechia,2006,1.99,5.197219991726431,Expanding,2,A,Ridge,42
+Czechia,2007,1.966,5.130427372038799,Expanding,2,A,Ridge,42
+Czechia,2008,2.397,5.447798704106814,Expanding,2,A,Ridge,42
+Czechia,2009,3.248,5.8561654777118,Expanding,2,A,Ridge,42
+Czechia,2010,3.894,6.708905771483899,Expanding,2,A,Ridge,42
+Denmark,2006,10.851,10.788220450245689,Expanding,2,A,Ridge,42
+Denmark,2007,12.716,13.15273837742017,Expanding,2,A,Ridge,42
+Denmark,2008,13.08,13.5985530626482,Expanding,2,A,Ridge,42
+Denmark,2009,13.767,13.492327237973639,Expanding,2,A,Ridge,42
+Denmark,2010,16.117,15.629435658592396,Expanding,2,A,Ridge,42
+Ecuador,2006,16.252,20.8156358985346,Expanding,2,A,Ridge,42
+Ecuador,2007,19.557,21.871141266306964,Expanding,2,A,Ridge,42
+Ecuador,2008,22.618,24.10337239224095,Expanding,2,A,Ridge,42
+Ecuador,2009,18.929,20.53088337862667,Expanding,2,A,Ridge,42
+Ecuador,2010,15.956,17.8998241138813,Expanding,2,A,Ridge,42
+Egypt,2006,5.172,1.899917791268015,Expanding,2,A,Ridge,42
+Egypt,2007,5.363,2.432696985905382,Expanding,2,A,Ridge,42
+Egypt,2008,5.414,1.94704896616585,Expanding,2,A,Ridge,42
+Egypt,2009,4.801,1.0699589780475218,Expanding,2,A,Ridge,42
+Egypt,2010,4.462,0.5461638478259303,Expanding,2,A,Ridge,42
+Estonia,2006,0.612,0.0,Expanding,2,A,Ridge,42
+Estonia,2007,0.597,0.0,Expanding,2,A,Ridge,42
+Estonia,2008,0.915,0.0,Expanding,2,A,Ridge,42
+Estonia,2009,2.821,0.6065729906433024,Expanding,2,A,Ridge,42
+Estonia,2010,4.513,2.374021146967463,Expanding,2,A,Ridge,42
+Finland,2006,17.649,17.356523193535097,Expanding,2,A,Ridge,42
+Finland,2007,18.95,18.614320038486667,Expanding,2,A,Ridge,42
+Finland,2008,22.497,21.146021957118172,Expanding,2,A,Ridge,42
+Finland,2009,19.204,17.95921616600365,Expanding,2,A,Ridge,42
+Finland,2010,19.707,18.29865505314869,Expanding,2,A,Ridge,42
+France,2006,5.97,8.992118308304512,Expanding,2,A,Ridge,42
+France,2007,6.639,9.199885480488273,Expanding,2,A,Ridge,42
+France,2008,7.632,9.79440531273064,Expanding,2,A,Ridge,42
+France,2009,7.706,9.514232422270847,Expanding,2,A,Ridge,42
+France,2010,8.22,10.071524588606731,Expanding,2,A,Ridge,42
+Germany,2006,6.026,7.481784106765756,Expanding,2,A,Ridge,42
+Germany,2007,7.654,8.374089014134226,Expanding,2,A,Ridge,42
+Germany,2008,7.818,8.589411620727583,Expanding,2,A,Ridge,42
+Germany,2009,8.454,9.02659089322496,Expanding,2,A,Ridge,42
+Germany,2010,8.792,9.454946189665456,Expanding,2,A,Ridge,42
+Greece,2006,5.45,5.7822638011261525,Expanding,2,A,Ridge,42
+Greece,2007,3.345,3.453174485888219,Expanding,2,A,Ridge,42
+Greece,2008,4.134,4.2751360415986,Expanding,2,A,Ridge,42
+Greece,2009,5.996,6.174611653852658,Expanding,2,A,Ridge,42
+Greece,2010,8.132,8.287305657404369,Expanding,2,A,Ridge,42
+Hong Kong,2008,0.001,0.8256513737517164,Expanding,2,A,Ridge,42
+Hong Kong,2009,0.001,0.9314982166058066,Expanding,2,A,Ridge,42
+Hong Kong,2010,0.054,1.1058355670023907,Expanding,2,A,Ridge,42
+Hungary,2006,1.593,3.121880109668469,Expanding,2,A,Ridge,42
+Hungary,2007,2.089,3.5032957957143935,Expanding,2,A,Ridge,42
+Hungary,2008,3.152,4.166583013205754,Expanding,2,A,Ridge,42
+Hungary,2009,4.023,5.125378102701017,Expanding,2,A,Ridge,42
+Hungary,2010,4.081,5.351415434134127,Expanding,2,A,Ridge,42
+Iceland,2007,74.302,48.01197164547337,Expanding,2,A,Ridge,42
+India,2006,7.706,7.360499417453644,Expanding,2,A,Ridge,42
+India,2007,7.856,7.521082555880714,Expanding,2,A,Ridge,42
+India,2008,7.257,6.925041550956037,Expanding,2,A,Ridge,42
+India,2009,6.492,6.14088011138856,Expanding,2,A,Ridge,42
+India,2010,6.609,6.023724608325489,Expanding,2,A,Ridge,42
+Indonesia,2006,3.231,3.8818936590545423,Expanding,2,A,Ridge,42
+Indonesia,2007,3.379,4.288682228859381,Expanding,2,A,Ridge,42
+Indonesia,2008,3.587,4.419059051973761,Expanding,2,A,Ridge,42
+Indonesia,2009,3.672,4.2826130840422945,Expanding,2,A,Ridge,42
+Indonesia,2010,4.403,5.614819988504614,Expanding,2,A,Ridge,42
+Iran,2006,2.501,0.6771285801221367,Expanding,2,A,Ridge,42
+Iran,2007,2.271,0.6272662665812074,Expanding,2,A,Ridge,42
+Iran,2008,0.923,0.0,Expanding,2,A,Ridge,42
+Iran,2009,0.816,0.0,Expanding,2,A,Ridge,42
+Iran,2010,1.196,0.0,Expanding,2,A,Ridge,42
+Ireland,2006,3.656,5.176542389451631,Expanding,2,A,Ridge,42
+Ireland,2007,4.154,5.482932940432859,Expanding,2,A,Ridge,42
+Ireland,2008,5.489,6.277732139022774,Expanding,2,A,Ridge,42
+Ireland,2009,7.055,7.022152797230505,Expanding,2,A,Ridge,42
+Ireland,2010,6.468,6.333122973404365,Expanding,2,A,Ridge,42
+Israel,2006,0.069,0.1638188607993083,Expanding,2,A,Ridge,42
+Israel,2007,0.061,0.11907872238469608,Expanding,2,A,Ridge,42
+Israel,2008,0.07,0.10652180520842514,Expanding,2,A,Ridge,42
+Israel,2009,0.154,0.02215715670055829,Expanding,2,A,Ridge,42
+Israel,2010,0.23,0.12694381268896748,Expanding,2,A,Ridge,42
+Italy,2006,6.73,6.047573864039879,Expanding,2,A,Ridge,42
+Italy,2007,6.432,5.579061318526529,Expanding,2,A,Ridge,42
+Italy,2008,8.195,7.000132934484025,Expanding,2,A,Ridge,42
+Italy,2009,10.586,9.285657426278103,Expanding,2,A,Ridge,42
+Italy,2010,11.431,10.203841071625106,Expanding,2,A,Ridge,42
+Japan,2006,5.31,5.6563119890904705,Expanding,2,A,Ridge,42
+Japan,2007,4.764,4.704964059202728,Expanding,2,A,Ridge,42
+Japan,2008,4.833,4.937084192294771,Expanding,2,A,Ridge,42
+Japan,2009,5.023,5.166805662579749,Expanding,2,A,Ridge,42
+Japan,2010,5.724,5.359229835042743,Expanding,2,A,Ridge,42
+Kazakhstan,2006,4.047,3.6945249534025635,Expanding,2,A,Ridge,42
+Kazakhstan,2007,3.818,4.1770331584389275,Expanding,2,A,Ridge,42
+Kazakhstan,2008,3.285,3.7998712109551622,Expanding,2,A,Ridge,42
+Kazakhstan,2009,3.355,3.444229385088013,Expanding,2,A,Ridge,42
+Kazakhstan,2010,3.624,4.23202490064914,Expanding,2,A,Ridge,42
+Latvia,2006,17.916,23.628252166613763,Expanding,2,A,Ridge,42
+Latvia,2007,17.49,24.756582844057913,Expanding,2,A,Ridge,42
+Latvia,2008,19.6,25.683366522761567,Expanding,2,A,Ridge,42
+Latvia,2009,22.802,26.80474552413473,Expanding,2,A,Ridge,42
+Latvia,2010,20.997,22.544380207040494,Expanding,2,A,Ridge,42
+Lithuania,2006,1.643,3.6607302301709748,Expanding,2,A,Ridge,42
+Lithuania,2007,2.323,4.911737612829448,Expanding,2,A,Ridge,42
+Lithuania,2008,2.503,4.735125907086321,Expanding,2,A,Ridge,42
+Lithuania,2009,2.831,4.73628997410386,Expanding,2,A,Ridge,42
+Lithuania,2010,4.735,6.5242312856888365,Expanding,2,A,Ridge,42
+Luxembourg,2006,1.391,8.88772493982607,Expanding,2,A,Ridge,42
+Luxembourg,2007,2.558,9.182227983923223,Expanding,2,A,Ridge,42
+Luxembourg,2008,2.665,9.811172735669931,Expanding,2,A,Ridge,42
+Luxembourg,2009,2.63,8.40957866249732,Expanding,2,A,Ridge,42
+Luxembourg,2010,2.5,8.618510269383235,Expanding,2,A,Ridge,42
+Malaysia,2006,2.377,0.7836182478054017,Expanding,2,A,Ridge,42
+Malaysia,2007,2.181,0.6743421562059027,Expanding,2,A,Ridge,42
+Malaysia,2008,2.678,1.5133410585215135,Expanding,2,A,Ridge,42
+Malaysia,2009,2.629,1.1212476887335256,Expanding,2,A,Ridge,42
+Malaysia,2010,2.33,1.047529109964863,Expanding,2,A,Ridge,42
+Mexico,2006,5.299,6.651297195181556,Expanding,2,A,Ridge,42
+Mexico,2007,4.92,5.994684019601296,Expanding,2,A,Ridge,42
+Mexico,2008,6.208,7.943875402115503,Expanding,2,A,Ridge,42
+Mexico,2009,4.632,5.655667206495501,Expanding,2,A,Ridge,42
+Mexico,2010,6.029,6.964677570940369,Expanding,2,A,Ridge,42
+Morocco,2006,2.015,0.40950342155258745,Expanding,2,A,Ridge,42
+Morocco,2007,2.046,0.397846563844066,Expanding,2,A,Ridge,42
+Morocco,2008,1.894,0.5281041258738899,Expanding,2,A,Ridge,42
+Morocco,2009,4.702,4.22251437214199,Expanding,2,A,Ridge,42
+Morocco,2010,5.875,5.309852194025087,Expanding,2,A,Ridge,42
+Netherlands,2006,2.315,7.143513272655352,Expanding,2,A,Ridge,42
+Netherlands,2007,2.417,6.897341431974851,Expanding,2,A,Ridge,42
+Netherlands,2008,2.913,7.6386358567985075,Expanding,2,A,Ridge,42
+Netherlands,2009,3.43,7.7677879953002,Expanding,2,A,Ridge,42
+Netherlands,2010,3.136,7.987424580618369,Expanding,2,A,Ridge,42
+New Zealand,2006,34.872,30.891736481529875,Expanding,2,A,Ridge,42
+New Zealand,2007,35.474,31.047274059886156,Expanding,2,A,Ridge,42
+New Zealand,2008,34.491,30.408680323581294,Expanding,2,A,Ridge,42
+New Zealand,2009,37.97,33.61670131207348,Expanding,2,A,Ridge,42
+New Zealand,2010,38.803,34.201776456372656,Expanding,2,A,Ridge,42
+North Macedonia,2006,14.141,8.559039566523776,Expanding,2,A,Ridge,42
+North Macedonia,2007,8.661,4.934827908765843,Expanding,2,A,Ridge,42
+North Macedonia,2008,7.438,4.600356851165614,Expanding,2,A,Ridge,42
+North Macedonia,2009,11.347,6.7852776836186415,Expanding,2,A,Ridge,42
+North Macedonia,2010,19.775,13.71545789912787,Expanding,2,A,Ridge,42
+Norway,2006,66.739,51.16525354999472,Expanding,2,A,Ridge,42
+Norway,2007,69.299,52.39193381910563,Expanding,2,A,Ridge,42
+Norway,2008,70.057,52.49838823722323,Expanding,2,A,Ridge,42
+Norway,2009,67.998,49.935553493317464,Expanding,2,A,Ridge,42
+Norway,2010,65.738,49.12749394311503,Expanding,2,A,Ridge,42
+Pakistan,2006,12.633,13.20006242044964,Expanding,2,A,Ridge,42
+Pakistan,2007,12.365,12.31240293395173,Expanding,2,A,Ridge,42
+Pakistan,2008,10.553,12.387480695203354,Expanding,2,A,Ridge,42
+Pakistan,2009,10.886,11.969293308085643,Expanding,2,A,Ridge,42
+Pakistan,2010,11.175,13.436156389438288,Expanding,2,A,Ridge,42
+Peru,2006,34.891,30.13777104902821,Expanding,2,A,Ridge,42
+Peru,2007,31.92,26.947067722081997,Expanding,2,A,Ridge,42
+Peru,2008,28.834,23.684969205391557,Expanding,2,A,Ridge,42
+Peru,2009,29.686,24.949943684021484,Expanding,2,A,Ridge,42
+Peru,2010,26.665,23.451541104862926,Expanding,2,A,Ridge,42
+Philippines,2006,18.689,14.138649863705897,Expanding,2,A,Ridge,42
+Philippines,2007,16.632,12.022248215828528,Expanding,2,A,Ridge,42
+Philippines,2008,17.64,13.254227607412748,Expanding,2,A,Ridge,42
+Philippines,2009,17.199,12.535447752472411,Expanding,2,A,Ridge,42
+Philippines,2010,14.876,9.874607222823757,Expanding,2,A,Ridge,42
+Poland,2006,1.249,0.4667682275103999,Expanding,2,A,Ridge,42
+Poland,2007,1.562,0.9478068000884843,Expanding,2,A,Ridge,42
+Poland,2008,2.208,1.4865706813683879,Expanding,2,A,Ridge,42
+Poland,2009,3.066,2.129384443418287,Expanding,2,A,Ridge,42
+Poland,2010,3.454,2.83857823784105,Expanding,2,A,Ridge,42
+Portugal,2006,15.573,13.951105267076807,Expanding,2,A,Ridge,42
+Portugal,2007,16.144,14.616731302939264,Expanding,2,A,Ridge,42
+Portugal,2008,15.147,13.42797247132234,Expanding,2,A,Ridge,42
+Portugal,2009,18.849,15.833429887945547,Expanding,2,A,Ridge,42
+Portugal,2010,27.393,23.025051010688173,Expanding,2,A,Ridge,42
+Romania,2006,11.173,12.800136642496193,Expanding,2,A,Ridge,42
+Romania,2007,10.139,11.660621188883972,Expanding,2,A,Ridge,42
+Romania,2008,10.973,12.503035860965479,Expanding,2,A,Ridge,42
+Romania,2009,11.454,12.577995209001731,Expanding,2,A,Ridge,42
+Romania,2010,14.469,15.676385436758109,Expanding,2,A,Ridge,42
+Russia,2006,6.31,7.573657573637726,Expanding,2,A,Ridge,42
+Russia,2007,6.371,7.911185765343293,Expanding,2,A,Ridge,42
+Russia,2008,5.867,7.277789968085303,Expanding,2,A,Ridge,42
+Russia,2009,6.485,7.935188896918529,Expanding,2,A,Ridge,42
+Russia,2010,5.932,7.415126041405827,Expanding,2,A,Ridge,42
+Slovakia,2006,6.482,9.50773331920152,Expanding,2,A,Ridge,42
+Slovakia,2007,7.169,10.349225461504897,Expanding,2,A,Ridge,42
+Slovakia,2008,6.531,10.049438438543556,Expanding,2,A,Ridge,42
+Slovakia,2009,7.752,10.930355099665698,Expanding,2,A,Ridge,42
+Slovakia,2010,8.702,12.398192205066273,Expanding,2,A,Ridge,42
+Slovenia,2006,12.315,14.02981265607966,Expanding,2,A,Ridge,42
+Slovenia,2007,11.383,13.395625634956392,Expanding,2,A,Ridge,42
+Slovenia,2008,13.359,15.26709751284005,Expanding,2,A,Ridge,42
+Slovenia,2009,16.353,16.515882591589474,Expanding,2,A,Ridge,42
+Slovenia,2010,15.926,16.04428402630787,Expanding,2,A,Ridge,42
+South Africa,2006,0.731,0.0,Expanding,2,A,Ridge,42
+South Africa,2007,0.76,0.0,Expanding,2,A,Ridge,42
+South Africa,2008,0.39,0.1678130620373519,Expanding,2,A,Ridge,42
+South Africa,2009,0.409,0.0,Expanding,2,A,Ridge,42
+South Africa,2010,0.326,0.12548792730004799,Expanding,2,A,Ridge,42
+South Korea,2006,0.45,3.5987152734992076,Expanding,2,A,Ridge,42
+South Korea,2007,0.504,3.648960929246778,Expanding,2,A,Ridge,42
+South Korea,2008,0.529,3.92883563746879,Expanding,2,A,Ridge,42
+South Korea,2009,0.57,3.8104334081692333,Expanding,2,A,Ridge,42
+South Korea,2010,0.662,4.360982989103377,Expanding,2,A,Ridge,42
+Spain,2006,8.361,9.592453817192489,Expanding,2,A,Ridge,42
+Spain,2007,9.065,10.27062461204855,Expanding,2,A,Ridge,42
+Spain,2008,9.948,10.368951058602386,Expanding,2,A,Ridge,42
+Spain,2009,12.662,12.44716201595193,Expanding,2,A,Ridge,42
+Spain,2010,16.743,16.11998305352351,Expanding,2,A,Ridge,42
+Sri Lanka,2007,16.629,10.423296162908269,Expanding,2,A,Ridge,42
+Sweden,2006,32.325,27.484401757181217,Expanding,2,A,Ridge,42
+Sweden,2007,34.601,29.06772003300882,Expanding,2,A,Ridge,42
+Sweden,2008,37.008,29.857045947722767,Expanding,2,A,Ridge,42
+Sweden,2009,39.18,30.74743621556396,Expanding,2,A,Ridge,42
+Sweden,2010,38.56,29.96323782554544,Expanding,2,A,Ridge,42
+Switzerland,2006,26.049,26.423231659926145,Expanding,2,A,Ridge,42
+Switzerland,2007,29.712,27.956464365510314,Expanding,2,A,Ridge,42
+Switzerland,2008,29.264,28.068164978962912,Expanding,2,A,Ridge,42
+Switzerland,2009,28.949,27.930744080796075,Expanding,2,A,Ridge,42
+Switzerland,2010,29.909,28.34182713686708,Expanding,2,A,Ridge,42
+Taiwan,2006,1.477,4.501232515917115,Expanding,2,A,Ridge,42
+Taiwan,2007,1.599,4.791809608771443,Expanding,2,A,Ridge,42
+Taiwan,2008,1.578,4.692912509464568,Expanding,2,A,Ridge,42
+Taiwan,2009,1.525,4.557368376234715,Expanding,2,A,Ridge,42
+Taiwan,2010,1.593,4.955286305073422,Expanding,2,A,Ridge,42
+Thailand,2006,2.977,0.37315349081371174,Expanding,2,A,Ridge,42
+Thailand,2007,2.964,0.5866689535665781,Expanding,2,A,Ridge,42
+Thailand,2008,3.019,0.08851739874540776,Expanding,2,A,Ridge,42
+Thailand,2009,3.156,0.0,Expanding,2,A,Ridge,42
+Thailand,2010,2.904,0.0,Expanding,2,A,Ridge,42
+Trinidad and Tobago,2010,0.005,4.017036491852808,Expanding,2,A,Ridge,42
+Turkey,2006,11.477,9.059804893887879,Expanding,2,A,Ridge,42
+Turkey,2007,8.792,6.17975400888405,Expanding,2,A,Ridge,42
+Turkey,2008,8.227,5.408678452448305,Expanding,2,A,Ridge,42
+Turkey,2009,8.93,6.3451376788379505,Expanding,2,A,Ridge,42
+Turkey,2010,12.286,9.675440993131023,Expanding,2,A,Ridge,42
+Ukraine,2006,2.263,2.011677619959139,Expanding,2,A,Ridge,42
+Ukraine,2007,1.836,1.9778483389635824,Expanding,2,A,Ridge,42
+Ukraine,2008,2.133,2.677906312803376,Expanding,2,A,Ridge,42
+Ukraine,2009,2.548,2.479780610662779,Expanding,2,A,Ridge,42
+Ukraine,2010,2.61,2.926374261977596,Expanding,2,A,Ridge,42
+United Kingdom,2006,2.121,3.8225034209119997,Expanding,2,A,Ridge,42
+United Kingdom,2007,2.423,3.706833108234699,Expanding,2,A,Ridge,42
+United Kingdom,2008,2.91,3.788115409581856,Expanding,2,A,Ridge,42
+United Kingdom,2009,3.549,4.297505182979542,Expanding,2,A,Ridge,42
+United Kingdom,2010,3.671,4.297680491901517,Expanding,2,A,Ridge,42
+United States,2006,4.679,1.710315733959101,Expanding,2,A,Ridge,42
+United States,2007,4.373,1.11936994632031,Expanding,2,A,Ridge,42
+United States,2008,5.005,1.3297107993159134,Expanding,2,A,Ridge,42
+United States,2009,5.8,1.704335716646419,Expanding,2,A,Ridge,42
+United States,2010,5.841,1.523553145127929,Expanding,2,A,Ridge,42
+Uzbekistan,2006,3.159,0.0,Expanding,2,A,Ridge,42
+Uzbekistan,2007,3.236,0.0,Expanding,2,A,Ridge,42
+Uzbekistan,2008,2.329,0.0,Expanding,2,A,Ridge,42
+Uzbekistan,2009,3.448,1.8568392937963463,Expanding,2,A,Ridge,42
+Uzbekistan,2010,4.281,2.709929427592993,Expanding,2,A,Ridge,42
+Venezuela,2006,24.402,30.667464613404874,Expanding,2,A,Ridge,42
+Venezuela,2007,23.413,30.831574256726,Expanding,2,A,Ridge,42
+Venezuela,2008,24.759,31.049836845261645,Expanding,2,A,Ridge,42
+Venezuela,2009,24.416,30.377189291614258,Expanding,2,A,Ridge,42
+Venezuela,2010,22.484,28.297733544411003,Expanding,2,A,Ridge,42
+Vietnam,2006,16.607,11.882832734472156,Expanding,2,A,Ridge,42
+Vietnam,2007,17.202,12.300954732892944,Expanding,2,A,Ridge,42
+Vietnam,2008,16.01,13.086682680048071,Expanding,2,A,Ridge,42
+Vietnam,2009,17.948,13.110267152129072,Expanding,2,A,Ridge,42
+Vietnam,2010,14.712,10.388461616585067,Expanding,2,A,Ridge,42

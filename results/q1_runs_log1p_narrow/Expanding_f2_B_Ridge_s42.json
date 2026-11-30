@@ -1,0 +1,1 @@
+{"design": "Expanding", "fold": 2, "featset": "B", "model": "Ridge", "seed": 42, "variant": "log1p", "n_train": 1075, "n_test": 336, "RMSE": 12.714082911128166, "MAE": 9.146528850207956, "R2": 0.05344509934898756, "Clipped": 0, "inner_cv_rmse": 12.675694404591134, "best_params": {"est__alpha": 659.871107205407}, "seconds": 0.24285435676574707}
