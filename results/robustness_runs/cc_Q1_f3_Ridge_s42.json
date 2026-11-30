@@ -1,0 +1,1 @@
+{"variant": "cc", "q": "Q1", "fold": 3, "model": "Ridge", "seed": 42, "n_train": 1292, "n_test": 315, "RMSE": 13.184104562482249, "MAE": 9.337658692527793, "R2": -0.0370195056950402, "Clipped": 0, "inner_cv_rmse": 12.795664508898364, "best_params": {"est__alpha": 50014.798288569255}, "seconds": 0.24614644050598145}

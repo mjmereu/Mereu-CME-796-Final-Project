@@ -1,0 +1,55 @@
+design,fold,Set,model,max_pred,train_max,test_max_true,pred_minus_train_max
+Expanding,1,A (leaky),RF,58.7,72.4,69.7,-13.7
+Expanding,1,A (leaky),Ridge,71.8,72.4,69.7,-0.6
+Expanding,1,A (leaky),XGB,63.5,72.4,69.7,-8.9
+Expanding,1,B,RF,42.1,72.4,69.7,-30.3
+Expanding,1,B,Ridge,10.2,72.4,69.7,-62.2
+Expanding,1,B,XGB,44.7,72.4,69.7,-27.7
+Expanding,2,A (leaky),RF,62.1,72.4,74.3,-10.3
+Expanding,2,A (leaky),Ridge,76.0,72.4,74.3,3.6
+Expanding,2,A (leaky),XGB,66.0,72.4,74.3,-6.4
+Expanding,2,B,RF,39.3,72.4,74.3,-33.1
+Expanding,2,B,Ridge,10.4,72.4,74.3,-62.0
+Expanding,2,B,XGB,45.7,72.4,74.3,-26.7
+Expanding,3,A (leaky),RF,51.0,74.3,70.4,-23.3
+Expanding,3,A (leaky),Ridge,72.3,74.3,70.4,-2.0
+Expanding,3,A (leaky),XGB,42.3,74.3,70.4,-32.0
+Expanding,3,B,RF,37.5,74.3,70.4,-36.8
+Expanding,3,B,Ridge,10.7,74.3,70.4,-63.6
+Expanding,3,B,XGB,46.8,74.3,70.4,-27.5
+Expanding,4,A (leaky),RF,67.1,74.3,70.5,-7.2
+Expanding,4,A (leaky),Ridge,71.8,74.3,70.5,-2.5
+Expanding,4,A (leaky),XGB,70.9,74.3,70.5,-3.4
+Expanding,4,B,RF,37.9,74.3,70.5,-36.4
+Expanding,4,B,Ridge,11.2,74.3,70.5,-63.1
+Expanding,4,B,XGB,51.1,74.3,70.5,-23.2
+Rolling,1,A (leaky),RF,48.1,72.4,70.8,-24.3
+Rolling,1,A (leaky),Ridge,74.4,72.4,70.8,2.0
+Rolling,1,A (leaky),XGB,70.5,72.4,70.8,-1.9
+Rolling,1,B,RF,33.9,72.4,70.8,-38.5
+Rolling,1,B,Ridge,10.2,72.4,70.8,-62.2
+Rolling,1,B,XGB,50.0,72.4,70.8,-22.4
+Rolling,2,A (leaky),RF,40.6,70.8,72.4,-30.2
+Rolling,2,A (leaky),Ridge,78.1,70.8,72.4,7.3
+Rolling,2,A (leaky),XGB,65.9,70.8,72.4,-4.9
+Rolling,2,B,RF,32.7,70.8,72.4,-38.1
+Rolling,2,B,Ridge,10.0,70.8,72.4,-60.8
+Rolling,2,B,XGB,55.0,70.8,72.4,-15.8
+Rolling,3,A (leaky),RF,48.3,72.4,74.3,-24.1
+Rolling,3,A (leaky),Ridge,69.0,72.4,74.3,-3.4
+Rolling,3,A (leaky),XGB,70.6,72.4,74.3,-1.8
+Rolling,3,B,RF,35.2,72.4,74.3,-37.2
+Rolling,3,B,Ridge,10.8,72.4,74.3,-61.6
+Rolling,3,B,XGB,55.5,72.4,74.3,-16.9
+Rolling,4,A (leaky),RF,49.6,74.3,70.4,-24.7
+Rolling,4,A (leaky),Ridge,67.9,74.3,70.4,-6.4
+Rolling,4,A (leaky),XGB,47.3,74.3,70.4,-27.0
+Rolling,4,B,RF,36.0,74.3,70.4,-38.3
+Rolling,4,B,Ridge,11.4,74.3,70.4,-62.9
+Rolling,4,B,XGB,44.5,74.3,70.4,-29.8
+Rolling,5,A (leaky),RF,51.2,70.4,70.5,-19.2
+Rolling,5,A (leaky),Ridge,67.8,70.4,70.5,-2.6
+Rolling,5,A (leaky),XGB,68.0,70.4,70.5,-2.4
+Rolling,5,B,RF,33.0,70.4,70.5,-37.4
+Rolling,5,B,Ridge,12.5,70.4,70.5,-57.9
+Rolling,5,B,XGB,52.8,70.4,70.5,-17.6

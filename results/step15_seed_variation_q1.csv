@@ -1,0 +1,13 @@
+design,Set,model,RMSE_mean,RMSE_sd_seeds,R2_mean,R2_sd_seeds,n_seeds
+Expanding,A (leaky),RF,6.049,0.334,0.765,0.025,5
+Expanding,A (leaky),Ridge,2.34,,0.967,,1
+Expanding,A (leaky),XGB,5.07,0.394,0.837,0.03,5
+Expanding,B,RF,11.0,0.473,0.263,0.061,5
+Expanding,B,Ridge,12.961,,-0.02,,1
+Expanding,B,XGB,10.128,0.449,0.376,0.056,5
+Rolling,A (leaky),RF,7.295,0.382,0.66,0.034,5
+Rolling,A (leaky),Ridge,2.292,,0.966,,1
+Rolling,A (leaky),XGB,5.422,0.352,0.8,0.028,5
+Rolling,B,RF,10.83,0.119,0.286,0.014,5
+Rolling,B,Ridge,12.858,,-0.004,,1
+Rolling,B,XGB,10.224,0.446,0.359,0.056,5

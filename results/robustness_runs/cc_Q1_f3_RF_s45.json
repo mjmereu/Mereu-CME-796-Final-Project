@@ -1,0 +1,1 @@
+{"variant": "cc", "q": "Q1", "fold": 3, "model": "RF", "seed": 45, "n_train": 1292, "n_test": 315, "RMSE": 10.977849026336731, "MAE": 8.035136595402795, "R2": 0.28101446105280004, "Clipped": 0, "inner_cv_rmse": 13.50400562587256, "best_params": {"est__n_estimators": 500, "est__min_samples_leaf": 1, "est__max_features": "sqrt", "est__max_depth": 3}, "seconds": 16.595203161239624}

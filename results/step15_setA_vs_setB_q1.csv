@@ -1,0 +1,9 @@
+,,R2_mean,R2_mean,RMSE_mean,RMSE_mean,RMSE_sd_folds,RMSE_sd_folds,RMSE_mean
+Set,,A (leaky),B,A (leaky),B,A (leaky),B,B - A
+design,model,,,,,,,
+Expanding,RF,0.765,0.263,6.049,11.0,1.408,0.478,4.951
+Expanding,Ridge,0.967,-0.02,2.34,12.961,0.185,0.301,10.621
+Expanding,XGB,0.837,0.376,5.07,10.128,0.827,0.303,5.058
+Rolling,RF,0.66,0.286,7.295,10.83,1.515,0.229,3.535
+Rolling,Ridge,0.966,-0.004,2.292,12.858,0.676,0.199,10.566
+Rolling,XGB,0.8,0.359,5.422,10.224,1.885,0.785,4.802

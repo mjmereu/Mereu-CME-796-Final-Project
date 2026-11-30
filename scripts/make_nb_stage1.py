@@ -1140,9 +1140,11 @@ def family(Q, design, setlabel, tab, metric, lin, base):
     rows = []
     for a, b in pairs:
         n, nz, med, p = paired_test(ser[a], ser[b])
+        dd = (ser[a] - ser[b]).dropna()
         lower_better = metric == 'MAE'
         better = a if ((med < 0) if lower_better else (med > 0)) else (b if med != 0 else 'tie')
-        rows.append(dict(Q=Q, design=design, Set=setlabel, metric=metric, A=a, B=b, n_countries=n, n_nonzero=nz, median_diff_A_minus_B=round(med, 3), better_by_median=better, p_raw=p))
+        rows.append(dict(Q=Q, design=design, Set=setlabel, metric=metric, A=a, B=b, n_countries=n, n_nonzero=nz, median_diff_A_minus_B=round(med, 3), mean_diff_A_minus_B=round(float(dd.mean()), 3),
+                         median_A=round(float(ser[a].median()), 3), median_B=round(float(ser[b].median()), 3), median_rows_per_country=float(t[(t.model == a)]['n'].median()), better_by_median=better, p_raw=p))
     out = pd.DataFrame(rows)
     out['p_holm'] = multipletests(out['p_raw'], method='holm')[1]
     return out
@@ -1163,7 +1165,7 @@ for q in ['Q1', 'Q2']:
     for d in ['Expanding', 'Rolling']:
         t = tests[(tests.Q == q) & (tests.design == d) & (tests.Set == 'B')]
         print(f'{q} {d} (Set B, metric {t.metric.iloc[0]}):')
-        print(t[['A', 'B', 'n_countries', 'n_nonzero', 'median_diff_A_minus_B', 'better_by_median', 'p_raw', 'p_holm']].round(4).to_string(index=False)); print()
+        print(t[['A', 'B', 'n_countries', 'n_nonzero', 'median_diff_A_minus_B', 'mean_diff_A_minus_B', 'median_A', 'median_B', 'median_rows_per_country', 'better_by_median', 'p_raw', 'p_holm']].round(4).to_string(index=False)); print()
 """)
 code("""
 # SECONDARY family: Set A (leaky), kept out of the headline
@@ -1307,6 +1309,312 @@ code("""
 for q in ['Q1', 'Q2']:
     for d in ['Expanding', 'Rolling']:
         plot_imp(q, d, 'A (leaky)', f'step14_{q}_{d}_permutation_importance_setA_leaky.png')
+""")
+
+md("## Step 15: robustness (Set B, expanding design only; MAIN pipeline settings)")
+code("""
+# Variant runner: tercile labels (Q2) and complete-case (Q1 and Q2); Set B, expanding folds, full settings, log1p
+ROB_DIR = f'{RESULTS_DIR}/robustness_runs'
+os.makedirs(ROB_DIR, exist_ok=True)
+FEAT_BCC = [f for f in FEAT_B if f != 'nuclear_cons_change_pct']
+print('complete-case feature list (Set B minus nuclear_cons_change_pct):', len(FEAT_BCC), 'features')
+
+def rob_sets(variant, q, fold):
+    st = (SETUP_Q1 if q == 'Q1' else SETUP_Q2)['Expanding'][fold - 1]
+    tr, te = q1_fold(q1, *st) if q == 'Q1' else q2_fold(q2, *st)
+    feats = FEAT_B
+    if variant == 'tercile':
+        tr = tr[tr['label_tercile'].notna()].assign(label=lambda d: d['label_tercile'].astype(int))
+        te = te[te['label_tercile'].notna()].assign(label=lambda d: d['label_tercile'].astype(int))
+    if variant == 'cc':
+        feats = FEAT_BCC
+        tr, te = tr.dropna(subset=feats), te.dropna(subset=feats)
+    return tr, te, feats
+
+def run_rob(variant, q, fold, model, seed):
+    stem = f'{ROB_DIR}/{variant}_{q}_f{fold}_{model}_s{seed}'
+    if os.path.exists(stem + '.json'):
+        return
+    tr, te, feats = rob_sets(variant, q, fold)
+    out, preds = (fit_eval_q1 if q == 'Q1' else fit_eval_q2)(tr, te, feats, model, seed, log1p=True)
+    preds.assign(variant=variant, q=q, fold=fold, model=model, seed=seed).to_csv(stem + '_preds.csv', index=False)
+    json.dump(dict(variant=variant, q=q, fold=fold, model=model, seed=seed, n_train=len(tr), n_test=len(te), **out), open(stem + '.json', 'w'))
+""")
+code("""
+# Fold row counts per variant: full vs tercile-labeled vs complete-case, plus strict complete-case (all 11 Set B features, and all 15 Set A features)
+rows = []
+for q, data, fn in [('Q1', q1, q1_fold), ('Q2', q2, q2_fold)]:
+    for fold, st in enumerate((SETUP_Q1 if q == 'Q1' else SETUP_Q2)['Expanding'], 1):
+        tr, te = fn(data, *st)
+        r = dict(Q=q, fold=fold, train_full=len(tr), test_full=len(te), train_cc10=int(tr[FEAT_BCC].notna().all(axis=1).sum()), test_cc10=int(te[FEAT_BCC].notna().all(axis=1).sum()),
+                 train_strict11=int(tr[FEAT_B].notna().all(axis=1).sum()), test_strict11=int(te[FEAT_B].notna().all(axis=1).sum()),
+                 train_strictA15=int(tr[FEAT_A].notna().all(axis=1).sum()), test_strictA15=int(te[FEAT_A].notna().all(axis=1).sum()))
+        if q == 'Q2':
+            r.update(train_tercile=int(tr['label_tercile'].notna().sum()), test_tercile=int(te['label_tercile'].notna().sum()))
+        rows.append(r)
+rob_counts = pd.DataFrame(rows)
+rob_counts.to_csv(f'{RESULTS_DIR}/step15_row_counts_per_fold.csv', index=False)
+print(rob_counts.to_string(index=False))
+for q, data in [('Q1', q1), ('Q2', q2)]:
+    print(q, 'all rows:', len(data), '| complete-case on 10 features (no nuclear_cons_change_pct):', int(data[FEAT_BCC].notna().all(axis=1).sum()),
+          '| strict complete-case Set B (11):', int(data[FEAT_B].notna().all(axis=1).sum()), '| strict Set A (15):', int(data[FEAT_A].notna().all(axis=1).sum()))
+""")
+code("""
+# Run robustness variants (resumable)
+t_all = time.time()
+for variant, q, lin in [('tercile', 'Q2', 'Logit'), ('cc', 'Q1', 'Ridge'), ('cc', 'Q2', 'Logit')]:
+    for fold in range(1, 5):
+        for m in [lin, 'RF', 'XGB']:
+            for seed in ([42] if m == lin else SEEDS):
+                run_rob(variant, q, fold, m, seed)
+        print(variant, q, 'fold', fold, 'done, elapsed min:', round((time.time() - t_all) / 60, 1))
+rob_runs = load_runs(ROB_DIR)
+print(len(rob_runs), 'robustness runs (expected 3 x 4 folds x 11 = 132)')
+""")
+md("### Step 15a: tercile labels (Q2): top third = 1, bottom third = 0, middle dropped; persistence on the same rows")
+code("""
+# Tercile Q2: per fold models (seed mean, from saved predictions) next to persistence and the always-1 reference on the same rows
+RP = load_preds(ROB_DIR)
+def pred_metrics(P, keys):
+    rows = []
+    for k, g in P.groupby(keys):
+        y, p = g['actual'], g['predicted']
+        d = dict(zip(keys, k)); d.update(Acc=accuracy_score(y, p), F1=f1_score(y, p, zero_division=0), BalAcc=balanced_accuracy_score(y, p), pct_pred1=p.mean(), pct_true1=y.mean(), n=len(g))
+        if 'proba' in g and y.nunique() > 1: d['AUC'] = roc_auc_score(y, g['proba'])
+        rows.append(d)
+    return pd.DataFrame(rows)
+tm = pred_metrics(RP[RP.variant == 'tercile'], ['fold', 'model', 'seed'])
+tf = tm.groupby(['fold', 'model'])[['n', 'Acc', 'F1', 'BalAcc', 'AUC', 'pct_pred1', 'pct_true1']].mean().reset_index()
+pr = []
+for fold, st in enumerate(SETUP_Q2['Expanding'], 1):
+    te = q2_fold(q2, *st)[1]; te = te[te['label_tercile'].notna()]; y = te['label_tercile'].astype(int); p = te['persist_pred']
+    pr.append(dict(fold=fold, model='Persistence', n=len(te), Acc=accuracy_score(y, p), F1=f1_score(y, p), BalAcc=balanced_accuracy_score(y, p), AUC=roc_auc_score(y, p), pct_pred1=p.mean(), pct_true1=y.mean()))
+tf = pd.concat([tf, pd.DataFrame(pr)], ignore_index=True)
+tf.round(4).to_csv(f'{RESULTS_DIR}/step15_tercile_q2_per_fold.csv', index=False)
+print(tf.pivot_table(index='fold', columns='model', values='Acc').round(3).to_string()); print()
+print('F1:'); print(tf.pivot_table(index='fold', columns='model', values='F1').round(3).to_string()); print()
+print('AUC:'); print(tf.pivot_table(index='fold', columns='model', values='AUC').round(3).to_string()); print()
+print('test rows per fold, true class-1 share:'); print(tf[tf.model == 'Persistence'][['fold', 'n', 'pct_true1']].to_string(index=False))
+""")
+code("""
+# Tercile vs binary labels (Set B, expanding): mean +/- SD across folds
+bin_ = q2_pf2[(q2_pf2.design == 'Expanding') & (q2_pf2.Set.isin(['B', '-']))].rename(columns={'Acc': 'Acc', 'F1': 'F1'})
+t_sum = tf.groupby('model')[['Acc', 'F1', 'BalAcc', 'AUC']].agg(['mean', 'std']).round(3)
+b_sum = bin_.groupby('model')[['Acc', 'F1', 'BalAcc', 'AUC']].agg(['mean', 'std']).round(3)
+print('TERCILE labels (top vs bottom third):'); print(t_sum.to_string()); print(); print('BINARY labels (main, same Set B, expanding):'); print(b_sum.to_string())
+""")
+md("### Step 15b: complete-case (Set B minus nuclear_cons_change_pct): rows with all 10 features present, in training and test")
+code("""
+# Complete-case Q1: three views on the SAME complete-case test rows (main imputation model, complete-case-trained model, baselines)
+cc1 = set(zip(q1.loc[q1[FEAT_BCC].notna().all(axis=1), 'country'], q1.loc[q1[FEAT_BCC].notna().all(axis=1), 'year']))
+key = lambda d: pd.Series(list(zip(d['country'], d['year'])), index=d.index).isin(cc1)
+M1 = P1[(P1.design == 'Expanding') & (P1.Set.isin(['B', '-'])) & (P1.model != 'Training mean')]
+M1 = M1[key(M1)].assign(view='imputation model (main, 11 features), CC test rows').drop(columns=['err'])
+R1 = RP[RP.q == 'Q1'].assign(design='Expanding', Set='B CC', view='complete-case model (10 features), CC test rows')
+allv = pd.concat([M1.assign(variant_label=M1.model), R1.assign(variant_label=R1.model + ' (CC-trained)')], ignore_index=True)
+rows = []
+for k, g in allv.groupby(['fold', 'variant_label', 'seed']):
+    rows.append(dict(fold=k[0], model=k[1], seed=k[2], n=len(g), **reg_metrics(g['actual'], g['predicted'])))
+cc1m = pd.DataFrame(rows).groupby(['fold', 'model'])[['n', 'RMSE', 'MAE', 'R2']].mean().reset_index()
+cc1m.round(4).to_csv(f'{RESULTS_DIR}/step15_complete_case_q1_per_fold.csv', index=False)
+print(cc1m.pivot_table(index='fold', columns='model', values='RMSE').round(2).to_string()); print()
+print('test rows per fold (complete-case):', cc1m.groupby('fold')['n'].first().to_dict())
+print(cc1m.groupby('model')[['RMSE', 'MAE', 'R2']].agg(['mean', 'std']).round(3).to_string())
+""")
+code("""
+# Complete-case Q2: same three views on the complete-case test rows
+cc2 = set(zip(q2.loc[q2[FEAT_BCC].notna().all(axis=1), 'country'], q2.loc[q2[FEAT_BCC].notna().all(axis=1), 'year']))
+key2 = lambda d: pd.Series(list(zip(d['country'], d['year'])), index=d.index).isin(cc2)
+M2 = P2[(P2.design == 'Expanding') & (P2.Set.isin(['B', '-']))]
+M2 = M2[key2(M2)].assign(variant_label=lambda d: d['model'])
+R2 = RP[(RP.q == 'Q2') & (RP.variant == 'cc')].assign(variant_label=lambda d: d['model'] + ' (CC-trained)')
+allv2 = pd.concat([M2[['fold', 'seed', 'actual', 'predicted', 'variant_label', 'country', 'year']], R2[['fold', 'seed', 'actual', 'predicted', 'variant_label', 'country', 'year']]], ignore_index=True)
+rows = []
+for k, g in allv2.groupby(['fold', 'variant_label', 'seed']):
+    rows.append(dict(fold=k[0], model=k[1], seed=k[2], n=len(g), Acc=accuracy_score(g['actual'], g['predicted']), F1=f1_score(g['actual'], g['predicted'], zero_division=0)))
+cc2m = pd.DataFrame(rows).groupby(['fold', 'model'])[['n', 'Acc', 'F1']].mean().reset_index()
+cc2m.round(4).to_csv(f'{RESULTS_DIR}/step15_complete_case_q2_per_fold.csv', index=False)
+print(cc2m.pivot_table(index='fold', columns='model', values='Acc').round(3).to_string()); print()
+print('test rows per fold (complete-case):', cc2m.groupby('fold')['n'].first().round(0).to_dict())
+print(cc2m.groupby('model')[['Acc', 'F1']].agg(['mean', 'std']).round(3).to_string())
+""")
+md("### Step 15c: seed variation (no re-run): SD across seeds of the across-fold mean")
+code("""
+# Q1: per seed, mean RMSE and R2 across folds; then SD across the 5 seeds (Ridge/Logit deterministic)
+s1 = q1_all[q1_all.pipeline == PIPE_MAIN].groupby(['design', 'Set', 'model', 'seed'])[['RMSE', 'R2']].mean().reset_index()
+seed1 = s1.groupby(['design', 'Set', 'model']).agg(RMSE_mean=('RMSE', 'mean'), RMSE_sd_seeds=('RMSE', 'std'), R2_mean=('R2', 'mean'), R2_sd_seeds=('R2', 'std'), n_seeds=('seed', 'size')).round(3)
+s2 = q2_rm.groupby(['design', 'Set', 'model', 'seed'])[['Acc', 'F1', 'AUC']].mean().reset_index()
+seed2 = s2.groupby(['design', 'Set', 'model']).agg(Acc_mean=('Acc', 'mean'), Acc_sd_seeds=('Acc', 'std'), F1_mean=('F1', 'mean'), F1_sd_seeds=('F1', 'std'), AUC_mean=('AUC', 'mean'), AUC_sd_seeds=('AUC', 'std'), n_seeds=('seed', 'size')).round(3)
+seed1.to_csv(f'{RESULTS_DIR}/step15_seed_variation_q1.csv'); seed2.to_csv(f'{RESULTS_DIR}/step15_seed_variation_q2.csv')
+print('Q1:'); print(seed1.to_string()); print(); print('Q2:'); print(seed2.to_string())
+""")
+md("### Step 15d: Set A (leaky) vs Set B summary from existing MAIN results")
+code("""
+# Q1: RMSE and R2, mean +/- SD across folds, A (leaky) vs B
+m1 = agg1.loc[PIPE_MAIN].reset_index()
+a1 = m1.pivot_table(index=['design', 'model'], columns='Set', values=['RMSE_mean', 'RMSE_sd_folds', 'R2_mean']).round(3)
+a1[('RMSE_mean', 'B - A')] = (a1[('RMSE_mean', 'B')] - a1[('RMSE_mean', 'A (leaky)')]).round(3)
+a1.to_csv(f'{RESULTS_DIR}/step15_setA_vs_setB_q1.csv'); print(a1.to_string())
+print('baselines (RMSE mean +/- SD across folds):'); print(base1[['RMSE_mean', 'RMSE_sd_folds', 'R2_mean']].to_string())
+""")
+code("""
+# Q2: accuracy, F1, AUC across folds, A (leaky) vs B
+m2 = q2_pf2[q2_pf2.model != 'Persistence'].groupby(['design', 'Set', 'model'])[['Acc', 'F1', 'AUC']].mean().reset_index()
+a2 = m2.pivot_table(index=['design', 'model'], columns='Set', values=['Acc', 'F1', 'AUC']).round(3)
+a2[('Acc', 'B - A')] = (a2[('Acc', 'B')] - a2[('Acc', 'A (leaky)')]).round(3)
+a2.to_csv(f'{RESULTS_DIR}/step15_setA_vs_setB_q2.csv'); print(a2.to_string())
+print('persistence (acc mean):', q2_pers.groupby('design')['Acc'].mean().round(3).to_dict())
+""")
+md("## Step 16: TabPFN (SUPPLEMENTARY, outside class methods; pretrained, not tuned on this project's data)")
+code("""
+# Check that TabPFN and its pretrained weights are available (gated Hugging Face model: needs network access to huggingface.co, accepted terms and a token)
+TABPFN_OK, TABPFN_MSG = False, ''
+try:
+    from tabpfn import TabPFNRegressor
+    _m = TabPFNRegressor(device='cpu'); _m.fit(np.random.rand(40, 3), np.random.rand(40)); _m.predict(np.random.rand(3, 3))
+    TABPFN_OK = True
+except Exception as e:
+    TABPFN_MSG = f'{type(e).__name__}: {str(e)[:400]}'
+print('TabPFN available:', TABPFN_OK)
+if not TABPFN_OK:
+    print('BLOCKED, TabPFN step skipped (no results mocked):', TABPFN_MSG)
+open(f'{RESULTS_DIR}/step16_tabpfn_status.txt', 'w').write(f'available={TABPFN_OK}\\n{TABPFN_MSG}\\n')
+""")
+md("## Step 17: residuals by test year (signed = predicted - actual)")
+code("""
+# Q1 per test year: signed mean residual (bias), RMSE and MAE (seed-averaged); Set B primary, Set A leaky secondary
+yy = q1_year[q1_year.model.isin(['Ridge', 'RF', 'XGB', 'Last known share'])]
+for d in ['Expanding', 'Rolling']:
+    t = yy[(yy.design == d) & (yy.Set.isin(['B', '-']))]
+    print(f'Q1 {d}, Set B: signed mean residual by test year (positive = over-prediction)'); print(t.pivot_table(index='year', columns='model', values='Bias').round(2).to_string()); print()
+""")
+code("""
+# Q1: signed bias and RMSE by year, mark only 2008-09 (Q1 test years end at 2018)
+import matplotlib.pyplot as plt
+def plot_resid_q1(setlabel, fname, title):
+    fig, axes = plt.subplots(2, 2, figsize=(12, 6.6), sharex='col')
+    for j, d in enumerate(['Expanding', 'Rolling']):
+        for i, (metric, yl) in enumerate([('Bias', 'Signed mean residual (pred - actual)'), ('RMSE', 'RMSE')]):
+            ax = axes[i][j]
+            for m in ['Ridge', 'RF', 'XGB']:
+                t = yy[(yy.design == d) & (yy.Set == setlabel) & (yy.model == m)].sort_values('year')
+                ax.plot(t['year'], t[metric], color=COL[m], marker='o', ms=4, lw=2, label=m)
+            t = yy[(yy.design == d) & (yy.model == 'Last known share')].sort_values('year')
+            ax.plot(t['year'], t[metric], color='#666666', ls=':', lw=2, label='Last known share')
+            ax.axvspan(2007.5, 2009.5, color='#f2a600', alpha=0.18)
+            if metric == 'Bias': ax.axhline(0, color='#999999', lw=1)
+            ax.grid(axis='y', color='#e5e5e5', lw=0.8); ax.set_ylabel(yl if j == 0 else '')
+            for sp in ['top', 'right']: ax.spines[sp].set_visible(False)
+            if i == 0: ax.set_title(f'{d} (shaded = 2008-09)', fontsize=10)
+    axes[0][0].legend(frameon=False, fontsize=8, ncol=2)
+    fig.suptitle(title, fontsize=11, x=0.01, ha='left'); plt.tight_layout(); plt.savefig(f'figures/{fname}', dpi=150, bbox_inches='tight'); plt.show()
+plot_resid_q1('B', 'step17_q1_residuals_by_year_setB.png', 'Q1 residuals by test year, Set B')
+plot_resid_q1('A (leaky)', 'step17_q1_residuals_by_year_setA_leaky.png', 'Q1 residuals by test year, Set A (LEAKY, secondary)')
+""")
+code("""
+# Q2 per year: signed residual = mean(predicted class - actual class) = predicted class-1 rate minus true class-1 rate; error rate. Feature year t and target year t+5; seed-averaged
+P2r = P2.copy(); P2r['resid'] = P2r['predicted'] - P2r['actual']; P2r['wrong'] = (P2r['predicted'] != P2r['actual']).astype(int)
+def q2_res_table(by):
+    g = P2r.groupby(['design', 'Set', 'model', by, 'seed']).agg(Bias=('resid', 'mean'), ErrRate=('wrong', 'mean'), n=('wrong', 'size')).reset_index()
+    return g.groupby(['design', 'Set', 'model', by])[['Bias', 'ErrRate', 'n']].mean().reset_index()
+q2_res_t5, q2_res_t = q2_res_table('label_year'), q2_res_table('year')
+q2_res_t5.round(4).to_csv(f'{RESULTS_DIR}/step17_q2_residuals_by_target_year.csv', index=False); q2_res_t.round(4).to_csv(f'{RESULTS_DIR}/step17_q2_residuals_by_feature_year.csv', index=False)
+for d in ['Expanding']:
+    t = q2_res_t5[(q2_res_t5.design == d) & (q2_res_t5.Set.isin(['B', '-']))]
+    print(f'Q2 {d}, Set B, by TARGET year t+5: signed bias (predicted - true class-1 rate)'); print(t.pivot_table(index='label_year', columns='model', values='Bias').round(2).to_string()); print()
+    print('error rate:'); print(t.pivot_table(index='label_year', columns='model', values='ErrRate').round(2).to_string())
+""")
+code("""
+# Q2 plots: target-year axis (marks 2008-09, 2020, 2022) and feature-year axis (2008-09 feature years; dotted = feature years whose targets are 2008-09, 2020, 2022)
+def plot_resid_q2(d, setlabel, fname, title):
+    fig, axes = plt.subplots(2, 2, figsize=(12, 6.6))
+    for j, (tab, xcol, xl) in enumerate([(q2_res_t5, 'label_year', 'Target year (t+5)'), (q2_res_t, 'year', 'Feature year t')]):
+        for i, (metric, yl) in enumerate([('Bias', 'Signed bias (pred - true class-1 rate)'), ('ErrRate', 'Error rate')]):
+            ax = axes[i][j]
+            for m in ['Logit', 'RF', 'XGB']:
+                t = tab[(tab.design == d) & (tab.Set == setlabel) & (tab.model == m)].sort_values(xcol)
+                ax.plot(t[xcol], t[metric], color=COL[m], marker='o', ms=4, lw=2, label=m)
+            t = tab[(tab.design == d) & (tab.model == 'Persistence')].sort_values(xcol)
+            ax.plot(t[xcol], t[metric], color='#666666', ls=':', lw=2, label='Persistence')
+            if j == 0:
+                ax.axvspan(2007.5, 2009.5, color='#f2a600', alpha=0.18); ax.axvline(2020, color='#ec4647', lw=1, ls='--'); ax.axvline(2022, color='#ec4647', lw=1, ls='--')
+            else:
+                ax.axvspan(2007.5, 2009.5, color='#f2a600', alpha=0.18)
+                ax.axvspan(2002.5, 2004.5, color='#f2a600', alpha=0.08); ax.axvline(2015, color='#ec4647', lw=1, ls=':'); ax.axvline(2017, color='#ec4647', lw=1, ls=':')
+            if metric == 'Bias': ax.axhline(0, color='#999999', lw=1)
+            ax.grid(axis='y', color='#e5e5e5', lw=0.8); ax.set_xlabel(xl); ax.set_ylabel(yl if j == 0 else '')
+            for sp in ['top', 'right']: ax.spines[sp].set_visible(False)
+    axes[0][0].legend(frameon=False, fontsize=8, ncol=2)
+    fig.suptitle(title + '  [left: target year, shaded 2008-09, dashed 2020 and 2022; right: feature year, shaded 2008-09, light 2003-04 = targets 2008-09, dotted 2015 and 2017 = targets 2020 and 2022]', fontsize=9, x=0.01, ha='left')
+    plt.tight_layout(); plt.savefig(f'figures/{fname}', dpi=150, bbox_inches='tight'); plt.show()
+for d in ['Expanding', 'Rolling']:
+    plot_resid_q2(d, 'B', f'step17_q2_{d}_residuals_setB.png', f'Q2 {d}, Set B')
+plot_resid_q2('Expanding', 'A (leaky)', 'step17_q2_Expanding_residuals_setA_leaky.png', 'Q2 Expanding, Set A (LEAKY, secondary)')
+""")
+md("### Step 17b: direct test of the tree extrapolation hypothesis (Q1)")
+code("""
+# Per test row: is the true share above the fold's training max, or any of the 4 level features outside its training min/max?
+LEVEL = ['energy_per_capita', 'gdp', 'population', 'energy_per_gdp']
+ex = []
+for design in ['Expanding', 'Rolling']:
+    for fold, st in enumerate(SETUP_Q1[design], 1):
+        tr, te = q1_fold(q1, *st)
+        mx = tr[TARGET].max(); lo, hi = tr[LEVEL].min(), tr[LEVEL].max()
+        out_cols = ((te[LEVEL] < lo) | (te[LEVEL] > hi))
+        ex.append(pd.DataFrame(dict(design=design, fold=fold, country=te['country'].values, year=te['year'].values, actual=te[TARGET].values, train_max=mx,
+                                    share_above_max=(te[TARGET] > mx).values, feat_outside=out_cols.any(axis=1).values, n_feat_outside=out_cols.sum(axis=1).values)))
+EX = pd.concat(ex, ignore_index=True)
+EX['high_share_inside'] = (EX['actual'] >= 0.75 * EX['train_max']) & ~EX['share_above_max']
+def grp(r):
+    if r.share_above_max: return '1. true share above training max'
+    if r.feat_outside: return '2. level feature outside training range (share inside)'
+    if r.high_share_inside: return '3. CONTROL: high true share (>= 75% of train max), all inside range'
+    return '4. inside range'
+EX['group'] = EX.apply(grp, axis=1)
+print(EX.groupby(['design', 'group']).agg(rows=('actual', 'size'), countries=('country', 'nunique'), mean_true_share=('actual', 'mean')).round(1).to_string())
+print(); print(EX.groupby(['design', 'fold']).agg(train_max=('train_max', 'first'), test_max=('actual', 'max'), n_above_max=('share_above_max', 'sum'), n_feat_outside=('feat_outside', 'sum'), n=('actual', 'size')).round(1).to_string())
+""")
+code("""
+# Signed residual (pred - actual, seed-averaged predictions) by group, trees on Set B (primary) and Ridge/trees on Set A (LEAKY, labeled)
+PS = P1[P1.model.isin(['Ridge', 'RF', 'XGB'])].groupby(['design', 'fold', 'Set', 'model', 'country', 'year'], as_index=False).agg(pred=('predicted', 'mean'), actual_=('actual', 'first'))
+PS = PS.merge(EX[['design', 'fold', 'country', 'year', 'group', 'share_above_max', 'feat_outside', 'train_max']], on=['design', 'fold', 'country', 'year'])
+PS['resid'] = PS['pred'] - PS['actual_']
+def resid_summary(d):
+    return d.groupby(['design', 'Set', 'model', 'group'])['resid'].agg(n='size', mean='mean', median='median', se=lambda x: x.std(ddof=1) / np.sqrt(len(x)) if len(x) > 1 else np.nan, share_negative=lambda x: (x < 0).mean()).round(2)
+rs = resid_summary(PS); rs.to_csv(f'{RESULTS_DIR}/step17_extrapolation_residuals_by_group.csv')
+print('Set B (trees primary; Ridge B is near-constant):'); print(rs.loc[(slice(None), 'B', ['RF', 'XGB', 'Ridge']), :].to_string())
+""")
+code("""
+# Set A (LEAKY) comparison, labeled
+print('Set A (LEAKY): Ridge vs trees'); print(rs.loc[(slice(None), 'A (leaky)', ['Ridge', 'RF', 'XGB']), :].to_string())
+""")
+code("""
+# Do tree predictions top out near the training max? Max prediction per fold vs training max share and the test max
+mp = PS.groupby(['design', 'fold', 'Set', 'model']).agg(max_pred=('pred', 'max'), train_max=('train_max', 'first'), test_max_true=('actual_', 'max')).round(1).reset_index()
+mp['pred_minus_train_max'] = (mp['max_pred'] - mp['train_max']).round(1)
+mp.to_csv(f'{RESULTS_DIR}/step17_max_prediction_vs_train_max.csv', index=False)
+print(mp[(mp.Set == 'B')].pivot_table(index=['design', 'fold'], columns='model', values='max_pred').join(mp[(mp.Set == 'B') & (mp.model == 'RF')].set_index(['design', 'fold'])[['train_max', 'test_max_true']]).to_string())
+""")
+code("""
+# Binned signed residual by true share (Set B trees, pooled over folds): regression-to-the-mean shows up inside the range too
+bins = [0, 2, 5, 10, 20, 40, 60, 100]
+PS['share_bin'] = pd.cut(PS['actual_'], bins, right=False)
+bt = PS[(PS.Set == 'B') & PS.model.isin(['RF', 'XGB'])].groupby(['design', 'model', 'share_bin'], observed=True)['resid'].agg(n='size', mean='mean').round(1).unstack('model')
+print(bt.to_string())
+""")
+code("""
+# Plot: signed residual vs true share (Set B trees expanding; Set A Ridge leaky for comparison); points outside the training range highlighted
+fig, axes = plt.subplots(1, 3, figsize=(13, 4.2), sharey=True)
+for ax, (stl, m, ttl) in zip(axes, [('B', 'RF', 'RF (Set B)'), ('B', 'XGB', 'XGB (Set B)'), ('A (leaky)', 'Ridge', 'Ridge (Set A, LEAKY)')]):
+    t = PS[(PS.design == 'Expanding') & (PS.Set == stl) & (PS.model == m)]
+    ins = t[~t.share_above_max & ~t.feat_outside]; fo = t[t.feat_outside & ~t.share_above_max]; so = t[t.share_above_max]
+    ax.scatter(ins['actual_'], ins['resid'], s=10, color='#9c9c9c', alpha=0.6, label='inside range')
+    ax.scatter(fo['actual_'], fo['resid'], s=22, color='#f47230', label='level feature outside range')
+    ax.scatter(so['actual_'], so['resid'], s=50, color='#ec4647', marker='D', label='true share above train max')
+    ax.axhline(0, color='#666666', lw=1); ax.set_title(ttl, fontsize=10); ax.set_xlabel('True renewables share'); ax.grid(color='#e5e5e5', lw=0.8)
+    for sp in ['top', 'right']: ax.spines[sp].set_visible(False)
+axes[0].set_ylabel('Signed residual (pred - actual)'); axes[0].legend(frameon=False, fontsize=8)
+fig.suptitle('Q1 Expanding: signed residual vs true share', fontsize=11, x=0.01, ha='left'); plt.tight_layout(); plt.savefig('figures/step17_extrapolation_residual_vs_share.png', dpi=150, bbox_inches='tight'); plt.show()
 """)
 
 nb['cells'] = C

@@ -1,0 +1,49 @@
+design,Set,model,group,n,mean,median,se,share_negative
+Expanding,A (leaky),RF,1. true share above training max,1,-22.47,-22.47,,1.0
+Expanding,A (leaky),RF,2. level feature outside training range (share inside),38,-0.64,-1.12,0.61,0.71
+Expanding,A (leaky),RF,"3. CONTROL: high true share (>= 75% of train max), all inside range",18,-15.91,-15.01,2.16,1.0
+Expanding,A (leaky),RF,4. inside range,1155,-0.39,0.26,0.17,0.47
+Expanding,A (leaky),Ridge,1. true share above training max,1,1.75,1.75,,0.0
+Expanding,A (leaky),Ridge,2. level feature outside training range (share inside),38,-0.61,-0.63,0.08,0.89
+Expanding,A (leaky),Ridge,"3. CONTROL: high true share (>= 75% of train max), all inside range",18,1.4,1.43,0.2,0.06
+Expanding,A (leaky),Ridge,4. inside range,1155,0.17,0.18,0.07,0.45
+Expanding,A (leaky),XGB,1. true share above training max,1,-19.25,-19.25,,1.0
+Expanding,A (leaky),XGB,2. level feature outside training range (share inside),38,-1.58,-1.17,0.29,0.71
+Expanding,A (leaky),XGB,"3. CONTROL: high true share (>= 75% of train max), all inside range",18,-15.91,-17.73,2.65,0.89
+Expanding,A (leaky),XGB,4. inside range,1155,-0.06,0.25,0.13,0.46
+Expanding,B,RF,1. true share above training max,1,-48.84,-48.84,,1.0
+Expanding,B,RF,2. level feature outside training range (share inside),38,0.88,0.66,0.73,0.42
+Expanding,B,RF,"3. CONTROL: high true share (>= 75% of train max), all inside range",18,-36.42,-35.14,1.45,1.0
+Expanding,B,RF,4. inside range,1155,-0.42,3.08,0.3,0.38
+Expanding,B,Ridge,1. true share above training max,1,-64.0,-64.0,,1.0
+Expanding,B,Ridge,2. level feature outside training range (share inside),38,3.2,3.46,0.47,0.13
+Expanding,B,Ridge,"3. CONTROL: high true share (>= 75% of train max), all inside range",18,-57.72,-58.48,0.45,1.0
+Expanding,B,Ridge,4. inside range,1155,-0.8,3.79,0.32,0.4
+Expanding,B,XGB,1. true share above training max,1,-62.57,-62.57,,1.0
+Expanding,B,XGB,2. level feature outside training range (share inside),38,-0.26,-0.2,0.63,0.55
+Expanding,B,XGB,"3. CONTROL: high true share (>= 75% of train max), all inside range",18,-26.55,-26.33,1.08,1.0
+Expanding,B,XGB,4. inside range,1155,-0.13,2.06,0.28,0.37
+Rolling,A (leaky),RF,1. true share above training max,3,-28.93,-31.8,4.95,1.0
+Rolling,A (leaky),RF,2. level feature outside training range (share inside),69,1.35,0.03,1.23,0.48
+Rolling,A (leaky),RF,"3. CONTROL: high true share (>= 75% of train max), all inside range",20,-24.24,-22.64,0.94,1.0
+Rolling,A (leaky),RF,4. inside range,1535,0.05,0.74,0.17,0.42
+Rolling,A (leaky),Ridge,1. true share above training max,3,-0.76,-2.69,3.31,0.67
+Rolling,A (leaky),Ridge,2. level feature outside training range (share inside),69,-0.29,-0.27,0.18,0.72
+Rolling,A (leaky),Ridge,"3. CONTROL: high true share (>= 75% of train max), all inside range",20,-1.91,-3.03,0.61,0.7
+Rolling,A (leaky),Ridge,4. inside range,1535,0.18,0.09,0.06,0.47
+Rolling,A (leaky),XGB,1. true share above training max,3,-9.1,-6.53,4.53,1.0
+Rolling,A (leaky),XGB,2. level feature outside training range (share inside),69,-0.47,-0.67,0.43,0.55
+Rolling,A (leaky),XGB,"3. CONTROL: high true share (>= 75% of train max), all inside range",20,-14.13,-11.64,2.41,0.95
+Rolling,A (leaky),XGB,4. inside range,1535,0.36,0.51,0.13,0.43
+Rolling,B,RF,1. true share above training max,3,-41.93,-39.69,3.38,1.0
+Rolling,B,RF,2. level feature outside training range (share inside),69,2.09,2.8,1.35,0.29
+Rolling,B,RF,"3. CONTROL: high true share (>= 75% of train max), all inside range",20,-38.09,-38.27,0.72,1.0
+Rolling,B,RF,4. inside range,1535,0.17,3.08,0.25,0.37
+Rolling,B,Ridge,1. true share above training max,3,-61.39,-62.43,1.68,1.0
+Rolling,B,Ridge,2. level feature outside training range (share inside),69,0.61,4.44,1.56,0.19
+Rolling,B,Ridge,"3. CONTROL: high true share (>= 75% of train max), all inside range",20,-57.07,-57.19,0.41,1.0
+Rolling,B,Ridge,4. inside range,1535,0.06,4.63,0.28,0.36
+Rolling,B,XGB,1. true share above training max,3,-31.05,-17.85,13.36,1.0
+Rolling,B,XGB,2. level feature outside training range (share inside),69,2.92,1.24,1.43,0.39
+Rolling,B,XGB,"3. CONTROL: high true share (>= 75% of train max), all inside range",20,-26.16,-20.38,2.53,1.0
+Rolling,B,XGB,4. inside range,1535,0.09,2.35,0.24,0.38

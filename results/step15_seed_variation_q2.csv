@@ -1,0 +1,13 @@
+design,Set,model,Acc_mean,Acc_sd_seeds,F1_mean,F1_sd_seeds,AUC_mean,AUC_sd_seeds,n_seeds
+Expanding,A (leaky),Logit,0.858,,0.872,,0.969,,1
+Expanding,A (leaky),RF,0.739,0.012,0.765,0.01,0.834,0.017,5
+Expanding,A (leaky),XGB,0.8,0.011,0.813,0.009,0.876,0.013,5
+Expanding,B,Logit,0.553,,0.645,,0.625,,1
+Expanding,B,RF,0.675,0.02,0.701,0.022,0.689,0.01,5
+Expanding,B,XGB,0.679,0.015,0.708,0.016,0.714,0.022,5
+Rolling,A (leaky),Logit,0.86,,0.875,,0.962,,1
+Rolling,A (leaky),RF,0.754,0.012,0.777,0.012,0.848,0.009,5
+Rolling,A (leaky),XGB,0.787,0.008,0.806,0.006,0.874,0.008,5
+Rolling,B,Logit,0.595,,0.657,,0.637,,1
+Rolling,B,RF,0.69,0.009,0.716,0.009,0.745,0.008,5
+Rolling,B,XGB,0.698,0.021,0.723,0.017,0.749,0.013,5
