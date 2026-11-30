@@ -1,0 +1,335 @@
+country,year,label_year,actual,predicted,proba,Q,variant,featset,fold,model,seed
+Algeria,2006,2011,0,0,0.0013721303169664319,Q2,level,hybrid,2,Logit,42
+Algeria,2007,2012,0,0,0.0009094389307105112,Q2,level,hybrid,2,Logit,42
+Algeria,2008,2013,0,0,0.00105133863402569,Q2,level,hybrid,2,Logit,42
+Algeria,2009,2014,0,0,0.0007528725181215396,Q2,level,hybrid,2,Logit,42
+Algeria,2010,2015,0,0,0.0006312346861068099,Q2,level,hybrid,2,Logit,42
+Argentina,2006,2011,1,1,0.9998598199569437,Q2,level,hybrid,2,Logit,42
+Argentina,2007,2012,1,1,0.996085677756036,Q2,level,hybrid,2,Logit,42
+Argentina,2008,2013,1,1,0.9943871787699942,Q2,level,hybrid,2,Logit,42
+Argentina,2009,2014,1,1,0.9983487987396905,Q2,level,hybrid,2,Logit,42
+Argentina,2010,2015,1,1,0.9968286968989959,Q2,level,hybrid,2,Logit,42
+Australia,2006,2011,0,0,0.2817037424879333,Q2,level,hybrid,2,Logit,42
+Australia,2007,2012,0,0,0.1816147266886219,Q2,level,hybrid,2,Logit,42
+Australia,2008,2013,0,0,0.1661256264555586,Q2,level,hybrid,2,Logit,42
+Australia,2009,2014,0,0,0.14773139635641067,Q2,level,hybrid,2,Logit,42
+Australia,2010,2015,0,0,0.1499318123625955,Q2,level,hybrid,2,Logit,42
+Austria,2006,2011,1,1,0.9999999999995128,Q2,level,hybrid,2,Logit,42
+Austria,2007,2012,1,1,0.99999999999995,Q2,level,hybrid,2,Logit,42
+Austria,2008,2013,1,1,0.9999999999999758,Q2,level,hybrid,2,Logit,42
+Austria,2009,2014,1,1,0.9999999999999987,Q2,level,hybrid,2,Logit,42
+Austria,2010,2015,1,1,0.9999999999999805,Q2,level,hybrid,2,Logit,42
+Azerbaijan,2006,2011,0,0,0.2290717337021772,Q2,level,hybrid,2,Logit,42
+Azerbaijan,2007,2012,0,0,0.19312362201659805,Q2,level,hybrid,2,Logit,42
+Azerbaijan,2008,2013,0,0,0.1251876455719281,Q2,level,hybrid,2,Logit,42
+Azerbaijan,2009,2014,0,0,0.25747612728572494,Q2,level,hybrid,2,Logit,42
+Azerbaijan,2010,2015,0,1,0.7284001443282263,Q2,level,hybrid,2,Logit,42
+Bangladesh,2006,2011,0,0,0.0015622103117890666,Q2,level,hybrid,2,Logit,42
+Bangladesh,2007,2012,0,0,0.0012748850334001196,Q2,level,hybrid,2,Logit,42
+Bangladesh,2008,2013,0,0,0.0016340469851460744,Q2,level,hybrid,2,Logit,42
+Bangladesh,2009,2014,0,0,0.0005157264972005656,Q2,level,hybrid,2,Logit,42
+Bangladesh,2010,2015,0,0,0.0005634101024006664,Q2,level,hybrid,2,Logit,42
+Belarus,2006,2011,0,0,0.0014293835655321818,Q2,level,hybrid,2,Logit,42
+Belarus,2007,2012,0,0,0.0013922969252420914,Q2,level,hybrid,2,Logit,42
+Belarus,2008,2013,0,0,0.001450583766544685,Q2,level,hybrid,2,Logit,42
+Belarus,2009,2014,0,0,0.0013198987121778114,Q2,level,hybrid,2,Logit,42
+Belarus,2010,2015,0,0,0.0006934291944892019,Q2,level,hybrid,2,Logit,42
+Belgium,2006,2011,0,0,0.01791706248835803,Q2,level,hybrid,2,Logit,42
+Belgium,2007,2012,0,0,0.015621635450395096,Q2,level,hybrid,2,Logit,42
+Belgium,2008,2013,0,0,0.02937985514220521,Q2,level,hybrid,2,Logit,42
+Belgium,2009,2014,0,0,0.03756498153049418,Q2,level,hybrid,2,Logit,42
+Belgium,2010,2015,0,0,0.05797280030877974,Q2,level,hybrid,2,Logit,42
+Brazil,2006,2011,1,1,1.0,Q2,level,hybrid,2,Logit,42
+Brazil,2007,2012,1,1,1.0,Q2,level,hybrid,2,Logit,42
+Brazil,2008,2013,1,1,1.0,Q2,level,hybrid,2,Logit,42
+Brazil,2009,2014,1,1,1.0,Q2,level,hybrid,2,Logit,42
+Brazil,2010,2015,1,1,1.0,Q2,level,hybrid,2,Logit,42
+Bulgaria,2006,2011,0,0,0.44821604900058487,Q2,level,hybrid,2,Logit,42
+Bulgaria,2007,2012,1,0,0.1695176389816492,Q2,level,hybrid,2,Logit,42
+Bulgaria,2008,2013,1,0,0.07950125989534984,Q2,level,hybrid,2,Logit,42
+Bulgaria,2009,2014,1,0,0.2883506864578415,Q2,level,hybrid,2,Logit,42
+Bulgaria,2010,2015,1,1,0.7995254546595578,Q2,level,hybrid,2,Logit,42
+Canada,2006,2011,1,1,0.9999999999987432,Q2,level,hybrid,2,Logit,42
+Canada,2007,2012,1,1,0.9999999999979976,Q2,level,hybrid,2,Logit,42
+Canada,2008,2013,1,1,0.9999999999993472,Q2,level,hybrid,2,Logit,42
+Canada,2009,2014,1,1,0.9999999999995839,Q2,level,hybrid,2,Logit,42
+Canada,2010,2015,1,1,0.9999999999977112,Q2,level,hybrid,2,Logit,42
+Chile,2006,2011,1,1,0.999999657436465,Q2,level,hybrid,2,Logit,42
+Chile,2007,2012,1,1,0.9999879719700132,Q2,level,hybrid,2,Logit,42
+Chile,2008,2013,1,1,0.9999981088524772,Q2,level,hybrid,2,Logit,42
+Chile,2009,2014,1,1,0.9999993862466142,Q2,level,hybrid,2,Logit,42
+Chile,2010,2015,1,1,0.9999537244155811,Q2,level,hybrid,2,Logit,42
+China,2006,2011,1,0,0.36620085328663754,Q2,level,hybrid,2,Logit,42
+China,2007,2012,1,0,0.3654574300917307,Q2,level,hybrid,2,Logit,42
+China,2008,2013,1,1,0.7973128931308273,Q2,level,hybrid,2,Logit,42
+China,2009,2014,1,1,0.6979499521164029,Q2,level,hybrid,2,Logit,42
+China,2010,2015,1,1,0.7434092533636404,Q2,level,hybrid,2,Logit,42
+Colombia,2006,2011,1,1,0.9999999999999909,Q2,level,hybrid,2,Logit,42
+Colombia,2007,2012,1,1,0.9999999999999911,Q2,level,hybrid,2,Logit,42
+Colombia,2008,2013,1,1,0.9999999999999918,Q2,level,hybrid,2,Logit,42
+Colombia,2009,2014,1,1,0.9999999999998188,Q2,level,hybrid,2,Logit,42
+Colombia,2010,2015,1,1,0.9999999999982452,Q2,level,hybrid,2,Logit,42
+Croatia,2006,2011,1,1,0.9999996149746829,Q2,level,hybrid,2,Logit,42
+Croatia,2007,2012,1,1,0.9998412697126675,Q2,level,hybrid,2,Logit,42
+Croatia,2008,2013,1,1,0.9999869301108852,Q2,level,hybrid,2,Logit,42
+Croatia,2009,2014,1,1,0.99999989170905,Q2,level,hybrid,2,Logit,42
+Croatia,2010,2015,1,1,0.9999999988401902,Q2,level,hybrid,2,Logit,42
+Czechia,2006,2011,0,0,0.019032080192161824,Q2,level,hybrid,2,Logit,42
+Czechia,2007,2012,0,0,0.014159975760664667,Q2,level,hybrid,2,Logit,42
+Czechia,2008,2013,0,0,0.02431207883027166,Q2,level,hybrid,2,Logit,42
+Czechia,2009,2014,0,0,0.04515687692473737,Q2,level,hybrid,2,Logit,42
+Czechia,2010,2015,0,0,0.06134379879083179,Q2,level,hybrid,2,Logit,42
+Denmark,2006,2011,1,1,0.9990293177003668,Q2,level,hybrid,2,Logit,42
+Denmark,2007,2012,1,1,0.9998250068369601,Q2,level,hybrid,2,Logit,42
+Denmark,2008,2013,1,1,0.9999098258050969,Q2,level,hybrid,2,Logit,42
+Denmark,2009,2014,1,1,0.9999420797486731,Q2,level,hybrid,2,Logit,42
+Denmark,2010,2015,1,1,0.9999908707793493,Q2,level,hybrid,2,Logit,42
+Ecuador,2006,2011,1,1,0.9999964692153063,Q2,level,hybrid,2,Logit,42
+Ecuador,2007,2012,1,1,0.9999998681797241,Q2,level,hybrid,2,Logit,42
+Ecuador,2008,2013,1,1,0.9999999967479087,Q2,level,hybrid,2,Logit,42
+Ecuador,2009,2014,1,1,0.9999998781498076,Q2,level,hybrid,2,Logit,42
+Ecuador,2010,2015,1,1,0.9999920973395742,Q2,level,hybrid,2,Logit,42
+Egypt,2006,2011,0,0,0.3505833461997027,Q2,level,hybrid,2,Logit,42
+Egypt,2007,2012,0,0,0.32501989765732503,Q2,level,hybrid,2,Logit,42
+Egypt,2008,2013,0,0,0.37493713186362615,Q2,level,hybrid,2,Logit,42
+Egypt,2009,2014,0,0,0.18979437133975605,Q2,level,hybrid,2,Logit,42
+Egypt,2010,2015,0,0,0.097307090212641,Q2,level,hybrid,2,Logit,42
+Estonia,2006,2011,0,0,0.0031809853809640926,Q2,level,hybrid,2,Logit,42
+Estonia,2007,2012,0,0,0.0018212040578608753,Q2,level,hybrid,2,Logit,42
+Estonia,2008,2013,0,0,0.004639028496864392,Q2,level,hybrid,2,Logit,42
+Estonia,2009,2014,0,0,0.03474757551551546,Q2,level,hybrid,2,Logit,42
+Estonia,2010,2015,0,0,0.06600088359061447,Q2,level,hybrid,2,Logit,42
+Finland,2006,2011,1,1,0.9999998435998763,Q2,level,hybrid,2,Logit,42
+Finland,2007,2012,1,1,0.999999894767464,Q2,level,hybrid,2,Logit,42
+Finland,2008,2013,1,1,0.999999997934591,Q2,level,hybrid,2,Logit,42
+Finland,2009,2014,1,1,0.9999999591800129,Q2,level,hybrid,2,Logit,42
+Finland,2010,2015,1,1,0.9999999425814543,Q2,level,hybrid,2,Logit,42
+France,2006,2011,1,1,0.9179572395667165,Q2,level,hybrid,2,Logit,42
+France,2007,2012,1,1,0.9500700677900642,Q2,level,hybrid,2,Logit,42
+France,2008,2013,1,1,0.9830393638459008,Q2,level,hybrid,2,Logit,42
+France,2009,2014,1,1,0.9844873386259404,Q2,level,hybrid,2,Logit,42
+France,2010,2015,0,1,0.9800807657911526,Q2,level,hybrid,2,Logit,42
+Germany,2006,2011,1,1,0.7232771457520795,Q2,level,hybrid,2,Logit,42
+Germany,2007,2012,1,1,0.9286207838615775,Q2,level,hybrid,2,Logit,42
+Germany,2008,2013,1,1,0.9470051543746923,Q2,level,hybrid,2,Logit,42
+Germany,2009,2014,1,1,0.9662836192016271,Q2,level,hybrid,2,Logit,42
+Germany,2010,2015,1,1,0.9639136057301643,Q2,level,hybrid,2,Logit,42
+Greece,2006,2011,0,0,0.486221931366536,Q2,level,hybrid,2,Logit,42
+Greece,2007,2012,1,0,0.07391603036580154,Q2,level,hybrid,2,Logit,42
+Greece,2008,2013,1,0,0.15425776695590493,Q2,level,hybrid,2,Logit,42
+Greece,2009,2014,1,1,0.5822553904030122,Q2,level,hybrid,2,Logit,42
+Greece,2010,2015,1,1,0.9122737246324216,Q2,level,hybrid,2,Logit,42
+Hong Kong,2008,2013,0,0,0.0014790843772385573,Q2,level,hybrid,2,Logit,42
+Hong Kong,2009,2014,0,0,0.0008293728342297794,Q2,level,hybrid,2,Logit,42
+Hong Kong,2010,2015,0,0,0.0005774457110550445,Q2,level,hybrid,2,Logit,42
+Hungary,2006,2011,0,0,0.012515047497227422,Q2,level,hybrid,2,Logit,42
+Hungary,2007,2012,0,0,0.01326539563667358,Q2,level,hybrid,2,Logit,42
+Hungary,2008,2013,0,0,0.04883672848815644,Q2,level,hybrid,2,Logit,42
+Hungary,2009,2014,0,0,0.11022215907122812,Q2,level,hybrid,2,Logit,42
+Hungary,2010,2015,0,0,0.08787514455523406,Q2,level,hybrid,2,Logit,42
+India,2006,2011,1,1,0.7974728355599676,Q2,level,hybrid,2,Logit,42
+India,2007,2012,0,1,0.7834090676593423,Q2,level,hybrid,2,Logit,42
+India,2008,2013,0,1,0.6771371244411334,Q2,level,hybrid,2,Logit,42
+India,2009,2014,0,0,0.38845714533203396,Q2,level,hybrid,2,Logit,42
+India,2010,2015,0,0,0.4067782822605023,Q2,level,hybrid,2,Logit,42
+Indonesia,2006,2011,0,0,0.00011619671572656185,Q2,level,hybrid,2,Logit,42
+Indonesia,2007,2012,0,0,9.026758144118843e-05,Q2,level,hybrid,2,Logit,42
+Indonesia,2008,2013,0,0,0.00012208421069948502,Q2,level,hybrid,2,Logit,42
+Indonesia,2009,2014,0,0,0.00010018567817496413,Q2,level,hybrid,2,Logit,42
+Indonesia,2010,2015,0,0,0.0001466745836002692,Q2,level,hybrid,2,Logit,42
+Iran,2006,2011,0,0,6.278094790266952e-05,Q2,level,hybrid,2,Logit,42
+Iran,2007,2012,0,0,4.104398063019943e-05,Q2,level,hybrid,2,Logit,42
+Iran,2008,2013,0,0,1.1738726107259348e-05,Q2,level,hybrid,2,Logit,42
+Iran,2009,2014,0,0,6.138042648046456e-06,Q2,level,hybrid,2,Logit,42
+Iran,2010,2015,0,0,6.732773912788994e-06,Q2,level,hybrid,2,Logit,42
+Ireland,2006,2011,1,0,0.09784104756930469,Q2,level,hybrid,2,Logit,42
+Ireland,2007,2012,1,0,0.1397953852627524,Q2,level,hybrid,2,Logit,42
+Ireland,2008,2013,1,0,0.4673948881081662,Q2,level,hybrid,2,Logit,42
+Ireland,2009,2014,1,1,0.8357380411051474,Q2,level,hybrid,2,Logit,42
+Ireland,2010,2015,1,1,0.6202895487893776,Q2,level,hybrid,2,Logit,42
+Israel,2006,2011,0,0,0.0013149917876853047,Q2,level,hybrid,2,Logit,42
+Israel,2007,2012,0,0,0.001038192169907546,Q2,level,hybrid,2,Logit,42
+Israel,2008,2013,0,0,0.0010365574401293694,Q2,level,hybrid,2,Logit,42
+Israel,2009,2014,0,0,0.0011023701473865746,Q2,level,hybrid,2,Logit,42
+Israel,2010,2015,0,0,0.0006553525202802846,Q2,level,hybrid,2,Logit,42
+Italy,2006,2011,1,1,0.8879360498554518,Q2,level,hybrid,2,Logit,42
+Italy,2007,2012,1,1,0.8141312822242365,Q2,level,hybrid,2,Logit,42
+Italy,2008,2013,1,1,0.9687580463439478,Q2,level,hybrid,2,Logit,42
+Italy,2009,2014,1,1,0.9975316106580205,Q2,level,hybrid,2,Logit,42
+Italy,2010,2015,1,1,0.9986114111902835,Q2,level,hybrid,2,Logit,42
+Japan,2006,2011,0,1,0.5508391763222712,Q2,level,hybrid,2,Logit,42
+Japan,2007,2012,0,0,0.3565284502090175,Q2,level,hybrid,2,Logit,42
+Japan,2008,2013,0,0,0.3767055563679937,Q2,level,hybrid,2,Logit,42
+Japan,2009,2014,0,0,0.3438927467076291,Q2,level,hybrid,2,Logit,42
+Japan,2010,2015,0,0,0.4044103009670627,Q2,level,hybrid,2,Logit,42
+Kazakhstan,2006,2011,0,0,0.00039199765548012774,Q2,level,hybrid,2,Logit,42
+Kazakhstan,2007,2012,0,0,0.0001921192107183347,Q2,level,hybrid,2,Logit,42
+Kazakhstan,2008,2013,0,0,0.00015921943540995,Q2,level,hybrid,2,Logit,42
+Kazakhstan,2009,2014,0,0,0.00016384034330316208,Q2,level,hybrid,2,Logit,42
+Kazakhstan,2010,2015,0,0,9.482275630895853e-05,Q2,level,hybrid,2,Logit,42
+Latvia,2006,2011,1,1,0.9999998021198769,Q2,level,hybrid,2,Logit,42
+Latvia,2007,2012,1,1,0.9999991940044838,Q2,level,hybrid,2,Logit,42
+Latvia,2008,2013,1,1,0.9999999220003423,Q2,level,hybrid,2,Logit,42
+Latvia,2009,2014,1,1,0.9999999976845175,Q2,level,hybrid,2,Logit,42
+Latvia,2010,2015,1,1,0.9999999779845232,Q2,level,hybrid,2,Logit,42
+Lithuania,2006,2011,0,0,0.04618028367409417,Q2,level,hybrid,2,Logit,42
+Lithuania,2007,2012,0,0,0.028447880726298204,Q2,level,hybrid,2,Logit,42
+Lithuania,2008,2013,0,0,0.0629358227743905,Q2,level,hybrid,2,Logit,42
+Lithuania,2009,2014,0,0,0.039733756910845824,Q2,level,hybrid,2,Logit,42
+Lithuania,2010,2015,0,1,0.7081774502268499,Q2,level,hybrid,2,Logit,42
+Luxembourg,2006,2011,0,0,0.010499968187746142,Q2,level,hybrid,2,Logit,42
+Luxembourg,2007,2012,0,0,0.029364830416677833,Q2,level,hybrid,2,Logit,42
+Luxembourg,2008,2013,0,0,0.0391159341764817,Q2,level,hybrid,2,Logit,42
+Luxembourg,2009,2014,0,0,0.02701597462010178,Q2,level,hybrid,2,Logit,42
+Luxembourg,2010,2015,0,0,0.013221951857064889,Q2,level,hybrid,2,Logit,42
+Malaysia,2006,2011,0,0,6.463704960539219e-05,Q2,level,hybrid,2,Logit,42
+Malaysia,2007,2012,0,0,3.381818633104864e-05,Q2,level,hybrid,2,Logit,42
+Malaysia,2008,2013,0,0,6.765376248570077e-05,Q2,level,hybrid,2,Logit,42
+Malaysia,2009,2014,0,0,5.9130926449297423e-05,Q2,level,hybrid,2,Logit,42
+Malaysia,2010,2015,0,0,2.6586257037772115e-05,Q2,level,hybrid,2,Logit,42
+Mexico,2006,2011,0,0,0.28384430791364135,Q2,level,hybrid,2,Logit,42
+Mexico,2007,2012,0,0,0.16886451973432656,Q2,level,hybrid,2,Logit,42
+Mexico,2008,2013,0,0,0.4266269944581751,Q2,level,hybrid,2,Logit,42
+Mexico,2009,2014,0,0,0.12596358249699605,Q2,level,hybrid,2,Logit,42
+Mexico,2010,2015,0,0,0.18016983257604635,Q2,level,hybrid,2,Logit,42
+Morocco,2006,2011,0,0,0.0073659361479136015,Q2,level,hybrid,2,Logit,42
+Morocco,2007,2012,0,0,0.006214938031069895,Q2,level,hybrid,2,Logit,42
+Morocco,2008,2013,0,0,0.0055259073711921465,Q2,level,hybrid,2,Logit,42
+Morocco,2009,2014,0,0,0.0828286423007807,Q2,level,hybrid,2,Logit,42
+Morocco,2010,2015,0,0,0.20639729557312403,Q2,level,hybrid,2,Logit,42
+Netherlands,2006,2011,0,0,0.014828820610092958,Q2,level,hybrid,2,Logit,42
+Netherlands,2007,2012,0,0,0.016158987780924165,Q2,level,hybrid,2,Logit,42
+Netherlands,2008,2013,0,0,0.025169720763118086,Q2,level,hybrid,2,Logit,42
+Netherlands,2009,2014,0,0,0.032927265445778765,Q2,level,hybrid,2,Logit,42
+Netherlands,2010,2015,0,0,0.013253286123964111,Q2,level,hybrid,2,Logit,42
+New Zealand,2006,2011,1,1,0.9999999999999998,Q2,level,hybrid,2,Logit,42
+New Zealand,2007,2012,1,1,0.9999999999999998,Q2,level,hybrid,2,Logit,42
+New Zealand,2008,2013,1,1,0.9999999999999996,Q2,level,hybrid,2,Logit,42
+New Zealand,2009,2014,1,1,1.0,Q2,level,hybrid,2,Logit,42
+New Zealand,2010,2015,1,1,1.0,Q2,level,hybrid,2,Logit,42
+North Macedonia,2006,2011,1,1,0.9999497781598197,Q2,level,hybrid,2,Logit,42
+North Macedonia,2007,2012,1,1,0.9783632102282255,Q2,level,hybrid,2,Logit,42
+North Macedonia,2008,2013,1,1,0.8791795448445094,Q2,level,hybrid,2,Logit,42
+North Macedonia,2009,2014,1,1,0.9972861367943274,Q2,level,hybrid,2,Logit,42
+North Macedonia,2010,2015,1,1,0.999999270017683,Q2,level,hybrid,2,Logit,42
+Norway,2006,2011,1,1,1.0,Q2,level,hybrid,2,Logit,42
+Norway,2007,2012,1,1,1.0,Q2,level,hybrid,2,Logit,42
+Norway,2008,2013,1,1,1.0,Q2,level,hybrid,2,Logit,42
+Norway,2009,2014,1,1,1.0,Q2,level,hybrid,2,Logit,42
+Norway,2010,2015,1,1,1.0,Q2,level,hybrid,2,Logit,42
+Pakistan,2006,2011,1,1,0.9993206566318412,Q2,level,hybrid,2,Logit,42
+Pakistan,2007,2012,0,1,0.9984716135921682,Q2,level,hybrid,2,Logit,42
+Pakistan,2008,2013,1,1,0.9898483473734238,Q2,level,hybrid,2,Logit,42
+Pakistan,2009,2014,1,1,0.9932384666689531,Q2,level,hybrid,2,Logit,42
+Pakistan,2010,2015,1,1,0.989835754390489,Q2,level,hybrid,2,Logit,42
+Peru,2006,2011,1,1,0.9999999999999989,Q2,level,hybrid,2,Logit,42
+Peru,2007,2012,1,1,0.9999999999999754,Q2,level,hybrid,2,Logit,42
+Peru,2008,2013,1,1,0.9999999999992522,Q2,level,hybrid,2,Logit,42
+Peru,2009,2014,1,1,0.9999999999993909,Q2,level,hybrid,2,Logit,42
+Peru,2010,2015,1,1,0.9999999999715721,Q2,level,hybrid,2,Logit,42
+Philippines,2006,2011,1,1,0.9999997591065358,Q2,level,hybrid,2,Logit,42
+Philippines,2007,2012,1,1,0.9999971276028166,Q2,level,hybrid,2,Logit,42
+Philippines,2008,2013,1,1,0.9999989251770312,Q2,level,hybrid,2,Logit,42
+Philippines,2009,2014,1,1,0.9999979823206119,Q2,level,hybrid,2,Logit,42
+Philippines,2010,2015,1,1,0.9999673915125156,Q2,level,hybrid,2,Logit,42
+Poland,2006,2011,0,0,0.007631328804564478,Q2,level,hybrid,2,Logit,42
+Poland,2007,2012,0,0,0.008875161789761655,Q2,level,hybrid,2,Logit,42
+Poland,2008,2013,0,0,0.018446856177281448,Q2,level,hybrid,2,Logit,42
+Poland,2009,2014,0,0,0.0415860292220143,Q2,level,hybrid,2,Logit,42
+Poland,2010,2015,0,0,0.038533008303485015,Q2,level,hybrid,2,Logit,42
+Portugal,2006,2011,1,1,0.999988928869431,Q2,level,hybrid,2,Logit,42
+Portugal,2007,2012,1,1,0.9999966393778992,Q2,level,hybrid,2,Logit,42
+Portugal,2008,2013,1,1,0.9999925799142423,Q2,level,hybrid,2,Logit,42
+Portugal,2009,2014,1,1,0.9999997473585517,Q2,level,hybrid,2,Logit,42
+Portugal,2010,2015,1,1,0.9999999999671962,Q2,level,hybrid,2,Logit,42
+Romania,2006,2011,1,1,0.9984996835984135,Q2,level,hybrid,2,Logit,42
+Romania,2007,2012,1,1,0.9950733335943313,Q2,level,hybrid,2,Logit,42
+Romania,2008,2013,1,1,0.9978323707298061,Q2,level,hybrid,2,Logit,42
+Romania,2009,2014,1,1,0.9984418638359247,Q2,level,hybrid,2,Logit,42
+Romania,2010,2015,1,1,0.9998839792129028,Q2,level,hybrid,2,Logit,42
+Russia,2006,2011,0,1,0.7828097050437193,Q2,level,hybrid,2,Logit,42
+Russia,2007,2012,0,1,0.7430943077180717,Q2,level,hybrid,2,Logit,42
+Russia,2008,2013,0,1,0.6577465011491446,Q2,level,hybrid,2,Logit,42
+Russia,2009,2014,0,1,0.7269155874757361,Q2,level,hybrid,2,Logit,42
+Russia,2010,2015,0,0,0.48961127567191937,Q2,level,hybrid,2,Logit,42
+Slovakia,2006,2011,1,1,0.8833564576620228,Q2,level,hybrid,2,Logit,42
+Slovakia,2007,2012,1,1,0.9381470876179623,Q2,level,hybrid,2,Logit,42
+Slovakia,2008,2013,1,1,0.862826631099494,Q2,level,hybrid,2,Logit,42
+Slovakia,2009,2014,1,1,0.9560894973040112,Q2,level,hybrid,2,Logit,42
+Slovakia,2010,2015,1,1,0.9681719431886018,Q2,level,hybrid,2,Logit,42
+Slovenia,2006,2011,1,1,0.9998076103167904,Q2,level,hybrid,2,Logit,42
+Slovenia,2007,2012,1,1,0.9991869960950417,Q2,level,hybrid,2,Logit,42
+Slovenia,2008,2013,1,1,0.9998801010325872,Q2,level,hybrid,2,Logit,42
+Slovenia,2009,2014,1,1,0.999995582859773,Q2,level,hybrid,2,Logit,42
+Slovenia,2010,2015,1,1,0.999993420197931,Q2,level,hybrid,2,Logit,42
+South Africa,2006,2011,0,0,0.0015175070230565254,Q2,level,hybrid,2,Logit,42
+South Africa,2007,2012,0,0,0.0015653496095980666,Q2,level,hybrid,2,Logit,42
+South Africa,2008,2013,0,0,0.0011805999894998966,Q2,level,hybrid,2,Logit,42
+South Africa,2009,2014,0,0,0.0008770177011418279,Q2,level,hybrid,2,Logit,42
+South Africa,2010,2015,0,0,0.0004209643744849633,Q2,level,hybrid,2,Logit,42
+South Korea,2006,2011,0,0,0.004615233837252574,Q2,level,hybrid,2,Logit,42
+South Korea,2007,2012,0,0,0.0033917792733919806,Q2,level,hybrid,2,Logit,42
+South Korea,2008,2013,0,0,0.003817419749242807,Q2,level,hybrid,2,Logit,42
+South Korea,2009,2014,0,0,0.003002153943380564,Q2,level,hybrid,2,Logit,42
+South Korea,2010,2015,0,0,0.0017149457836315996,Q2,level,hybrid,2,Logit,42
+Spain,2006,2011,1,1,0.9642979332566568,Q2,level,hybrid,2,Logit,42
+Spain,2007,2012,1,1,0.9811063904155252,Q2,level,hybrid,2,Logit,42
+Spain,2008,2013,1,1,0.9935416870752367,Q2,level,hybrid,2,Logit,42
+Spain,2009,2014,1,1,0.9996103953472099,Q2,level,hybrid,2,Logit,42
+Spain,2010,2015,1,1,0.9999939837611965,Q2,level,hybrid,2,Logit,42
+Sweden,2006,2011,1,1,0.9999999999999989,Q2,level,hybrid,2,Logit,42
+Sweden,2007,2012,1,1,0.9999999999999996,Q2,level,hybrid,2,Logit,42
+Sweden,2008,2013,1,1,1.0,Q2,level,hybrid,2,Logit,42
+Sweden,2009,2014,1,1,1.0,Q2,level,hybrid,2,Logit,42
+Sweden,2010,2015,1,1,1.0,Q2,level,hybrid,2,Logit,42
+Switzerland,2006,2011,1,1,0.9999999999899558,Q2,level,hybrid,2,Logit,42
+Switzerland,2007,2012,1,1,0.999999999999633,Q2,level,hybrid,2,Logit,42
+Switzerland,2008,2013,1,1,0.9999999999998184,Q2,level,hybrid,2,Logit,42
+Switzerland,2009,2014,1,1,0.9999999999995646,Q2,level,hybrid,2,Logit,42
+Switzerland,2010,2015,1,1,0.9999999999997111,Q2,level,hybrid,2,Logit,42
+Taiwan,2006,2011,0,0,0.007757026536464104,Q2,level,hybrid,2,Logit,42
+Taiwan,2007,2012,0,0,0.006344353084119433,Q2,level,hybrid,2,Logit,42
+Taiwan,2008,2013,0,0,0.007459341888401797,Q2,level,hybrid,2,Logit,42
+Taiwan,2009,2014,0,0,0.005252919606487879,Q2,level,hybrid,2,Logit,42
+Taiwan,2010,2015,0,0,0.0029831527551091998,Q2,level,hybrid,2,Logit,42
+Thailand,2006,2011,0,0,0.04702082248334127,Q2,level,hybrid,2,Logit,42
+Thailand,2007,2012,0,0,0.03594249496039618,Q2,level,hybrid,2,Logit,42
+Thailand,2008,2013,0,0,0.046259534126128835,Q2,level,hybrid,2,Logit,42
+Thailand,2009,2014,0,0,0.03516035679216599,Q2,level,hybrid,2,Logit,42
+Thailand,2010,2015,0,0,0.017705917878459338,Q2,level,hybrid,2,Logit,42
+Trinidad and Tobago,2010,2015,0,0,2.3548341736578497e-05,Q2,level,hybrid,2,Logit,42
+Turkey,2006,2011,1,1,0.9991696834418531,Q2,level,hybrid,2,Logit,42
+Turkey,2007,2012,1,1,0.9831641959913268,Q2,level,hybrid,2,Logit,42
+Turkey,2008,2013,1,1,0.9665314538249001,Q2,level,hybrid,2,Logit,42
+Turkey,2009,2014,1,1,0.9756905781473075,Q2,level,hybrid,2,Logit,42
+Turkey,2010,2015,1,1,0.9989739597203527,Q2,level,hybrid,2,Logit,42
+Ukraine,2006,2011,0,0,0.04547658354375158,Q2,level,hybrid,2,Logit,42
+Ukraine,2007,2012,0,0,0.021782656589911107,Q2,level,hybrid,2,Logit,42
+Ukraine,2008,2013,0,0,0.03213256402994966,Q2,level,hybrid,2,Logit,42
+Ukraine,2009,2014,0,0,0.03882718980273179,Q2,level,hybrid,2,Logit,42
+Ukraine,2010,2015,0,0,0.02345273093282353,Q2,level,hybrid,2,Logit,42
+United Kingdom,2006,2011,0,0,0.02028361366916699,Q2,level,hybrid,2,Logit,42
+United Kingdom,2007,2012,0,0,0.01806067432892535,Q2,level,hybrid,2,Logit,42
+United Kingdom,2008,2013,0,0,0.030597875830666102,Q2,level,hybrid,2,Logit,42
+United Kingdom,2009,2014,0,0,0.062304236246310055,Q2,level,hybrid,2,Logit,42
+United Kingdom,2010,2015,1,0,0.04019736471707646,Q2,level,hybrid,2,Logit,42
+United States,2006,2011,1,0,0.4335798741212935,Q2,level,hybrid,2,Logit,42
+United States,2007,2012,1,0,0.28398092855075463,Q2,level,hybrid,2,Logit,42
+United States,2008,2013,0,0,0.47356972769343164,Q2,level,hybrid,2,Logit,42
+United States,2009,2014,0,1,0.6167866039543438,Q2,level,hybrid,2,Logit,42
+United States,2010,2015,0,1,0.5437495425607468,Q2,level,hybrid,2,Logit,42
+Uzbekistan,2006,2011,0,0,0.08495759459529875,Q2,level,hybrid,2,Logit,42
+Uzbekistan,2007,2012,0,0,0.04682624799729853,Q2,level,hybrid,2,Logit,42
+Uzbekistan,2008,2013,0,0,0.028978224467416065,Q2,level,hybrid,2,Logit,42
+Uzbekistan,2009,2014,0,0,0.05041756025112997,Q2,level,hybrid,2,Logit,42
+Uzbekistan,2010,2015,0,0,0.08713545254874411,Q2,level,hybrid,2,Logit,42
+Venezuela,2006,2011,1,1,0.9999999999095421,Q2,level,hybrid,2,Logit,42
+Venezuela,2007,2012,1,1,0.9999999996811595,Q2,level,hybrid,2,Logit,42
+Venezuela,2008,2013,1,1,0.9999999999346287,Q2,level,hybrid,2,Logit,42
+Venezuela,2009,2014,1,1,0.9999999998823121,Q2,level,hybrid,2,Logit,42
+Venezuela,2010,2015,1,1,0.9999999988229702,Q2,level,hybrid,2,Logit,42
+Vietnam,2006,2011,1,1,0.9982107404736336,Q2,level,hybrid,2,Logit,42
+Vietnam,2007,2012,1,1,0.99895916698389,Q2,level,hybrid,2,Logit,42
+Vietnam,2008,2013,1,1,0.9966792533821455,Q2,level,hybrid,2,Logit,42
+Vietnam,2009,2014,1,1,0.9994593670670141,Q2,level,hybrid,2,Logit,42
+Vietnam,2010,2015,1,1,0.9999608571851608,Q2,level,hybrid,2,Logit,42

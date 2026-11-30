@@ -1,0 +1,341 @@
+country,year,actual,predicted,lag1,Q,variant,featset,fold,model,seed
+Algeria,2011,0.235,0.17777148,0.115,Q1,level,hybrid,3,XGB,45
+Algeria,2012,0.225,0.19039515,0.235,Q1,level,hybrid,3,XGB,45
+Algeria,2013,0.065,0.0,0.225,Q1,level,hybrid,3,XGB,45
+Algeria,2014,0.118,0.398817,0.065,Q1,level,hybrid,3,XGB,45
+Algeria,2015,0.097,0.14876838,0.118,Q1,level,hybrid,3,XGB,45
+Argentina,2011,10.914,11.133202,11.65,Q1,level,hybrid,3,XGB,45
+Argentina,2012,10.177,9.522556,10.914,Q1,level,hybrid,3,XGB,45
+Argentina,2013,10.94,11.080558,10.177,Q1,level,hybrid,3,XGB,45
+Argentina,2014,11.039,10.410701,10.94,Q1,level,hybrid,3,XGB,45
+Argentina,2015,10.893,10.261459,11.039,Q1,level,hybrid,3,XGB,45
+Australia,2011,5.688,4.4698143,4.313,Q1,level,hybrid,3,XGB,45
+Australia,2012,5.688,6.480612,5.688,Q1,level,hybrid,3,XGB,45
+Australia,2013,6.512,6.3926826,5.688,Q1,level,hybrid,3,XGB,45
+Australia,2014,5.967,6.453179,6.512,Q1,level,hybrid,3,XGB,45
+Australia,2015,6.282,6.7567415,5.967,Q1,level,hybrid,3,XGB,45
+Austria,2011,30.51,30.247784,31.599,Q1,level,hybrid,3,XGB,45
+Austria,2012,35.895,35.245556,30.51,Q1,level,hybrid,3,XGB,45
+Austria,2013,35.275,35.105427,35.895,Q1,level,hybrid,3,XGB,45
+Austria,2014,36.643,37.182323,35.275,Q1,level,hybrid,3,XGB,45
+Austria,2015,35.003,33.733795,36.643,Q1,level,hybrid,3,XGB,45
+Azerbaijan,2011,5.035,6.9381156,7.42,Q1,level,hybrid,3,XGB,45
+Azerbaijan,2012,3.303,4.30908,5.035,Q1,level,hybrid,3,XGB,45
+Azerbaijan,2013,2.765,3.0896902,3.303,Q1,level,hybrid,3,XGB,45
+Azerbaijan,2014,2.424,3.6974256,2.765,Q1,level,hybrid,3,XGB,45
+Azerbaijan,2015,2.747,2.7066405,2.424,Q1,level,hybrid,3,XGB,45
+Bangladesh,2011,0.952,1.8457985,0.864,Q1,level,hybrid,3,XGB,45
+Bangladesh,2012,0.813,2.2715285,0.952,Q1,level,hybrid,3,XGB,45
+Bangladesh,2013,0.768,0.42060447,0.813,Q1,level,hybrid,3,XGB,45
+Bangladesh,2014,0.63,0.15371613,0.768,Q1,level,hybrid,3,XGB,45
+Bangladesh,2015,0.773,0.0,0.63,Q1,level,hybrid,3,XGB,45
+Belarus,2011,0.249,0.0,0.257,Q1,level,hybrid,3,XGB,45
+Belarus,2012,0.263,0.021217354,0.249,Q1,level,hybrid,3,XGB,45
+Belarus,2013,0.315,0.6041528,0.263,Q1,level,hybrid,3,XGB,45
+Belarus,2014,0.304,0.6124723,0.315,Q1,level,hybrid,3,XGB,45
+Belarus,2015,0.357,0.5569397,0.304,Q1,level,hybrid,3,XGB,45
+Belgium,2011,4.078,2.6876762,3.191,Q1,level,hybrid,3,XGB,45
+Belgium,2012,5.148,4.348428,4.078,Q1,level,hybrid,3,XGB,45
+Belgium,2013,5.46,4.3600698,5.148,Q1,level,hybrid,3,XGB,45
+Belgium,2014,6.152,4.987631,5.46,Q1,level,hybrid,3,XGB,45
+Belgium,2015,6.798,5.471464,6.152,Q1,level,hybrid,3,XGB,45
+Brazil,2011,43.935,43.619907,43.858,Q1,level,hybrid,3,XGB,45
+Brazil,2012,41.7,41.723373,43.935,Q1,level,hybrid,3,XGB,45
+Brazil,2013,39.927,40.154408,41.7,Q1,level,hybrid,3,XGB,45
+Brazil,2014,38.843,36.179966,39.927,Q1,level,hybrid,3,XGB,45
+Brazil,2015,40.034,39.425682,38.843,Q1,level,hybrid,3,XGB,45
+Bulgaria,2011,4.928,5.4930377,7.689,Q1,level,hybrid,3,XGB,45
+Bulgaria,2012,7.307,6.3074484,4.928,Q1,level,hybrid,3,XGB,45
+Bulgaria,2013,10.177,8.160162,7.307,Q1,level,hybrid,3,XGB,45
+Bulgaria,2014,10.105,10.7842655,10.177,Q1,level,hybrid,3,XGB,45
+Bulgaria,2015,11.299,10.88843,10.105,Q1,level,hybrid,3,XGB,45
+Canada,2011,28.648,28.569422,27.808,Q1,level,hybrid,3,XGB,45
+Canada,2012,29.004,29.143175,28.648,Q1,level,hybrid,3,XGB,45
+Canada,2013,28.981,28.471104,29.004,Q1,level,hybrid,3,XGB,45
+Canada,2014,28.198,28.045284,28.981,Q1,level,hybrid,3,XGB,45
+Canada,2015,28.815,28.681976,28.198,Q1,level,hybrid,3,XGB,45
+Chile,2011,18.481,19.357244,19.836,Q1,level,hybrid,3,XGB,45
+Chile,2012,18.747,19.549873,18.481,Q1,level,hybrid,3,XGB,45
+Chile,2013,18.797,19.871887,18.747,Q1,level,hybrid,3,XGB,45
+Chile,2014,20.392,21.15918,18.797,Q1,level,hybrid,3,XGB,45
+Chile,2015,21.905,21.927713,20.392,Q1,level,hybrid,3,XGB,45
+China,2011,7.084,6.1714015,7.616,Q1,level,hybrid,3,XGB,45
+China,2012,8.522,7.6644397,7.084,Q1,level,hybrid,3,XGB,45
+China,2013,8.958,8.591237,8.522,Q1,level,hybrid,3,XGB,45
+China,2014,10.229,9.436814,8.958,Q1,level,hybrid,3,XGB,45
+China,2015,10.833,10.2235155,10.229,Q1,level,hybrid,3,XGB,45
+Colombia,2011,32.644,31.672688,28.606,Q1,level,hybrid,3,XGB,45
+Colombia,2012,30.217,29.539196,32.644,Q1,level,hybrid,3,XGB,45
+Colombia,2013,27.414,27.892542,30.217,Q1,level,hybrid,3,XGB,45
+Colombia,2014,26.403,26.074223,27.414,Q1,level,hybrid,3,XGB,45
+Colombia,2015,27.785,27.715225,26.403,Q1,level,hybrid,3,XGB,45
+Croatia,2011,15.51,23.939682,23.851,Q1,level,hybrid,3,XGB,45
+Croatia,2012,16.895,17.531681,15.51,Q1,level,hybrid,3,XGB,45
+Croatia,2013,26.756,23.66572,16.895,Q1,level,hybrid,3,XGB,45
+Croatia,2014,28.476,29.072556,26.756,Q1,level,hybrid,3,XGB,45
+Croatia,2015,22.672,24.998003,28.476,Q1,level,hybrid,3,XGB,45
+Czechia,2011,4.91,4.4547977,3.894,Q1,level,hybrid,3,XGB,45
+Czechia,2012,5.372,5.6151466,4.91,Q1,level,hybrid,3,XGB,45
+Czechia,2013,6.218,5.65549,5.372,Q1,level,hybrid,3,XGB,45
+Czechia,2014,6.416,7.0512304,6.218,Q1,level,hybrid,3,XGB,45
+Czechia,2015,6.633,5.909423,6.416,Q1,level,hybrid,3,XGB,45
+Denmark,2011,19.854,18.88453,16.117,Q1,level,hybrid,3,XGB,45
+Denmark,2012,22.672,22.048191,19.854,Q1,level,hybrid,3,XGB,45
+Denmark,2013,23.113,21.719458,22.672,Q1,level,hybrid,3,XGB,45
+Denmark,2014,26.705,23.229576,23.113,Q1,level,hybrid,3,XGB,45
+Denmark,2015,28.598,28.620163,26.705,Q1,level,hybrid,3,XGB,45
+Ecuador,2011,19.213,19.61098,15.956,Q1,level,hybrid,3,XGB,45
+Ecuador,2012,19.858,19.702606,19.213,Q1,level,hybrid,3,XGB,45
+Ecuador,2013,17.395,17.854336,19.858,Q1,level,hybrid,3,XGB,45
+Ecuador,2014,17.305,16.805508,17.395,Q1,level,hybrid,3,XGB,45
+Ecuador,2015,19.69,18.71671,17.305,Q1,level,hybrid,3,XGB,45
+Egypt,2011,4.332,4.8419967,4.462,Q1,level,hybrid,3,XGB,45
+Egypt,2012,4.18,3.9448996,4.332,Q1,level,hybrid,3,XGB,45
+Egypt,2013,4.177,3.8755147,4.18,Q1,level,hybrid,3,XGB,45
+Egypt,2014,4.182,3.8579361,4.177,Q1,level,hybrid,3,XGB,45
+Egypt,2015,4.329,4.1906295,4.182,Q1,level,hybrid,3,XGB,45
+Estonia,2011,5.003,5.2496495,4.513,Q1,level,hybrid,3,XGB,45
+Estonia,2012,6.187,6.284148,5.003,Q1,level,hybrid,3,XGB,45
+Estonia,2013,4.876,6.227251,6.187,Q1,level,hybrid,3,XGB,45
+Estonia,2014,5.823,5.994892,4.876,Q1,level,hybrid,3,XGB,45
+Estonia,2015,6.9,7.448509,5.823,Q1,level,hybrid,3,XGB,45
+Finland,2011,21.067,21.165632,19.707,Q1,level,hybrid,3,XGB,45
+Finland,2012,25.105,24.566826,21.067,Q1,level,hybrid,3,XGB,45
+Finland,2013,22.766,23.131493,25.105,Q1,level,hybrid,3,XGB,45
+Finland,2014,24.83,23.608091,22.766,Q1,level,hybrid,3,XGB,45
+Finland,2015,28.262,29.61183,24.83,Q1,level,hybrid,3,XGB,45
+France,2011,7.218,9.813706,8.22,Q1,level,hybrid,3,XGB,45
+France,2012,9.078,7.515894,7.218,Q1,level,hybrid,3,XGB,45
+France,2013,10.291,9.908208,9.078,Q1,level,hybrid,3,XGB,45
+France,2014,10.269,11.930432,10.291,Q1,level,hybrid,3,XGB,45
+France,2015,9.986,10.072931,10.269,Q1,level,hybrid,3,XGB,45
+Germany,2011,10.567,9.664895,8.792,Q1,level,hybrid,3,XGB,45
+Germany,2012,11.9,10.861716,10.567,Q1,level,hybrid,3,XGB,45
+Germany,2013,12.063,12.113615,11.9,Q1,level,hybrid,3,XGB,45
+Germany,2014,13.335,13.143252,12.063,Q1,level,hybrid,3,XGB,45
+Germany,2015,14.878,13.924881,13.335,Q1,level,hybrid,3,XGB,45
+Greece,2011,6.399,8.730752,8.132,Q1,level,hybrid,3,XGB,45
+Greece,2012,8.402,8.634987,6.399,Q1,level,hybrid,3,XGB,45
+Greece,2013,12.436,11.646833,8.402,Q1,level,hybrid,3,XGB,45
+Greece,2014,11.32,12.724656,12.436,Q1,level,hybrid,3,XGB,45
+Greece,2015,13.46,11.935574,11.32,Q1,level,hybrid,3,XGB,45
+Hong Kong,2011,0.138,0.23171523,0.054,Q1,level,hybrid,3,XGB,45
+Hong Kong,2012,0.062,0.48502907,0.138,Q1,level,hybrid,3,XGB,45
+Hong Kong,2013,0.086,0.25945967,0.062,Q1,level,hybrid,3,XGB,45
+Hong Kong,2014,0.073,0.34176588,0.086,Q1,level,hybrid,3,XGB,45
+Hong Kong,2015,0.085,0.0,0.073,Q1,level,hybrid,3,XGB,45
+Hungary,2011,3.755,4.7682443,4.081,Q1,level,hybrid,3,XGB,45
+Hungary,2012,3.899,4.7037907,3.755,Q1,level,hybrid,3,XGB,45
+Hungary,2013,4.214,5.365625,3.899,Q1,level,hybrid,3,XGB,45
+Hungary,2014,4.927,5.096369,4.214,Q1,level,hybrid,3,XGB,45
+Hungary,2015,4.698,4.787348,4.927,Q1,level,hybrid,3,XGB,45
+India,2011,7.575,7.0962615,6.609,Q1,level,hybrid,3,XGB,45
+India,2012,6.83,5.6025586,7.575,Q1,level,hybrid,3,XGB,45
+India,2013,7.454,7.019507,6.83,Q1,level,hybrid,3,XGB,45
+India,2014,7.481,6.632251,7.454,Q1,level,hybrid,3,XGB,45
+India,2015,7.282,6.5635242,7.481,Q1,level,hybrid,3,XGB,45
+Indonesia,2011,3.479,4.2143483,4.403,Q1,level,hybrid,3,XGB,45
+Indonesia,2012,3.576,3.0111454,3.479,Q1,level,hybrid,3,XGB,45
+Indonesia,2013,4.456,4.0329704,3.576,Q1,level,hybrid,3,XGB,45
+Indonesia,2014,4.606,5.3178215,4.456,Q1,level,hybrid,3,XGB,45
+Indonesia,2015,3.919,5.0174356,4.606,Q1,level,hybrid,3,XGB,45
+Iran,2011,1.191,1.2441233,1.196,Q1,level,hybrid,3,XGB,45
+Iran,2012,1.373,0.52971464,1.191,Q1,level,hybrid,3,XGB,45
+Iran,2013,1.53,1.0188402,1.373,Q1,level,hybrid,3,XGB,45
+Iran,2014,1.45,2.4779177,1.53,Q1,level,hybrid,3,XGB,45
+Iran,2015,1.316,1.6437582,1.45,Q1,level,hybrid,3,XGB,45
+Ireland,2011,9.5,8.707857,6.468,Q1,level,hybrid,3,XGB,45
+Ireland,2012,9.308,10.682652,9.5,Q1,level,hybrid,3,XGB,45
+Ireland,2013,10.138,11.452166,9.308,Q1,level,hybrid,3,XGB,45
+Ireland,2014,11.478,11.618086,10.138,Q1,level,hybrid,3,XGB,45
+Ireland,2015,13.121,14.204274,11.478,Q1,level,hybrid,3,XGB,45
+Israel,2011,0.368,0.3812466,0.23,Q1,level,hybrid,3,XGB,45
+Israel,2012,0.526,1.0655758,0.368,Q1,level,hybrid,3,XGB,45
+Israel,2013,0.614,0.5425269,0.526,Q1,level,hybrid,3,XGB,45
+Israel,2014,1.052,1.2690988,0.614,Q1,level,hybrid,3,XGB,45
+Israel,2015,1.35,1.570602,1.052,Q1,level,hybrid,3,XGB,45
+Italy,2011,12.443,12.904577,11.431,Q1,level,hybrid,3,XGB,45
+Italy,2012,14.166,13.007944,12.443,Q1,level,hybrid,3,XGB,45
+Italy,2013,17.611,15.364858,14.166,Q1,level,hybrid,3,XGB,45
+Italy,2014,19.74,17.61076,17.611,Q1,level,hybrid,3,XGB,45
+Italy,2015,17.51,17.508253,19.74,Q1,level,hybrid,3,XGB,45
+Japan,2011,5.777,4.5867133,5.724,Q1,level,hybrid,3,XGB,45
+Japan,2012,5.693,0.54275495,5.777,Q1,level,hybrid,3,XGB,45
+Japan,2013,6.179,7.3000813,5.693,Q1,level,hybrid,3,XGB,45
+Japan,2014,6.999,4.192448,6.179,Q1,level,hybrid,3,XGB,45
+Japan,2015,8.143,8.524458,6.999,Q1,level,hybrid,3,XGB,45
+Kazakhstan,2011,3.119,3.8770115,3.624,Q1,level,hybrid,3,XGB,45
+Kazakhstan,2012,2.857,3.1498115,3.119,Q1,level,hybrid,3,XGB,45
+Kazakhstan,2013,2.863,3.143989,2.857,Q1,level,hybrid,3,XGB,45
+Kazakhstan,2014,2.9,2.754772,2.863,Q1,level,hybrid,3,XGB,45
+Kazakhstan,2015,3.962,4.4969797,2.9,Q1,level,hybrid,3,XGB,45
+Latvia,2011,19.912,22.589031,20.997,Q1,level,hybrid,3,XGB,45
+Latvia,2012,25.26,24.207859,19.912,Q1,level,hybrid,3,XGB,45
+Latvia,2013,22.861,24.872099,25.26,Q1,level,hybrid,3,XGB,45
+Latvia,2014,19.858,20.371838,22.861,Q1,level,hybrid,3,XGB,45
+Latvia,2015,19.562,19.949617,19.858,Q1,level,hybrid,3,XGB,45
+Lithuania,2011,5.338,6.170117,4.735,Q1,level,hybrid,3,XGB,45
+Lithuania,2012,5.895,6.0272565,5.338,Q1,level,hybrid,3,XGB,45
+Lithuania,2013,7.896,8.635531,5.895,Q1,level,hybrid,3,XGB,45
+Lithuania,2014,8.228,10.471505,7.896,Q1,level,hybrid,3,XGB,45
+Lithuania,2015,8.653,10.36801,8.228,Q1,level,hybrid,3,XGB,45
+Luxembourg,2011,2.554,3.0146365,2.5,Q1,level,hybrid,3,XGB,45
+Luxembourg,2012,2.986,3.0471232,2.554,Q1,level,hybrid,3,XGB,45
+Luxembourg,2013,3.662,3.3906736,2.986,Q1,level,hybrid,3,XGB,45
+Luxembourg,2014,4.359,4.1215005,3.662,Q1,level,hybrid,3,XGB,45
+Luxembourg,2015,5.03,5.6795897,4.359,Q1,level,hybrid,3,XGB,45
+Malaysia,2011,2.888,2.6823564,2.33,Q1,level,hybrid,3,XGB,45
+Malaysia,2012,3.035,3.0876048,2.888,Q1,level,hybrid,3,XGB,45
+Malaysia,2013,3.52,3.1165793,3.035,Q1,level,hybrid,3,XGB,45
+Malaysia,2014,3.88,3.0666418,3.52,Q1,level,hybrid,3,XGB,45
+Malaysia,2015,4.051,3.7991931,3.88,Q1,level,hybrid,3,XGB,45
+Mexico,2011,5.663,6.3841434,6.029,Q1,level,hybrid,3,XGB,45
+Mexico,2012,5.237,6.358098,5.663,Q1,level,hybrid,3,XGB,45
+Mexico,2013,4.869,5.074355,5.237,Q1,level,hybrid,3,XGB,45
+Mexico,2014,6.484,6.034958,4.869,Q1,level,hybrid,3,XGB,45
+Mexico,2015,5.891,6.375313,6.484,Q1,level,hybrid,3,XGB,45
+Morocco,2011,3.635,5.537744,5.875,Q1,level,hybrid,3,XGB,45
+Morocco,2012,3.104,3.8515432,3.635,Q1,level,hybrid,3,XGB,45
+Morocco,2013,5.095,4.308485,3.104,Q1,level,hybrid,3,XGB,45
+Morocco,2014,4.446,5.5505686,5.095,Q1,level,hybrid,3,XGB,45
+Morocco,2015,5.377,5.9521527,4.446,Q1,level,hybrid,3,XGB,45
+Netherlands,2011,3.662,2.5781376,3.136,Q1,level,hybrid,3,XGB,45
+Netherlands,2012,3.789,4.127698,3.662,Q1,level,hybrid,3,XGB,45
+Netherlands,2013,3.741,4.241511,3.789,Q1,level,hybrid,3,XGB,45
+Netherlands,2014,3.787,3.9174597,3.741,Q1,level,hybrid,3,XGB,45
+Netherlands,2015,4.163,4.3004336,3.787,Q1,level,hybrid,3,XGB,45
+New Zealand,2011,39.608,39.136784,38.803,Q1,level,hybrid,3,XGB,45
+New Zealand,2012,36.964,36.140873,39.608,Q1,level,hybrid,3,XGB,45
+New Zealand,2013,36.982,36.123505,36.964,Q1,level,hybrid,3,XGB,45
+New Zealand,2014,37.563,36.288273,36.982,Q1,level,hybrid,3,XGB,45
+New Zealand,2015,38.142,39.32614,37.563,Q1,level,hybrid,3,XGB,45
+North Macedonia,2011,11.624,13.75435,19.775,Q1,level,hybrid,3,XGB,45
+North Macedonia,2012,9.058,11.914077,11.624,Q1,level,hybrid,3,XGB,45
+North Macedonia,2013,14.4,11.945139,9.058,Q1,level,hybrid,3,XGB,45
+North Macedonia,2014,12.526,13.520113,14.4,Q1,level,hybrid,3,XGB,45
+North Macedonia,2015,18.577,17.040316,12.526,Q1,level,hybrid,3,XGB,45
+Norway,2011,66.572,65.69129,65.738,Q1,level,hybrid,3,XGB,45
+Norway,2012,70.37,70.34053,66.572,Q1,level,hybrid,3,XGB,45
+Norway,2013,67.783,63.774666,70.37,Q1,level,hybrid,3,XGB,45
+Norway,2014,69.146,69.81536,67.783,Q1,level,hybrid,3,XGB,45
+Norway,2015,69.148,66.4116,69.146,Q1,level,hybrid,3,XGB,45
+Pakistan,2011,11.411,10.264551,11.175,Q1,level,hybrid,3,XGB,45
+Pakistan,2012,4.318,9.379631,11.411,Q1,level,hybrid,3,XGB,45
+Pakistan,2013,11.523,8.248969,4.318,Q1,level,hybrid,3,XGB,45
+Pakistan,2014,11.496,11.842608,11.523,Q1,level,hybrid,3,XGB,45
+Pakistan,2015,11.175,11.401868,11.496,Q1,level,hybrid,3,XGB,45
+Peru,2011,25.768,26.810125,26.665,Q1,level,hybrid,3,XGB,45
+Peru,2012,25.905,27.70737,25.768,Q1,level,hybrid,3,XGB,45
+Peru,2013,26.089,28.253582,25.905,Q1,level,hybrid,3,XGB,45
+Peru,2014,25.84,27.651522,26.089,Q1,level,hybrid,3,XGB,45
+Peru,2015,25.961,28.124205,25.84,Q1,level,hybrid,3,XGB,45
+Philippines,2011,16.142,15.093102,14.876,Q1,level,hybrid,3,XGB,45
+Philippines,2012,16.418,15.948208,16.142,Q1,level,hybrid,3,XGB,45
+Philippines,2013,14.806,14.744946,16.418,Q1,level,hybrid,3,XGB,45
+Philippines,2014,13.994,13.446402,14.806,Q1,level,hybrid,3,XGB,45
+Philippines,2015,13.525,12.914315,13.994,Q1,level,hybrid,3,XGB,45
+Poland,2011,4.043,3.3985589,3.454,Q1,level,hybrid,3,XGB,45
+Poland,2012,5.229,4.978734,4.043,Q1,level,hybrid,3,XGB,45
+Poland,2013,5.171,5.5933814,5.229,Q1,level,hybrid,3,XGB,45
+Poland,2014,6.056,5.7800975,5.171,Q1,level,hybrid,3,XGB,45
+Poland,2015,6.562,6.4808903,6.056,Q1,level,hybrid,3,XGB,45
+Portugal,2011,24.511,26.410624,27.393,Q1,level,hybrid,3,XGB,45
+Portugal,2012,21.702,24.566614,24.511,Q1,level,hybrid,3,XGB,45
+Portugal,2013,29.106,27.075878,21.702,Q1,level,hybrid,3,XGB,45
+Portugal,2014,30.293,30.081057,29.106,Q1,level,hybrid,3,XGB,45
+Portugal,2015,24.459,25.536886,30.293,Q1,level,hybrid,3,XGB,45
+Romania,2011,11.563,11.461596,14.469,Q1,level,hybrid,3,XGB,45
+Romania,2012,10.953,12.8502035,11.563,Q1,level,hybrid,3,XGB,45
+Romania,2013,15.374,12.798574,10.953,Q1,level,hybrid,3,XGB,45
+Romania,2014,18.303,17.219643,15.374,Q1,level,hybrid,3,XGB,45
+Romania,2015,18.997,19.929195,18.303,Q1,level,hybrid,3,XGB,45
+Russia,2011,5.585,5.961378,5.932,Q1,level,hybrid,3,XGB,45
+Russia,2012,5.531,6.0268526,5.585,Q1,level,hybrid,3,XGB,45
+Russia,2013,6.163,5.4438376,5.531,Q1,level,hybrid,3,XGB,45
+Russia,2014,5.857,6.1643143,6.163,Q1,level,hybrid,3,XGB,45
+Russia,2015,5.737,5.8035154,5.857,Q1,level,hybrid,3,XGB,45
+Slovakia,2011,7.831,8.929415,8.702,Q1,level,hybrid,3,XGB,45
+Slovakia,2012,8.703,10.10304,7.831,Q1,level,hybrid,3,XGB,45
+Slovakia,2013,9.726,9.632037,8.703,Q1,level,hybrid,3,XGB,45
+Slovakia,2014,10.568,12.359259,9.726,Q1,level,hybrid,3,XGB,45
+Slovakia,2015,10.29,10.361245,10.568,Q1,level,hybrid,3,XGB,45
+Slovenia,2011,13.345,14.899753,15.926,Q1,level,hybrid,3,XGB,45
+Slovenia,2012,15.392,13.898402,13.345,Q1,level,hybrid,3,XGB,45
+Slovenia,2013,18.214,16.491194,15.392,Q1,level,hybrid,3,XGB,45
+Slovenia,2014,22.34,23.861135,18.214,Q1,level,hybrid,3,XGB,45
+Slovenia,2015,16.312,19.795776,22.34,Q1,level,hybrid,3,XGB,45
+South Africa,2011,0.731,0.7951718,0.326,Q1,level,hybrid,3,XGB,45
+South Africa,2012,0.354,0.38789928,0.731,Q1,level,hybrid,3,XGB,45
+South Africa,2013,0.409,0.48481095,0.354,Q1,level,hybrid,3,XGB,45
+South Africa,2014,0.849,0.9667298,0.409,Q1,level,hybrid,3,XGB,45
+South Africa,2015,1.356,1.1555259,0.849,Q1,level,hybrid,3,XGB,45
+South Korea,2011,0.745,0.8812592,0.662,Q1,level,hybrid,3,XGB,45
+South Korea,2012,0.771,1.010574,0.745,Q1,level,hybrid,3,XGB,45
+South Korea,2013,1.001,0.75624514,0.771,Q1,level,hybrid,3,XGB,45
+South Korea,2014,1.187,1.364195,1.001,Q1,level,hybrid,3,XGB,45
+South Korea,2015,1.351,1.2170289,1.187,Q1,level,hybrid,3,XGB,45
+Spain,2011,15.473,14.5846405,16.743,Q1,level,hybrid,3,XGB,45
+Spain,2012,15.89,14.501727,15.473,Q1,level,hybrid,3,XGB,45
+Spain,2013,19.901,16.649996,15.89,Q1,level,hybrid,3,XGB,45
+Spain,2014,20.089,19.18954,19.901,Q1,level,hybrid,3,XGB,45
+Spain,2015,17.508,17.245552,20.089,Q1,level,hybrid,3,XGB,45
+Sweden,2011,39.87,41.93167,38.56,Q1,level,hybrid,3,XGB,45
+Sweden,2012,43.306,43.71378,39.87,Q1,level,hybrid,3,XGB,45
+Sweden,2013,38.955,41.765686,43.306,Q1,level,hybrid,3,XGB,45
+Sweden,2014,40.649,39.945427,38.955,Q1,level,hybrid,3,XGB,45
+Sweden,2015,46.612,41.52352,40.649,Q1,level,hybrid,3,XGB,45
+Switzerland,2011,28.473,29.863081,29.909,Q1,level,hybrid,3,XGB,45
+Switzerland,2012,31.886,29.798302,28.473,Q1,level,hybrid,3,XGB,45
+Switzerland,2013,31.022,28.58354,31.886,Q1,level,hybrid,3,XGB,45
+Switzerland,2014,32.349,31.188461,31.022,Q1,level,hybrid,3,XGB,45
+Switzerland,2015,33.335,29.189535,32.349,Q1,level,hybrid,3,XGB,45
+Taiwan,2011,1.669,1.6776856,1.593,Q1,level,hybrid,3,XGB,45
+Taiwan,2012,2.054,1.9885259,1.669,Q1,level,hybrid,3,XGB,45
+Taiwan,2013,2.045,2.208463,2.054,Q1,level,hybrid,3,XGB,45
+Taiwan,2014,1.756,1.5467303,2.045,Q1,level,hybrid,3,XGB,45
+Taiwan,2015,1.833,1.8075718,1.756,Q1,level,hybrid,3,XGB,45
+Thailand,2011,3.575,3.558104,2.904,Q1,level,hybrid,3,XGB,45
+Thailand,2012,3.89,2.967062,3.575,Q1,level,hybrid,3,XGB,45
+Thailand,2013,3.981,3.740771,3.89,Q1,level,hybrid,3,XGB,45
+Thailand,2014,4.389,3.7141743,3.981,Q1,level,hybrid,3,XGB,45
+Thailand,2015,4.316,4.724199,4.389,Q1,level,hybrid,3,XGB,45
+Trinidad and Tobago,2011,0.005,0.0,0.005,Q1,level,hybrid,3,XGB,45
+Trinidad and Tobago,2012,0.005,0.0,0.005,Q1,level,hybrid,3,XGB,45
+Trinidad and Tobago,2013,0.005,0.29025528,0.005,Q1,level,hybrid,3,XGB,45
+Trinidad and Tobago,2014,0.006,0.0,0.005,Q1,level,hybrid,3,XGB,45
+Trinidad and Tobago,2015,0.007,0.0,0.006,Q1,level,hybrid,3,XGB,45
+Turkey,2011,11.927,12.22393,12.286,Q1,level,hybrid,3,XGB,45
+Turkey,2012,12.582,12.908449,11.927,Q1,level,hybrid,3,XGB,45
+Turkey,2013,13.62,12.937637,12.582,Q1,level,hybrid,3,XGB,45
+Turkey,2014,9.879,10.997952,13.62,Q1,level,hybrid,3,XGB,45
+Turkey,2015,14.111,13.571371,9.879,Q1,level,hybrid,3,XGB,45
+Ukraine,2011,2.099,2.082262,2.61,Q1,level,hybrid,3,XGB,45
+Ukraine,2012,2.139,1.903168,2.099,Q1,level,hybrid,3,XGB,45
+Ukraine,2013,3.047,2.203137,2.139,Q1,level,hybrid,3,XGB,45
+Ukraine,2014,2.324,1.3674086,3.047,Q1,level,hybrid,3,XGB,45
+Ukraine,2015,1.953,2.3779511,2.324,Q1,level,hybrid,3,XGB,45
+United Kingdom,2011,4.92,4.1342797,3.671,Q1,level,hybrid,3,XGB,45
+United Kingdom,2012,5.467,5.4729633,4.92,Q1,level,hybrid,3,XGB,45
+United Kingdom,2013,6.971,5.7214456,5.467,Q1,level,hybrid,3,XGB,45
+United Kingdom,2014,8.895,7.418062,6.971,Q1,level,hybrid,3,XGB,45
+United Kingdom,2015,10.982,9.826912,8.895,Q1,level,hybrid,3,XGB,45
+United States,2011,6.897,6.978882,5.841,Q1,level,hybrid,3,XGB,45
+United States,2012,6.886,6.7192473,6.897,Q1,level,hybrid,3,XGB,45
+United States,2013,7.135,6.87073,6.886,Q1,level,hybrid,3,XGB,45
+United States,2014,7.263,6.646978,7.135,Q1,level,hybrid,3,XGB,45
+United States,2015,7.469,6.9016423,7.263,Q1,level,hybrid,3,XGB,45
+Uzbekistan,2011,2.824,3.2064908,4.281,Q1,level,hybrid,3,XGB,45
+Uzbekistan,2012,3.209,3.379338,2.824,Q1,level,hybrid,3,XGB,45
+Uzbekistan,2013,3.134,3.0662181,3.209,Q1,level,hybrid,3,XGB,45
+Uzbekistan,2014,2.972,3.2701945,3.134,Q1,level,hybrid,3,XGB,45
+Uzbekistan,2015,3.013,3.0459754,2.972,Q1,level,hybrid,3,XGB,45
+Venezuela,2011,23.652,20.573229,22.484,Q1,level,hybrid,3,XGB,45
+Venezuela,2012,22.079,23.08567,23.652,Q1,level,hybrid,3,XGB,45
+Venezuela,2013,21.721,19.879234,22.079,Q1,level,hybrid,3,XGB,45
+Venezuela,2014,22.202,20.501587,21.721,Q1,level,hybrid,3,XGB,45
+Venezuela,2015,20.806,19.318277,22.202,Q1,level,hybrid,3,XGB,45
+Vietnam,2011,19.027,18.142256,14.712,Q1,level,hybrid,3,XGB,45
+Vietnam,2012,23.462,23.367456,19.027,Q1,level,hybrid,3,XGB,45
+Vietnam,2013,23.955,24.078812,23.462,Q1,level,hybrid,3,XGB,45
+Vietnam,2014,23.183,22.449633,23.955,Q1,level,hybrid,3,XGB,45
+Vietnam,2015,18.647,22.270845,23.183,Q1,level,hybrid,3,XGB,45

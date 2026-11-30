@@ -1,0 +1,1243 @@
+variant,group,model,country,MAE
+change,hybrid,RF,Algeria,0.06804
+change,hybrid,RF,Argentina,0.47175
+change,hybrid,RF,Australia,0.21721
+change,hybrid,RF,Austria,0.42207
+change,hybrid,RF,Azerbaijan,0.58613
+change,hybrid,RF,Bangladesh,0.21269
+change,hybrid,RF,Belarus,0.07712
+change,hybrid,RF,Belgium,0.65253
+change,hybrid,RF,Brazil,0.29953
+change,hybrid,RF,Bulgaria,1.02934
+change,hybrid,RF,Canada,0.29551
+change,hybrid,RF,Chile,0.4778
+change,hybrid,RF,China,0.38979
+change,hybrid,RF,Colombia,0.26671
+change,hybrid,RF,Croatia,1.27483
+change,hybrid,RF,Czechia,0.39051
+change,hybrid,RF,Denmark,0.62435
+change,hybrid,RF,Ecuador,0.66062
+change,hybrid,RF,Egypt,0.144
+change,hybrid,RF,Estonia,0.40183
+change,hybrid,RF,Finland,0.87122
+change,hybrid,RF,France,0.81356
+change,hybrid,RF,Germany,0.46769
+change,hybrid,RF,Greece,0.58548
+change,hybrid,RF,Hong Kong,0.10667
+change,hybrid,RF,Hungary,0.31781
+change,hybrid,RF,India,0.3045
+change,hybrid,RF,Indonesia,0.30139
+change,hybrid,RF,Iran,0.25816
+change,hybrid,RF,Iraq,0.05371
+change,hybrid,RF,Ireland,0.42527
+change,hybrid,RF,Israel,0.10062
+change,hybrid,RF,Italy,0.41729
+change,hybrid,RF,Japan,0.59402
+change,hybrid,RF,Kazakhstan,0.2905
+change,hybrid,RF,Latvia,1.14167
+change,hybrid,RF,Lithuania,0.81142
+change,hybrid,RF,Luxembourg,0.2213
+change,hybrid,RF,Malaysia,0.23217
+change,hybrid,RF,Mexico,0.45679
+change,hybrid,RF,Morocco,0.59296
+change,hybrid,RF,Netherlands,0.18509
+change,hybrid,RF,New Zealand,0.36324
+change,hybrid,RF,North Macedonia,1.92921
+change,hybrid,RF,Norway,0.77651
+change,hybrid,RF,Pakistan,0.95327
+change,hybrid,RF,Peru,0.62608
+change,hybrid,RF,Philippines,0.31089
+change,hybrid,RF,Poland,0.20539
+change,hybrid,RF,Portugal,1.91851
+change,hybrid,RF,Romania,0.66946
+change,hybrid,RF,Russia,0.22188
+change,hybrid,RF,Slovakia,0.60165
+change,hybrid,RF,Slovenia,1.25288
+change,hybrid,RF,South Africa,0.22988
+change,hybrid,RF,South Korea,0.2138
+change,hybrid,RF,Spain,0.6761
+change,hybrid,RF,Sweden,1.48003
+change,hybrid,RF,Switzerland,1.23602
+change,hybrid,RF,Taiwan,0.21462
+change,hybrid,RF,Thailand,0.18971
+change,hybrid,RF,Trinidad and Tobago,0.07348
+change,hybrid,RF,Turkey,0.80246
+change,hybrid,RF,Ukraine,0.39085
+change,hybrid,RF,United Kingdom,0.29558
+change,hybrid,RF,United States,0.25115
+change,hybrid,RF,Uzbekistan,0.38544
+change,hybrid,RF,Venezuela,0.57007
+change,hybrid,RF,Vietnam,1.20516
+change,hybrid,Ridge,Algeria,0.08303
+change,hybrid,Ridge,Argentina,0.46902
+change,hybrid,Ridge,Australia,0.21205
+change,hybrid,Ridge,Austria,0.5207
+change,hybrid,Ridge,Azerbaijan,0.39295
+change,hybrid,Ridge,Bangladesh,0.10915
+change,hybrid,Ridge,Belarus,0.14251
+change,hybrid,Ridge,Belgium,0.9276
+change,hybrid,Ridge,Brazil,0.31572
+change,hybrid,Ridge,Bulgaria,1.07864
+change,hybrid,Ridge,Canada,0.3277
+change,hybrid,Ridge,Chile,0.57133
+change,hybrid,Ridge,China,0.29133
+change,hybrid,Ridge,Colombia,0.47152
+change,hybrid,Ridge,Croatia,1.6185
+change,hybrid,Ridge,Czechia,0.5302
+change,hybrid,Ridge,Denmark,0.60755
+change,hybrid,Ridge,Ecuador,0.82193
+change,hybrid,Ridge,Egypt,0.12809
+change,hybrid,Ridge,Estonia,0.27677
+change,hybrid,Ridge,Finland,0.76368
+change,hybrid,Ridge,France,0.90803
+change,hybrid,Ridge,Germany,0.44185
+change,hybrid,Ridge,Greece,0.66239
+change,hybrid,Ridge,Hong Kong,0.27946
+change,hybrid,Ridge,Hungary,0.31833
+change,hybrid,Ridge,India,0.21697
+change,hybrid,Ridge,Indonesia,0.27487
+change,hybrid,Ridge,Iran,0.19143
+change,hybrid,Ridge,Iraq,0.19097
+change,hybrid,Ridge,Ireland,0.38555
+change,hybrid,Ridge,Israel,0.1369
+change,hybrid,Ridge,Italy,0.52617
+change,hybrid,Ridge,Japan,0.8208
+change,hybrid,Ridge,Kazakhstan,0.21689
+change,hybrid,Ridge,Latvia,1.19329
+change,hybrid,Ridge,Lithuania,1.33051
+change,hybrid,Ridge,Luxembourg,0.20679
+change,hybrid,Ridge,Malaysia,0.21463
+change,hybrid,Ridge,Mexico,0.46672
+change,hybrid,Ridge,Morocco,0.456
+change,hybrid,Ridge,Netherlands,0.20697
+change,hybrid,Ridge,New Zealand,0.33419
+change,hybrid,Ridge,North Macedonia,1.79322
+change,hybrid,Ridge,Norway,1.15135
+change,hybrid,Ridge,Pakistan,0.75249
+change,hybrid,Ridge,Peru,0.33932
+change,hybrid,Ridge,Philippines,0.37892
+change,hybrid,Ridge,Poland,0.1638
+change,hybrid,Ridge,Portugal,1.89669
+change,hybrid,Ridge,Romania,0.72489
+change,hybrid,Ridge,Russia,0.18859
+change,hybrid,Ridge,Slovakia,0.70621
+change,hybrid,Ridge,Slovenia,1.17771
+change,hybrid,Ridge,South Africa,0.17497
+change,hybrid,Ridge,South Korea,0.35758
+change,hybrid,Ridge,Spain,0.72658
+change,hybrid,Ridge,Sweden,1.86283
+change,hybrid,Ridge,Switzerland,1.169
+change,hybrid,Ridge,Taiwan,0.33731
+change,hybrid,Ridge,Thailand,0.14489
+change,hybrid,Ridge,Trinidad and Tobago,0.11303
+change,hybrid,Ridge,Turkey,0.7221
+change,hybrid,Ridge,Ukraine,0.68171
+change,hybrid,Ridge,United Kingdom,0.42221
+change,hybrid,Ridge,United States,0.17449
+change,hybrid,Ridge,Uzbekistan,0.2641
+change,hybrid,Ridge,Venezuela,0.46293
+change,hybrid,Ridge,Vietnam,0.84772
+change,hybrid,XGB,Algeria,0.08491
+change,hybrid,XGB,Argentina,0.38088
+change,hybrid,XGB,Australia,0.21852
+change,hybrid,XGB,Austria,0.32542
+change,hybrid,XGB,Azerbaijan,0.60929
+change,hybrid,XGB,Bangladesh,0.26917
+change,hybrid,XGB,Belarus,0.14673
+change,hybrid,XGB,Belgium,0.38911
+change,hybrid,XGB,Brazil,0.26475
+change,hybrid,XGB,Bulgaria,0.82951
+change,hybrid,XGB,Canada,0.25935
+change,hybrid,XGB,Chile,0.35608
+change,hybrid,XGB,China,0.34245
+change,hybrid,XGB,Colombia,0.24994
+change,hybrid,XGB,Croatia,0.94616
+change,hybrid,XGB,Czechia,0.28245
+change,hybrid,XGB,Denmark,0.49642
+change,hybrid,XGB,Ecuador,0.46176
+change,hybrid,XGB,Egypt,0.13899
+change,hybrid,XGB,Estonia,0.39144
+change,hybrid,XGB,Finland,0.80036
+change,hybrid,XGB,France,0.71354
+change,hybrid,XGB,Germany,0.38972
+change,hybrid,XGB,Greece,0.46936
+change,hybrid,XGB,Hong Kong,0.11923
+change,hybrid,XGB,Hungary,0.27028
+change,hybrid,XGB,India,0.28376
+change,hybrid,XGB,Indonesia,0.21051
+change,hybrid,XGB,Iran,0.26314
+change,hybrid,XGB,Iraq,0.06693
+change,hybrid,XGB,Ireland,0.35639
+change,hybrid,XGB,Israel,0.09714
+change,hybrid,XGB,Italy,0.3276
+change,hybrid,XGB,Japan,0.51977
+change,hybrid,XGB,Kazakhstan,0.28408
+change,hybrid,XGB,Latvia,0.84746
+change,hybrid,XGB,Lithuania,0.69417
+change,hybrid,XGB,Luxembourg,0.22384
+change,hybrid,XGB,Malaysia,0.20634
+change,hybrid,XGB,Mexico,0.43714
+change,hybrid,XGB,Morocco,0.41084
+change,hybrid,XGB,Netherlands,0.23166
+change,hybrid,XGB,New Zealand,0.24291
+change,hybrid,XGB,North Macedonia,1.25473
+change,hybrid,XGB,Norway,0.65494
+change,hybrid,XGB,Pakistan,0.74438
+change,hybrid,XGB,Peru,0.46111
+change,hybrid,XGB,Philippines,0.26678
+change,hybrid,XGB,Poland,0.18007
+change,hybrid,XGB,Portugal,1.07347
+change,hybrid,XGB,Romania,0.55646
+change,hybrid,XGB,Russia,0.17384
+change,hybrid,XGB,Slovakia,0.47014
+change,hybrid,XGB,Slovenia,0.73115
+change,hybrid,XGB,South Africa,0.20701
+change,hybrid,XGB,South Korea,0.15687
+change,hybrid,XGB,Spain,0.58421
+change,hybrid,XGB,Sweden,0.97453
+change,hybrid,XGB,Switzerland,0.86517
+change,hybrid,XGB,Taiwan,0.18057
+change,hybrid,XGB,Thailand,0.16607
+change,hybrid,XGB,Trinidad and Tobago,0.02656
+change,hybrid,XGB,Turkey,0.59193
+change,hybrid,XGB,Ukraine,0.35112
+change,hybrid,XGB,United Kingdom,0.26438
+change,hybrid,XGB,United States,0.19688
+change,hybrid,XGB,Uzbekistan,0.32174
+change,hybrid,XGB,Venezuela,0.51104
+change,hybrid,XGB,Vietnam,0.92653
+change,lag-only,RF,Algeria,0.13514
+change,lag-only,RF,Argentina,1.0075
+change,lag-only,RF,Australia,0.41439
+change,lag-only,RF,Austria,1.65923
+change,lag-only,RF,Azerbaijan,0.78387
+change,lag-only,RF,Bangladesh,0.2324
+change,lag-only,RF,Belarus,0.11348
+change,lag-only,RF,Belgium,0.34919
+change,lag-only,RF,Brazil,1.6071
+change,lag-only,RF,Bulgaria,1.48326
+change,lag-only,RF,Canada,0.82021
+change,lag-only,RF,Chile,1.73385
+change,lag-only,RF,China,0.49794
+change,lag-only,RF,Colombia,1.88161
+change,lag-only,RF,Croatia,3.82499
+change,lag-only,RF,Czechia,0.33533
+change,lag-only,RF,Denmark,1.66186
+change,lag-only,RF,Ecuador,2.22202
+change,lag-only,RF,Egypt,0.31714
+change,lag-only,RF,Estonia,0.56491
+change,lag-only,RF,Finland,2.14441
+change,lag-only,RF,France,0.71567
+change,lag-only,RF,Germany,0.65771
+change,lag-only,RF,Greece,1.38023
+change,lag-only,RF,Hong Kong,0.13212
+change,lag-only,RF,Hungary,0.35976
+change,lag-only,RF,India,0.52277
+change,lag-only,RF,Indonesia,0.52409
+change,lag-only,RF,Iran,0.28508
+change,lag-only,RF,Iraq,0.2021
+change,lag-only,RF,Ireland,0.9562
+change,lag-only,RF,Israel,0.10441
+change,lag-only,RF,Italy,1.14914
+change,lag-only,RF,Japan,0.3648
+change,lag-only,RF,Kazakhstan,0.45314
+change,lag-only,RF,Latvia,2.82627
+change,lag-only,RF,Lithuania,0.536
+change,lag-only,RF,Luxembourg,0.33333
+change,lag-only,RF,Malaysia,0.36547
+change,lag-only,RF,Mexico,0.68571
+change,lag-only,RF,Morocco,0.92094
+change,lag-only,RF,Netherlands,0.23996
+change,lag-only,RF,New Zealand,1.79646
+change,lag-only,RF,North Macedonia,3.83302
+change,lag-only,RF,Norway,2.00881
+change,lag-only,RF,Pakistan,1.44177
+change,lag-only,RF,Peru,1.81603
+change,lag-only,RF,Philippines,1.08704
+change,lag-only,RF,Poland,0.35962
+change,lag-only,RF,Portugal,4.6994
+change,lag-only,RF,Romania,1.55929
+change,lag-only,RF,Russia,0.37998
+change,lag-only,RF,Slovakia,0.77536
+change,lag-only,RF,Slovenia,2.11737
+change,lag-only,RF,South Africa,0.21629
+change,lag-only,RF,South Korea,0.1026
+change,lag-only,RF,Spain,1.98037
+change,lag-only,RF,Sweden,2.78421
+change,lag-only,RF,Switzerland,1.26555
+change,lag-only,RF,Taiwan,0.17352
+change,lag-only,RF,Thailand,0.28702
+change,lag-only,RF,Trinidad and Tobago,0.15398
+change,lag-only,RF,Turkey,1.61615
+change,lag-only,RF,Ukraine,0.34892
+change,lag-only,RF,United Kingdom,0.62894
+change,lag-only,RF,United States,0.36595
+change,lag-only,RF,Uzbekistan,0.49369
+change,lag-only,RF,Venezuela,1.18472
+change,lag-only,RF,Vietnam,2.38682
+change,lag-only,Ridge,Algeria,0.16143
+change,lag-only,Ridge,Argentina,1.00175
+change,lag-only,Ridge,Australia,0.41617
+change,lag-only,Ridge,Austria,1.76593
+change,lag-only,Ridge,Azerbaijan,0.78518
+change,lag-only,Ridge,Bangladesh,0.25349
+change,lag-only,Ridge,Belarus,0.13581
+change,lag-only,Ridge,Belgium,0.34905
+change,lag-only,Ridge,Brazil,1.4872
+change,lag-only,Ridge,Bulgaria,1.4483
+change,lag-only,Ridge,Canada,0.74189
+change,lag-only,Ridge,Chile,1.70325
+change,lag-only,Ridge,China,0.60401
+change,lag-only,Ridge,Colombia,1.65355
+change,lag-only,Ridge,Croatia,3.85353
+change,lag-only,Ridge,Czechia,0.33591
+change,lag-only,Ridge,Denmark,1.77272
+change,lag-only,Ridge,Ecuador,2.20859
+change,lag-only,Ridge,Egypt,0.32385
+change,lag-only,Ridge,Estonia,0.56658
+change,lag-only,Ridge,Finland,2.08998
+change,lag-only,Ridge,France,0.71461
+change,lag-only,Ridge,Germany,0.74202
+change,lag-only,Ridge,Greece,1.38979
+change,lag-only,Ridge,Hong Kong,0.17528
+change,lag-only,Ridge,Hungary,0.36039
+change,lag-only,Ridge,India,0.52347
+change,lag-only,Ridge,Indonesia,0.52327
+change,lag-only,Ridge,Iran,0.29528
+change,lag-only,Ridge,Iraq,0.25388
+change,lag-only,Ridge,Ireland,1.00401
+change,lag-only,Ridge,Israel,0.11603
+change,lag-only,Ridge,Italy,1.20864
+change,lag-only,Ridge,Japan,0.39003
+change,lag-only,Ridge,Kazakhstan,0.45268
+change,lag-only,Ridge,Latvia,2.82793
+change,lag-only,Ridge,Lithuania,0.58172
+change,lag-only,Ridge,Luxembourg,0.33224
+change,lag-only,Ridge,Malaysia,0.36218
+change,lag-only,Ridge,Mexico,0.68512
+change,lag-only,Ridge,Morocco,0.92038
+change,lag-only,Ridge,Netherlands,0.23991
+change,lag-only,Ridge,New Zealand,1.63143
+change,lag-only,Ridge,North Macedonia,3.84357
+change,lag-only,Ridge,Norway,2.23151
+change,lag-only,Ridge,Pakistan,1.34421
+change,lag-only,Ridge,Peru,1.62559
+change,lag-only,Ridge,Philippines,1.01073
+change,lag-only,Ridge,Poland,0.35746
+change,lag-only,Ridge,Portugal,4.66713
+change,lag-only,Ridge,Romania,1.56027
+change,lag-only,Ridge,Russia,0.37615
+change,lag-only,Ridge,Slovakia,0.77459
+change,lag-only,Ridge,Slovenia,2.17198
+change,lag-only,Ridge,South Africa,0.21362
+change,lag-only,Ridge,South Korea,0.103
+change,lag-only,Ridge,Spain,1.97432
+change,lag-only,Ridge,Sweden,2.84384
+change,lag-only,Ridge,Switzerland,1.19246
+change,lag-only,Ridge,Taiwan,0.18062
+change,lag-only,Ridge,Thailand,0.28539
+change,lag-only,Ridge,Trinidad and Tobago,0.20536
+change,lag-only,Ridge,Turkey,1.6339
+change,lag-only,Ridge,Ukraine,0.34544
+change,lag-only,Ridge,United Kingdom,0.6663
+change,lag-only,Ridge,United States,0.35092
+change,lag-only,Ridge,Uzbekistan,0.49334
+change,lag-only,Ridge,Venezuela,1.17353
+change,lag-only,Ridge,Vietnam,2.52387
+change,lag-only,XGB,Algeria,0.10801
+change,lag-only,XGB,Argentina,1.023
+change,lag-only,XGB,Australia,0.41253
+change,lag-only,XGB,Austria,1.67316
+change,lag-only,XGB,Azerbaijan,0.77819
+change,lag-only,XGB,Bangladesh,0.21339
+change,lag-only,XGB,Belarus,0.08574
+change,lag-only,XGB,Belgium,0.36089
+change,lag-only,XGB,Brazil,1.60525
+change,lag-only,XGB,Bulgaria,1.49588
+change,lag-only,XGB,Canada,0.8303
+change,lag-only,XGB,Chile,1.82704
+change,lag-only,XGB,China,0.48407
+change,lag-only,XGB,Colombia,1.82985
+change,lag-only,XGB,Croatia,3.85267
+change,lag-only,XGB,Czechia,0.34892
+change,lag-only,XGB,Denmark,1.67311
+change,lag-only,XGB,Ecuador,2.27977
+change,lag-only,XGB,Egypt,0.30352
+change,lag-only,XGB,Estonia,0.56787
+change,lag-only,XGB,Finland,2.14613
+change,lag-only,XGB,France,0.73753
+change,lag-only,XGB,Germany,0.6261
+change,lag-only,XGB,Greece,1.37458
+change,lag-only,XGB,Hong Kong,0.09234
+change,lag-only,XGB,Hungary,0.36502
+change,lag-only,XGB,India,0.51714
+change,lag-only,XGB,Indonesia,0.52781
+change,lag-only,XGB,Iran,0.28393
+change,lag-only,XGB,Iraq,0.18436
+change,lag-only,XGB,Ireland,0.97477
+change,lag-only,XGB,Israel,0.09375
+change,lag-only,XGB,Italy,1.15053
+change,lag-only,XGB,Japan,0.37874
+change,lag-only,XGB,Kazakhstan,0.43837
+change,lag-only,XGB,Latvia,2.82555
+change,lag-only,XGB,Lithuania,0.54996
+change,lag-only,XGB,Luxembourg,0.33512
+change,lag-only,XGB,Malaysia,0.36245
+change,lag-only,XGB,Mexico,0.68263
+change,lag-only,XGB,Morocco,0.91673
+change,lag-only,XGB,Netherlands,0.24512
+change,lag-only,XGB,New Zealand,1.80766
+change,lag-only,XGB,North Macedonia,3.77337
+change,lag-only,XGB,Norway,1.92682
+change,lag-only,XGB,Pakistan,1.54153
+change,lag-only,XGB,Peru,1.87219
+change,lag-only,XGB,Philippines,1.05718
+change,lag-only,XGB,Poland,0.37353
+change,lag-only,XGB,Portugal,4.73739
+change,lag-only,XGB,Romania,1.53078
+change,lag-only,XGB,Russia,0.37532
+change,lag-only,XGB,Slovakia,0.78539
+change,lag-only,XGB,Slovenia,2.04606
+change,lag-only,XGB,South Africa,0.21273
+change,lag-only,XGB,South Korea,0.09833
+change,lag-only,XGB,Spain,1.94348
+change,lag-only,XGB,Sweden,2.87988
+change,lag-only,XGB,Switzerland,1.34772
+change,lag-only,XGB,Taiwan,0.16225
+change,lag-only,XGB,Thailand,0.28291
+change,lag-only,XGB,Trinidad and Tobago,0.11143
+change,lag-only,XGB,Turkey,1.60277
+change,lag-only,XGB,Ukraine,0.34375
+change,lag-only,XGB,United Kingdom,0.61476
+change,lag-only,XGB,United States,0.36911
+change,lag-only,XGB,Uzbekistan,0.48598
+change,lag-only,XGB,Venezuela,1.23914
+change,lag-only,XGB,Vietnam,2.31457
+level,hybrid,RF,Algeria,0.08533
+level,hybrid,RF,Argentina,0.90123
+level,hybrid,RF,Australia,0.3966
+level,hybrid,RF,Austria,1.32509
+level,hybrid,RF,Azerbaijan,0.79864
+level,hybrid,RF,Bangladesh,0.24276
+level,hybrid,RF,Belarus,0.06128
+level,hybrid,RF,Belgium,0.35345
+level,hybrid,RF,Brazil,1.58384
+level,hybrid,RF,Bulgaria,1.44919
+level,hybrid,RF,Canada,1.12169
+level,hybrid,RF,Chile,1.5011
+level,hybrid,RF,China,0.73271
+level,hybrid,RF,Colombia,1.49171
+level,hybrid,RF,Croatia,3.17285
+level,hybrid,RF,Czechia,0.32384
+level,hybrid,RF,Denmark,1.65139
+level,hybrid,RF,Ecuador,1.92369
+level,hybrid,RF,Egypt,0.35883
+level,hybrid,RF,Estonia,0.56052
+level,hybrid,RF,Finland,1.95764
+level,hybrid,RF,France,0.82381
+level,hybrid,RF,Germany,0.62754
+level,hybrid,RF,Greece,1.16653
+level,hybrid,RF,Hong Kong,0.05852
+level,hybrid,RF,Hungary,0.32298
+level,hybrid,RF,India,0.63063
+level,hybrid,RF,Indonesia,0.60707
+level,hybrid,RF,Iran,0.32503
+level,hybrid,RF,Iraq,0.13836
+level,hybrid,RF,Ireland,1.06279
+level,hybrid,RF,Israel,0.12217
+level,hybrid,RF,Italy,0.96239
+level,hybrid,RF,Japan,0.42164
+level,hybrid,RF,Kazakhstan,0.44808
+level,hybrid,RF,Latvia,2.36266
+level,hybrid,RF,Lithuania,0.61938
+level,hybrid,RF,Luxembourg,0.37967
+level,hybrid,RF,Malaysia,0.41504
+level,hybrid,RF,Mexico,0.76842
+level,hybrid,RF,Morocco,0.9381
+level,hybrid,RF,Netherlands,0.16727
+level,hybrid,RF,New Zealand,1.59724
+level,hybrid,RF,North Macedonia,3.53654
+level,hybrid,RF,Norway,3.00123
+level,hybrid,RF,Pakistan,1.40653
+level,hybrid,RF,Peru,1.92641
+level,hybrid,RF,Philippines,0.80333
+level,hybrid,RF,Poland,0.34645
+level,hybrid,RF,Portugal,3.90648
+level,hybrid,RF,Romania,1.49324
+level,hybrid,RF,Russia,0.28095
+level,hybrid,RF,Slovakia,0.86249
+level,hybrid,RF,Slovenia,1.51754
+level,hybrid,RF,South Africa,0.22626
+level,hybrid,RF,South Korea,0.12523
+level,hybrid,RF,Spain,1.69071
+level,hybrid,RF,Sweden,2.39108
+level,hybrid,RF,Switzerland,1.59367
+level,hybrid,RF,Taiwan,0.2038
+level,hybrid,RF,Thailand,0.29563
+level,hybrid,RF,Trinidad and Tobago,0.03314
+level,hybrid,RF,Turkey,1.46042
+level,hybrid,RF,Ukraine,0.32503
+level,hybrid,RF,United Kingdom,0.45738
+level,hybrid,RF,United States,0.42196
+level,hybrid,RF,Uzbekistan,0.46989
+level,hybrid,RF,Venezuela,1.29923
+level,hybrid,RF,Vietnam,1.98751
+level,hybrid,Ridge,Algeria,0.08535
+level,hybrid,Ridge,Argentina,0.4644
+level,hybrid,Ridge,Australia,0.20303
+level,hybrid,Ridge,Austria,0.48755
+level,hybrid,Ridge,Azerbaijan,0.38625
+level,hybrid,Ridge,Bangladesh,0.11266
+level,hybrid,Ridge,Belarus,0.14293
+level,hybrid,Ridge,Belgium,0.96114
+level,hybrid,Ridge,Brazil,0.28282
+level,hybrid,Ridge,Bulgaria,1.06743
+level,hybrid,Ridge,Canada,0.31891
+level,hybrid,Ridge,Chile,0.54662
+level,hybrid,Ridge,China,0.27764
+level,hybrid,Ridge,Colombia,0.43702
+level,hybrid,Ridge,Croatia,1.54053
+level,hybrid,Ridge,Czechia,0.54595
+level,hybrid,Ridge,Denmark,0.56999
+level,hybrid,Ridge,Ecuador,0.7832
+level,hybrid,Ridge,Egypt,0.12706
+level,hybrid,Ridge,Estonia,0.26331
+level,hybrid,Ridge,Finland,0.74892
+level,hybrid,Ridge,France,0.93614
+level,hybrid,Ridge,Germany,0.43323
+level,hybrid,Ridge,Greece,0.63707
+level,hybrid,Ridge,Hong Kong,0.30417
+level,hybrid,Ridge,Hungary,0.32228
+level,hybrid,Ridge,India,0.21039
+level,hybrid,Ridge,Indonesia,0.26498
+level,hybrid,Ridge,Iran,0.18894
+level,hybrid,Ridge,Iraq,0.1496
+level,hybrid,Ridge,Ireland,0.35601
+level,hybrid,Ridge,Israel,0.1474
+level,hybrid,Ridge,Italy,0.50488
+level,hybrid,Ridge,Japan,0.84777
+level,hybrid,Ridge,Kazakhstan,0.21972
+level,hybrid,Ridge,Latvia,1.12719
+level,hybrid,Ridge,Lithuania,1.32748
+level,hybrid,Ridge,Luxembourg,0.2172
+level,hybrid,Ridge,Malaysia,0.20718
+level,hybrid,Ridge,Mexico,0.46563
+level,hybrid,Ridge,Morocco,0.44388
+level,hybrid,Ridge,Netherlands,0.223
+level,hybrid,Ridge,New Zealand,0.31165
+level,hybrid,Ridge,North Macedonia,1.71998
+level,hybrid,Ridge,Norway,1.21171
+level,hybrid,Ridge,Pakistan,0.73281
+level,hybrid,Ridge,Peru,0.31471
+level,hybrid,Ridge,Philippines,0.37767
+level,hybrid,Ridge,Poland,0.15561
+level,hybrid,Ridge,Portugal,1.80675
+level,hybrid,Ridge,Romania,0.69592
+level,hybrid,Ridge,Russia,0.18831
+level,hybrid,Ridge,Slovakia,0.71547
+level,hybrid,Ridge,Slovenia,1.16608
+level,hybrid,Ridge,South Africa,0.17263
+level,hybrid,Ridge,South Korea,0.36754
+level,hybrid,Ridge,Spain,0.69425
+level,hybrid,Ridge,Sweden,1.86913
+level,hybrid,Ridge,Switzerland,1.18552
+level,hybrid,Ridge,Taiwan,0.34545
+level,hybrid,Ridge,Thailand,0.14131
+level,hybrid,Ridge,Trinidad and Tobago,0.13275
+level,hybrid,Ridge,Turkey,0.69124
+level,hybrid,Ridge,Ukraine,0.70266
+level,hybrid,Ridge,United Kingdom,0.40916
+level,hybrid,Ridge,United States,0.1699
+level,hybrid,Ridge,Uzbekistan,0.25863
+level,hybrid,Ridge,Venezuela,0.44711
+level,hybrid,Ridge,Vietnam,0.80734
+level,hybrid,XGB,Algeria,0.30807
+level,hybrid,XGB,Argentina,0.59634
+level,hybrid,XGB,Australia,0.2999
+level,hybrid,XGB,Austria,0.8896
+level,hybrid,XGB,Azerbaijan,0.76056
+level,hybrid,XGB,Bangladesh,0.40888
+level,hybrid,XGB,Belarus,0.25937
+level,hybrid,XGB,Belgium,0.48162
+level,hybrid,XGB,Brazil,1.08504
+level,hybrid,XGB,Bulgaria,0.86102
+level,hybrid,XGB,Canada,0.86525
+level,hybrid,XGB,Chile,0.9171
+level,hybrid,XGB,China,0.56437
+level,hybrid,XGB,Colombia,0.79399
+level,hybrid,XGB,Croatia,1.64206
+level,hybrid,XGB,Czechia,0.33959
+level,hybrid,XGB,Denmark,1.00606
+level,hybrid,XGB,Ecuador,0.91061
+level,hybrid,XGB,Egypt,0.41839
+level,hybrid,XGB,Estonia,0.52772
+level,hybrid,XGB,Finland,0.92226
+level,hybrid,XGB,France,0.8989
+level,hybrid,XGB,Germany,0.60564
+level,hybrid,XGB,Greece,0.75523
+level,hybrid,XGB,Hong Kong,0.22769
+level,hybrid,XGB,Hungary,0.33407
+level,hybrid,XGB,India,0.45873
+level,hybrid,XGB,Indonesia,0.47597
+level,hybrid,XGB,Iran,0.382
+level,hybrid,XGB,Iraq,0.12604
+level,hybrid,XGB,Ireland,0.71899
+level,hybrid,XGB,Israel,0.22165
+level,hybrid,XGB,Italy,0.5673
+level,hybrid,XGB,Japan,0.7407
+level,hybrid,XGB,Kazakhstan,0.41022
+level,hybrid,XGB,Latvia,1.25327
+level,hybrid,XGB,Lithuania,0.79959
+level,hybrid,XGB,Luxembourg,0.62141
+level,hybrid,XGB,Malaysia,0.39069
+level,hybrid,XGB,Mexico,0.65012
+level,hybrid,XGB,Morocco,0.64947
+level,hybrid,XGB,Netherlands,0.33669
+level,hybrid,XGB,New Zealand,1.24427
+level,hybrid,XGB,North Macedonia,1.89116
+level,hybrid,XGB,Norway,2.99651
+level,hybrid,XGB,Pakistan,1.01252
+level,hybrid,XGB,Peru,1.2483
+level,hybrid,XGB,Philippines,0.67403
+level,hybrid,XGB,Poland,0.29554
+level,hybrid,XGB,Portugal,1.42941
+level,hybrid,XGB,Romania,0.96267
+level,hybrid,XGB,Russia,0.29306
+level,hybrid,XGB,Slovakia,0.66083
+level,hybrid,XGB,Slovenia,0.93174
+level,hybrid,XGB,South Africa,0.2595
+level,hybrid,XGB,South Korea,0.20309
+level,hybrid,XGB,Spain,0.83008
+level,hybrid,XGB,Sweden,2.93617
+level,hybrid,XGB,Switzerland,1.27494
+level,hybrid,XGB,Taiwan,0.31746
+level,hybrid,XGB,Thailand,0.34886
+level,hybrid,XGB,Trinidad and Tobago,0.01332
+level,hybrid,XGB,Turkey,0.93316
+level,hybrid,XGB,Ukraine,0.4415
+level,hybrid,XGB,United Kingdom,0.56185
+level,hybrid,XGB,United States,0.39047
+level,hybrid,XGB,Uzbekistan,0.43185
+level,hybrid,XGB,Venezuela,1.13344
+level,hybrid,XGB,Vietnam,1.11989
+level,lag-only,RF,Algeria,0.08193
+level,lag-only,RF,Argentina,1.11673
+level,lag-only,RF,Australia,0.4212
+level,lag-only,RF,Austria,1.63667
+level,lag-only,RF,Azerbaijan,0.72502
+level,lag-only,RF,Bangladesh,0.23766
+level,lag-only,RF,Belarus,0.10945
+level,lag-only,RF,Belgium,0.37045
+level,lag-only,RF,Brazil,1.86408
+level,lag-only,RF,Bulgaria,1.59634
+level,lag-only,RF,Canada,0.86612
+level,lag-only,RF,Chile,1.93771
+level,lag-only,RF,China,0.53069
+level,lag-only,RF,Colombia,1.99349
+level,lag-only,RF,Croatia,4.03305
+level,lag-only,RF,Czechia,0.40703
+level,lag-only,RF,Denmark,1.7023
+level,lag-only,RF,Ecuador,2.36614
+level,lag-only,RF,Egypt,0.3721
+level,lag-only,RF,Estonia,0.55203
+level,lag-only,RF,Finland,2.34609
+level,lag-only,RF,France,0.85273
+level,lag-only,RF,Germany,0.75726
+level,lag-only,RF,Greece,1.38337
+level,lag-only,RF,Hong Kong,0.11725
+level,lag-only,RF,Hungary,0.4186
+level,lag-only,RF,India,0.58782
+level,lag-only,RF,Indonesia,0.58866
+level,lag-only,RF,Iran,0.3698
+level,lag-only,RF,Iraq,0.14009
+level,lag-only,RF,Ireland,1.0877
+level,lag-only,RF,Israel,0.15965
+level,lag-only,RF,Italy,1.16689
+level,lag-only,RF,Japan,0.40954
+level,lag-only,RF,Kazakhstan,0.52746
+level,lag-only,RF,Latvia,2.84458
+level,lag-only,RF,Lithuania,0.47943
+level,lag-only,RF,Luxembourg,0.39017
+level,lag-only,RF,Malaysia,0.45105
+level,lag-only,RF,Mexico,0.74099
+level,lag-only,RF,Morocco,0.95859
+level,lag-only,RF,Netherlands,0.21186
+level,lag-only,RF,New Zealand,1.9006
+level,lag-only,RF,North Macedonia,3.86335
+level,lag-only,RF,Norway,1.93448
+level,lag-only,RF,Pakistan,1.70683
+level,lag-only,RF,Peru,2.20982
+level,lag-only,RF,Philippines,1.13467
+level,lag-only,RF,Poland,0.39162
+level,lag-only,RF,Portugal,4.70453
+level,lag-only,RF,Romania,1.64917
+level,lag-only,RF,Russia,0.43193
+level,lag-only,RF,Slovakia,0.8016
+level,lag-only,RF,Slovenia,2.06359
+level,lag-only,RF,South Africa,0.26745
+level,lag-only,RF,South Korea,0.15578
+level,lag-only,RF,Spain,2.05824
+level,lag-only,RF,Sweden,2.89166
+level,lag-only,RF,Switzerland,1.41877
+level,lag-only,RF,Taiwan,0.26391
+level,lag-only,RF,Thailand,0.2706
+level,lag-only,RF,Trinidad and Tobago,0.16537
+level,lag-only,RF,Turkey,1.59458
+level,lag-only,RF,Ukraine,0.32354
+level,lag-only,RF,United Kingdom,0.62101
+level,lag-only,RF,United States,0.50959
+level,lag-only,RF,Uzbekistan,0.49096
+level,lag-only,RF,Venezuela,1.50452
+level,lag-only,RF,Vietnam,2.13882
+level,lag-only,Ridge,Algeria,0.16902
+level,lag-only,Ridge,Argentina,1.00145
+level,lag-only,Ridge,Australia,0.41721
+level,lag-only,Ridge,Austria,1.76797
+level,lag-only,Ridge,Azerbaijan,0.78665
+level,lag-only,Ridge,Bangladesh,0.25848
+level,lag-only,Ridge,Belarus,0.14506
+level,lag-only,Ridge,Belgium,0.34588
+level,lag-only,Ridge,Brazil,1.49408
+level,lag-only,Ridge,Bulgaria,1.44725
+level,lag-only,Ridge,Canada,0.74475
+level,lag-only,Ridge,Chile,1.70551
+level,lag-only,Ridge,China,0.60368
+level,lag-only,Ridge,Colombia,1.65268
+level,lag-only,Ridge,Croatia,3.85299
+level,lag-only,Ridge,Czechia,0.33288
+level,lag-only,Ridge,Denmark,1.77462
+level,lag-only,Ridge,Ecuador,2.20615
+level,lag-only,Ridge,Egypt,0.32744
+level,lag-only,Ridge,Estonia,0.56688
+level,lag-only,Ridge,Finland,2.09045
+level,lag-only,Ridge,France,0.71372
+level,lag-only,Ridge,Germany,0.7408
+level,lag-only,Ridge,Greece,1.38773
+level,lag-only,Ridge,Hong Kong,0.18373
+level,lag-only,Ridge,Hungary,0.36066
+level,lag-only,Ridge,India,0.52366
+level,lag-only,Ridge,Indonesia,0.52356
+level,lag-only,Ridge,Iran,0.29714
+level,lag-only,Ridge,Iraq,0.25907
+level,lag-only,Ridge,Ireland,1.00175
+level,lag-only,Ridge,Israel,0.12358
+level,lag-only,Ridge,Italy,1.20827
+level,lag-only,Ridge,Japan,0.39022
+level,lag-only,Ridge,Kazakhstan,0.45599
+level,lag-only,Ridge,Latvia,2.82447
+level,lag-only,Ridge,Lithuania,0.57809
+level,lag-only,Ridge,Luxembourg,0.33196
+level,lag-only,Ridge,Malaysia,0.36493
+level,lag-only,Ridge,Mexico,0.68558
+level,lag-only,Ridge,Morocco,0.92147
+level,lag-only,Ridge,Netherlands,0.2387
+level,lag-only,Ridge,New Zealand,1.63966
+level,lag-only,Ridge,North Macedonia,3.84203
+level,lag-only,Ridge,Norway,2.23775
+level,lag-only,Ridge,Pakistan,1.34341
+level,lag-only,Ridge,Peru,1.62314
+level,lag-only,Ridge,Philippines,1.00827
+level,lag-only,Ridge,Poland,0.3542
+level,lag-only,Ridge,Portugal,4.66663
+level,lag-only,Ridge,Romania,1.56058
+level,lag-only,Ridge,Russia,0.37782
+level,lag-only,Ridge,Slovakia,0.77279
+level,lag-only,Ridge,Slovenia,2.17105
+level,lag-only,Ridge,South Africa,0.2163
+level,lag-only,Ridge,South Korea,0.10916
+level,lag-only,Ridge,Spain,1.97405
+level,lag-only,Ridge,Sweden,2.84556
+level,lag-only,Ridge,Switzerland,1.18761
+level,lag-only,Ridge,Taiwan,0.18446
+level,lag-only,Ridge,Thailand,0.2863
+level,lag-only,Ridge,Trinidad and Tobago,0.21231
+level,lag-only,Ridge,Turkey,1.63342
+level,lag-only,Ridge,Ukraine,0.34666
+level,lag-only,Ridge,United Kingdom,0.66194
+level,lag-only,Ridge,United States,0.34967
+level,lag-only,Ridge,Uzbekistan,0.49481
+level,lag-only,Ridge,Venezuela,1.17043
+level,lag-only,Ridge,Vietnam,2.52245
+level,lag-only,XGB,Algeria,0.08948
+level,lag-only,XGB,Argentina,1.17259
+level,lag-only,XGB,Australia,0.46002
+level,lag-only,XGB,Austria,1.73217
+level,lag-only,XGB,Azerbaijan,0.79486
+level,lag-only,XGB,Bangladesh,0.22254
+level,lag-only,XGB,Belarus,0.07212
+level,lag-only,XGB,Belgium,0.34001
+level,lag-only,XGB,Brazil,1.92197
+level,lag-only,XGB,Bulgaria,1.68544
+level,lag-only,XGB,Canada,0.95805
+level,lag-only,XGB,Chile,2.22276
+level,lag-only,XGB,China,0.63225
+level,lag-only,XGB,Colombia,1.78924
+level,lag-only,XGB,Croatia,3.94597
+level,lag-only,XGB,Czechia,0.36777
+level,lag-only,XGB,Denmark,1.73292
+level,lag-only,XGB,Ecuador,2.41598
+level,lag-only,XGB,Egypt,0.41993
+level,lag-only,XGB,Estonia,0.56268
+level,lag-only,XGB,Finland,2.16678
+level,lag-only,XGB,France,0.93059
+level,lag-only,XGB,Germany,0.6776
+level,lag-only,XGB,Greece,1.51788
+level,lag-only,XGB,Hong Kong,0.07568
+level,lag-only,XGB,Hungary,0.41215
+level,lag-only,XGB,India,0.57097
+level,lag-only,XGB,Indonesia,0.58976
+level,lag-only,XGB,Iran,0.32475
+level,lag-only,XGB,Iraq,0.2109
+level,lag-only,XGB,Ireland,1.11417
+level,lag-only,XGB,Israel,0.14392
+level,lag-only,XGB,Italy,1.25689
+level,lag-only,XGB,Japan,0.42316
+level,lag-only,XGB,Kazakhstan,0.51642
+level,lag-only,XGB,Latvia,2.83691
+level,lag-only,XGB,Lithuania,0.6138
+level,lag-only,XGB,Luxembourg,0.38668
+level,lag-only,XGB,Malaysia,0.40715
+level,lag-only,XGB,Mexico,0.73595
+level,lag-only,XGB,Morocco,0.94809
+level,lag-only,XGB,Netherlands,0.22798
+level,lag-only,XGB,New Zealand,2.28
+level,lag-only,XGB,North Macedonia,3.91847
+level,lag-only,XGB,Norway,4.21001
+level,lag-only,XGB,Pakistan,1.88204
+level,lag-only,XGB,Peru,2.58485
+level,lag-only,XGB,Philippines,1.11499
+level,lag-only,XGB,Poland,0.39413
+level,lag-only,XGB,Portugal,4.57616
+level,lag-only,XGB,Romania,1.55224
+level,lag-only,XGB,Russia,0.42781
+level,lag-only,XGB,Slovakia,0.75189
+level,lag-only,XGB,Slovenia,2.00664
+level,lag-only,XGB,South Africa,0.22879
+level,lag-only,XGB,South Korea,0.11257
+level,lag-only,XGB,Spain,2.09737
+level,lag-only,XGB,Sweden,4.12482
+level,lag-only,XGB,Switzerland,1.51218
+level,lag-only,XGB,Taiwan,0.19869
+level,lag-only,XGB,Thailand,0.32796
+level,lag-only,XGB,Trinidad and Tobago,0.09584
+level,lag-only,XGB,Turkey,1.75942
+level,lag-only,XGB,Ukraine,0.34578
+level,lag-only,XGB,United Kingdom,0.59599
+level,lag-only,XGB,United States,0.5056
+level,lag-only,XGB,Uzbekistan,0.49216
+level,lag-only,XGB,Venezuela,1.56947
+level,lag-only,XGB,Vietnam,2.17728
+reference,MAIN (same rows),RF,Algeria,11.78506
+reference,MAIN (same rows),RF,Argentina,1.64768
+reference,MAIN (same rows),RF,Australia,3.19849
+reference,MAIN (same rows),RF,Austria,16.98336
+reference,MAIN (same rows),RF,Azerbaijan,7.3903
+reference,MAIN (same rows),RF,Bangladesh,10.66164
+reference,MAIN (same rows),RF,Belarus,8.13495
+reference,MAIN (same rows),RF,Belgium,3.40954
+reference,MAIN (same rows),RF,Brazil,30.14928
+reference,MAIN (same rows),RF,Bulgaria,3.89924
+reference,MAIN (same rows),RF,Canada,6.70854
+reference,MAIN (same rows),RF,Chile,9.03343
+reference,MAIN (same rows),RF,China,2.35219
+reference,MAIN (same rows),RF,Colombia,19.1567
+reference,MAIN (same rows),RF,Croatia,7.35562
+reference,MAIN (same rows),RF,Czechia,3.66371
+reference,MAIN (same rows),RF,Denmark,6.58409
+reference,MAIN (same rows),RF,Ecuador,7.35526
+reference,MAIN (same rows),RF,Egypt,6.40314
+reference,MAIN (same rows),RF,Estonia,7.21549
+reference,MAIN (same rows),RF,Finland,9.22288
+reference,MAIN (same rows),RF,France,1.59725
+reference,MAIN (same rows),RF,Germany,3.52619
+reference,MAIN (same rows),RF,Greece,4.0037
+reference,MAIN (same rows),RF,Hong Kong,14.63645
+reference,MAIN (same rows),RF,Hungary,6.08993
+reference,MAIN (same rows),RF,India,4.58473
+reference,MAIN (same rows),RF,Indonesia,7.1508
+reference,MAIN (same rows),RF,Iran,6.14904
+reference,MAIN (same rows),RF,Iraq,10.60742
+reference,MAIN (same rows),RF,Ireland,7.0733
+reference,MAIN (same rows),RF,Israel,12.31386
+reference,MAIN (same rows),RF,Italy,4.38177
+reference,MAIN (same rows),RF,Japan,3.05686
+reference,MAIN (same rows),RF,Kazakhstan,4.44784
+reference,MAIN (same rows),RF,Latvia,8.76172
+reference,MAIN (same rows),RF,Lithuania,6.41845
+reference,MAIN (same rows),RF,Luxembourg,11.78122
+reference,MAIN (same rows),RF,Malaysia,4.38135
+reference,MAIN (same rows),RF,Mexico,5.48165
+reference,MAIN (same rows),RF,Morocco,8.57971
+reference,MAIN (same rows),RF,Netherlands,5.01981
+reference,MAIN (same rows),RF,New Zealand,23.59427
+reference,MAIN (same rows),RF,North Macedonia,3.064
+reference,MAIN (same rows),RF,Norway,36.4188
+reference,MAIN (same rows),RF,Pakistan,1.37351
+reference,MAIN (same rows),RF,Peru,17.38878
+reference,MAIN (same rows),RF,Philippines,4.52475
+reference,MAIN (same rows),RF,Poland,5.09116
+reference,MAIN (same rows),RF,Portugal,9.00433
+reference,MAIN (same rows),RF,Romania,3.258
+reference,MAIN (same rows),RF,Russia,0.77826
+reference,MAIN (same rows),RF,Slovakia,2.17913
+reference,MAIN (same rows),RF,Slovenia,4.37756
+reference,MAIN (same rows),RF,South Africa,5.80483
+reference,MAIN (same rows),RF,South Korea,5.56568
+reference,MAIN (same rows),RF,Spain,4.76607
+reference,MAIN (same rows),RF,Sweden,26.47108
+reference,MAIN (same rows),RF,Switzerland,15.78707
+reference,MAIN (same rows),RF,Taiwan,5.87263
+reference,MAIN (same rows),RF,Thailand,6.89576
+reference,MAIN (same rows),RF,Trinidad and Tobago,19.97701
+reference,MAIN (same rows),RF,Turkey,1.92374
+reference,MAIN (same rows),RF,Ukraine,3.89038
+reference,MAIN (same rows),RF,United Kingdom,5.47199
+reference,MAIN (same rows),RF,United States,1.5156
+reference,MAIN (same rows),RF,Uzbekistan,5.06926
+reference,MAIN (same rows),RF,Venezuela,14.80304
+reference,MAIN (same rows),RF,Vietnam,7.81538
+reference,MAIN (same rows),Ridge,Algeria,10.29064
+reference,MAIN (same rows),Ridge,Argentina,1.72724
+reference,MAIN (same rows),Ridge,Australia,5.30778
+reference,MAIN (same rows),Ridge,Austria,21.54616
+reference,MAIN (same rows),Ridge,Azerbaijan,6.34743
+reference,MAIN (same rows),Ridge,Bangladesh,9.47356
+reference,MAIN (same rows),Ridge,Belarus,10.21903
+reference,MAIN (same rows),Ridge,Belgium,6.88435
+reference,MAIN (same rows),Ridge,Brazil,31.74454
+reference,MAIN (same rows),Ridge,Bulgaria,4.03799
+reference,MAIN (same rows),Ridge,Canada,18.13219
+reference,MAIN (same rows),Ridge,Chile,10.6516
+reference,MAIN (same rows),Ridge,China,2.79397
+reference,MAIN (same rows),Ridge,Colombia,19.97685
+reference,MAIN (same rows),Ridge,Croatia,9.56559
+reference,MAIN (same rows),Ridge,Czechia,6.4053
+reference,MAIN (same rows),Ridge,Denmark,8.25507
+reference,MAIN (same rows),Ridge,Ecuador,9.62355
+reference,MAIN (same rows),Ridge,Egypt,5.47646
+reference,MAIN (same rows),Ridge,Estonia,7.06374
+reference,MAIN (same rows),Ridge,Finland,11.43579
+reference,MAIN (same rows),Ridge,France,2.22576
+reference,MAIN (same rows),Ridge,Germany,3.78607
+reference,MAIN (same rows),Ridge,Greece,4.16378
+reference,MAIN (same rows),Ridge,Hong Kong,10.66682
+reference,MAIN (same rows),Ridge,Hungary,7.32629
+reference,MAIN (same rows),Ridge,India,3.26411
+reference,MAIN (same rows),Ridge,Indonesia,6.25114
+reference,MAIN (same rows),Ridge,Iran,8.92564
+reference,MAIN (same rows),Ridge,Iraq,9.80133
+reference,MAIN (same rows),Ridge,Ireland,4.41298
+reference,MAIN (same rows),Ridge,Israel,9.88666
+reference,MAIN (same rows),Ridge,Italy,4.10208
+reference,MAIN (same rows),Ridge,Japan,4.26972
+reference,MAIN (same rows),Ridge,Kazakhstan,6.43458
+reference,MAIN (same rows),Ridge,Latvia,10.5213
+reference,MAIN (same rows),Ridge,Lithuania,5.60584
+reference,MAIN (same rows),Ridge,Luxembourg,7.48121
+reference,MAIN (same rows),Ridge,Malaysia,7.06193
+reference,MAIN (same rows),Ridge,Mexico,4.81577
+reference,MAIN (same rows),Ridge,Morocco,6.58899
+reference,MAIN (same rows),Ridge,Netherlands,7.33016
+reference,MAIN (same rows),Ridge,New Zealand,26.17324
+reference,MAIN (same rows),Ridge,North Macedonia,3.54909
+reference,MAIN (same rows),Ridge,Norway,57.72404
+reference,MAIN (same rows),Ridge,Pakistan,1.77062
+reference,MAIN (same rows),Ridge,Peru,19.37145
+reference,MAIN (same rows),Ridge,Philippines,5.05974
+reference,MAIN (same rows),Ridge,Poland,7.04999
+reference,MAIN (same rows),Ridge,Portugal,9.97139
+reference,MAIN (same rows),Ridge,Romania,3.20233
+reference,MAIN (same rows),Ridge,Russia,4.10221
+reference,MAIN (same rows),Ridge,Slovakia,2.31875
+reference,MAIN (same rows),Ridge,Slovenia,4.56142
+reference,MAIN (same rows),Ridge,South Africa,9.48879
+reference,MAIN (same rows),Ridge,South Korea,9.43455
+reference,MAIN (same rows),Ridge,Spain,4.33462
+reference,MAIN (same rows),Ridge,Sweden,27.42808
+reference,MAIN (same rows),Ridge,Switzerland,19.83946
+reference,MAIN (same rows),Ridge,Taiwan,8.66531
+reference,MAIN (same rows),Ridge,Thailand,6.84695
+reference,MAIN (same rows),Ridge,Trinidad and Tobago,10.44197
+reference,MAIN (same rows),Ridge,Turkey,2.04175
+reference,MAIN (same rows),Ridge,Ukraine,7.87983
+reference,MAIN (same rows),Ridge,United Kingdom,5.63098
+reference,MAIN (same rows),Ridge,United States,4.31567
+reference,MAIN (same rows),Ridge,Uzbekistan,7.129
+reference,MAIN (same rows),Ridge,Venezuela,12.18162
+reference,MAIN (same rows),Ridge,Vietnam,8.65385
+reference,MAIN (same rows),XGB,Algeria,13.17446
+reference,MAIN (same rows),XGB,Argentina,1.51233
+reference,MAIN (same rows),XGB,Australia,1.62524
+reference,MAIN (same rows),XGB,Austria,12.25066
+reference,MAIN (same rows),XGB,Azerbaijan,7.91131
+reference,MAIN (same rows),XGB,Bangladesh,11.32213
+reference,MAIN (same rows),XGB,Belarus,8.02639
+reference,MAIN (same rows),XGB,Belgium,2.8619
+reference,MAIN (same rows),XGB,Brazil,27.93259
+reference,MAIN (same rows),XGB,Bulgaria,3.1593
+reference,MAIN (same rows),XGB,Canada,2.42111
+reference,MAIN (same rows),XGB,Chile,7.42655
+reference,MAIN (same rows),XGB,China,2.903
+reference,MAIN (same rows),XGB,Colombia,18.75067
+reference,MAIN (same rows),XGB,Croatia,7.3795
+reference,MAIN (same rows),XGB,Czechia,3.51656
+reference,MAIN (same rows),XGB,Denmark,6.48971
+reference,MAIN (same rows),XGB,Ecuador,5.78907
+reference,MAIN (same rows),XGB,Egypt,7.35776
+reference,MAIN (same rows),XGB,Estonia,4.16987
+reference,MAIN (same rows),XGB,Finland,6.78771
+reference,MAIN (same rows),XGB,France,1.8096
+reference,MAIN (same rows),XGB,Germany,3.75299
+reference,MAIN (same rows),XGB,Greece,3.92833
+reference,MAIN (same rows),XGB,Hong Kong,17.90102
+reference,MAIN (same rows),XGB,Hungary,5.46855
+reference,MAIN (same rows),XGB,India,5.12619
+reference,MAIN (same rows),XGB,Indonesia,7.82844
+reference,MAIN (same rows),XGB,Iran,3.55739
+reference,MAIN (same rows),XGB,Iraq,11.74852
+reference,MAIN (same rows),XGB,Ireland,8.28342
+reference,MAIN (same rows),XGB,Israel,12.83299
+reference,MAIN (same rows),XGB,Italy,4.76681
+reference,MAIN (same rows),XGB,Japan,3.02192
+reference,MAIN (same rows),XGB,Kazakhstan,2.63424
+reference,MAIN (same rows),XGB,Latvia,7.73862
+reference,MAIN (same rows),XGB,Lithuania,6.83342
+reference,MAIN (same rows),XGB,Luxembourg,9.17089
+reference,MAIN (same rows),XGB,Malaysia,2.16464
+reference,MAIN (same rows),XGB,Mexico,7.01967
+reference,MAIN (same rows),XGB,Morocco,9.17072
+reference,MAIN (same rows),XGB,Netherlands,4.04058
+reference,MAIN (same rows),XGB,New Zealand,20.70061
+reference,MAIN (same rows),XGB,North Macedonia,3.16891
+reference,MAIN (same rows),XGB,Norway,26.55069
+reference,MAIN (same rows),XGB,Pakistan,2.67902
+reference,MAIN (same rows),XGB,Peru,16.68549
+reference,MAIN (same rows),XGB,Philippines,5.32062
+reference,MAIN (same rows),XGB,Poland,3.3284
+reference,MAIN (same rows),XGB,Portugal,9.17555
+reference,MAIN (same rows),XGB,Romania,3.00957
+reference,MAIN (same rows),XGB,Russia,1.21349
+reference,MAIN (same rows),XGB,Slovakia,1.62482
+reference,MAIN (same rows),XGB,Slovenia,5.4193
+reference,MAIN (same rows),XGB,South Africa,3.4262
+reference,MAIN (same rows),XGB,South Korea,4.50526
+reference,MAIN (same rows),XGB,Spain,4.99947
+reference,MAIN (same rows),XGB,Sweden,22.08192
+reference,MAIN (same rows),XGB,Switzerland,13.78349
+reference,MAIN (same rows),XGB,Taiwan,4.95649
+reference,MAIN (same rows),XGB,Thailand,7.87078
+reference,MAIN (same rows),XGB,Trinidad and Tobago,17.18171
+reference,MAIN (same rows),XGB,Turkey,1.9961
+reference,MAIN (same rows),XGB,Ukraine,2.18317
+reference,MAIN (same rows),XGB,United Kingdom,5.49684
+reference,MAIN (same rows),XGB,United States,1.45412
+reference,MAIN (same rows),XGB,Uzbekistan,3.72968
+reference,MAIN (same rows),XGB,Venezuela,16.95883
+reference,MAIN (same rows),XGB,Vietnam,6.93134
+reference,matching baseline,Previous-year share,Algeria,0.07939
+reference,matching baseline,Previous-year share,Argentina,1.00861
+reference,matching baseline,Previous-year share,Australia,0.4315
+reference,matching baseline,Previous-year share,Austria,1.75983
+reference,matching baseline,Previous-year share,Azerbaijan,0.75039
+reference,matching baseline,Previous-year share,Bangladesh,0.17456
+reference,matching baseline,Previous-year share,Belarus,0.05094
+reference,matching baseline,Previous-year share,Belgium,0.42972
+reference,matching baseline,Previous-year share,Brazil,1.49372
+reference,matching baseline,Previous-year share,Bulgaria,1.47183
+reference,matching baseline,Previous-year share,Canada,0.73167
+reference,matching baseline,Previous-year share,Chile,1.71506
+reference,matching baseline,Previous-year share,China,0.64806
+reference,matching baseline,Previous-year share,Colombia,1.68261
+reference,matching baseline,Previous-year share,Croatia,3.86533
+reference,matching baseline,Previous-year share,Czechia,0.38883
+reference,matching baseline,Previous-year share,Denmark,1.80456
+reference,matching baseline,Previous-year share,Ecuador,2.21317
+reference,matching baseline,Previous-year share,Egypt,0.25256
+reference,matching baseline,Previous-year share,Estonia,0.61378
+reference,matching baseline,Previous-year share,Finland,2.09033
+reference,matching baseline,Previous-year share,France,0.72233
+reference,matching baseline,Previous-year share,Germany,0.81578
+reference,matching baseline,Previous-year share,Greece,1.42622
+reference,matching baseline,Previous-year share,Hong Kong,0.03
+reference,matching baseline,Previous-year share,Hungary,0.37617
+reference,matching baseline,Previous-year share,India,0.51772
+reference,matching baseline,Previous-year share,Indonesia,0.55606
+reference,matching baseline,Previous-year share,Iran,0.28994
+reference,matching baseline,Previous-year share,Iraq,0.034
+reference,matching baseline,Previous-year share,Ireland,1.05211
+reference,matching baseline,Previous-year share,Israel,0.11767
+reference,matching baseline,Previous-year share,Italy,1.22317
+reference,matching baseline,Previous-year share,Japan,0.4075
+reference,matching baseline,Previous-year share,Kazakhstan,0.39567
+reference,matching baseline,Previous-year share,Latvia,2.83839
+reference,matching baseline,Previous-year share,Lithuania,0.65317
+reference,matching baseline,Previous-year share,Luxembourg,0.38928
+reference,matching baseline,Previous-year share,Malaysia,0.38911
+reference,matching baseline,Previous-year share,Mexico,0.66456
+reference,matching baseline,Previous-year share,Morocco,0.91467
+reference,matching baseline,Previous-year share,Netherlands,0.30844
+reference,matching baseline,Previous-year share,New Zealand,1.58594
+reference,matching baseline,Previous-year share,North Macedonia,3.85156
+reference,matching baseline,Previous-year share,Norway,2.19383
+reference,matching baseline,Previous-year share,Pakistan,1.33083
+reference,matching baseline,Previous-year share,Peru,1.634
+reference,matching baseline,Previous-year share,Philippines,0.97789
+reference,matching baseline,Previous-year share,Poland,0.40433
+reference,matching baseline,Previous-year share,Portugal,4.6775
+reference,matching baseline,Previous-year share,Romania,1.5755
+reference,matching baseline,Previous-year share,Russia,0.33289
+reference,matching baseline,Previous-year share,Slovakia,0.80233
+reference,matching baseline,Previous-year share,Slovenia,2.17722
+reference,matching baseline,Previous-year share,South Africa,0.243
+reference,matching baseline,Previous-year share,South Korea,0.14
+reference,matching baseline,Previous-year share,Spain,1.99428
+reference,matching baseline,Previous-year share,Sweden,2.82617
+reference,matching baseline,Previous-year share,Switzerland,1.19422
+reference,matching baseline,Previous-year share,Taiwan,0.14789
+reference,matching baseline,Previous-year share,Thailand,0.31961
+reference,matching baseline,Previous-year share,Trinidad and Tobago,0.0005
+reference,matching baseline,Previous-year share,Turkey,1.64733
+reference,matching baseline,Previous-year share,Ukraine,0.36522
+reference,matching baseline,Previous-year share,United Kingdom,0.75317
+reference,matching baseline,Previous-year share,United States,0.39861
+reference,matching baseline,Previous-year share,Uzbekistan,0.4845
+reference,matching baseline,Previous-year share,Venezuela,1.19094
+reference,matching baseline,Previous-year share,Vietnam,2.53022
+reference,reference baseline,Last known share,Algeria,0.1525
+reference,reference baseline,Last known share,Argentina,1.28839
+reference,reference baseline,Last known share,Australia,0.77522
+reference,reference baseline,Last known share,Austria,3.28967
+reference,reference baseline,Last known share,Azerbaijan,1.89272
+reference,reference baseline,Last known share,Bangladesh,0.19744
+reference,reference baseline,Last known share,Belarus,0.07961
+reference,reference baseline,Last known share,Belgium,1.08461
+reference,reference baseline,Last known share,Brazil,2.18572
+reference,reference baseline,Last known share,Bulgaria,1.5505
+reference,reference baseline,Last known share,Canada,1.07167
+reference,reference baseline,Last known share,Chile,1.55928
+reference,reference baseline,Last known share,China,1.1355
+reference,reference baseline,Last known share,Colombia,2.51989
+reference,reference baseline,Last known share,Croatia,3.28494
+reference,reference baseline,Last known share,Czechia,0.90011
+reference,reference baseline,Last known share,Denmark,3.80572
+reference,reference baseline,Last known share,Ecuador,3.27789
+reference,reference baseline,Last known share,Egypt,0.54928
+reference,reference baseline,Last known share,Estonia,0.85506
+reference,reference baseline,Last known share,Finland,2.38861
+reference,reference baseline,Last known share,France,1.34922
+reference,reference baseline,Last known share,Germany,2.26344
+reference,reference baseline,Last known share,Greece,1.61878
+reference,reference baseline,Last known share,Hong Kong,0.0313
+reference,reference baseline,Last known share,Hungary,0.6125
+reference,reference baseline,Last known share,India,0.6155
+reference,reference baseline,Last known share,Indonesia,0.71217
+reference,reference baseline,Last known share,Iran,0.53239
+reference,reference baseline,Last known share,Iraq,4.697
+reference,reference baseline,Last known share,Ireland,2.23278
+reference,reference baseline,Last known share,Israel,0.27517
+reference,reference baseline,Last known share,Italy,2.1995
+reference,reference baseline,Last known share,Japan,0.50817
+reference,reference baseline,Last known share,Kazakhstan,0.66539
+reference,reference baseline,Last known share,Latvia,2.88394
+reference,reference baseline,Last known share,Lithuania,1.42367
+reference,reference baseline,Last known share,Luxembourg,0.97483
+reference,reference baseline,Last known share,Malaysia,1.05172
+reference,reference baseline,Last known share,Mexico,0.8465
+reference,reference baseline,Last known share,Morocco,1.14467
+reference,reference baseline,Last known share,Netherlands,0.67567
+reference,reference baseline,Last known share,New Zealand,1.5205
+reference,reference baseline,Last known share,North Macedonia,4.10778
+reference,reference baseline,Last known share,Norway,3.00644
+reference,reference baseline,Last known share,Pakistan,1.56728
+reference,reference baseline,Last known share,Peru,2.03844
+reference,reference baseline,Last known share,Philippines,1.361
+reference,reference baseline,Last known share,Poland,1.01061
+reference,reference baseline,Last known share,Portugal,5.26228
+reference,reference baseline,Last known share,Romania,1.73989
+reference,reference baseline,Last known share,Russia,0.31439
+reference,reference baseline,Last known share,Slovakia,0.97661
+reference,reference baseline,Last known share,Slovenia,2.02394
+reference,reference baseline,Last known share,South Africa,0.31122
+reference,reference baseline,Last known share,South Korea,0.24056
+reference,reference baseline,Last known share,Spain,2.34433
+reference,reference baseline,Last known share,Sweden,4.09861
+reference,reference baseline,Last known share,Switzerland,1.79661
+reference,reference baseline,Last known share,Taiwan,0.24817
+reference,reference baseline,Last known share,Thailand,0.77939
+reference,reference baseline,Last known share,Trinidad and Tobago,0.0005
+reference,reference baseline,Last known share,Turkey,1.36044
+reference,reference baseline,Last known share,Ukraine,0.42528
+reference,reference baseline,Last known share,United Kingdom,1.72117
+reference,reference baseline,Last known share,United States,0.88939
+reference,reference baseline,Last known share,Uzbekistan,0.68417
+reference,reference baseline,Last known share,Venezuela,1.14439
+reference,reference baseline,Last known share,Vietnam,4.25417
+reference,reference baseline,Training mean,Algeria,10.20366
+reference,reference baseline,Training mean,Argentina,1.73739
+reference,reference baseline,Training mean,Australia,5.23755
+reference,reference baseline,Training mean,Austria,21.65611
+reference,reference baseline,Training mean,Azerbaijan,6.25889
+reference,reference baseline,Training mean,Bangladesh,9.38922
+reference,reference baseline,Training mean,Belarus,10.15561
+reference,reference baseline,Training mean,Belgium,6.95389
+reference,reference baseline,Training mean,Brazil,31.72445
+reference,reference baseline,Training mean,Bulgaria,4.08339
+reference,reference baseline,Training mean,Canada,18.05789
+reference,reference baseline,Training mean,Chile,10.75011
+reference,reference baseline,Training mean,China,2.81595
+reference,reference baseline,Training mean,Colombia,20.06834
+reference,reference baseline,Training mean,Croatia,9.67961
+reference,reference baseline,Training mean,Czechia,6.44594
+reference,reference baseline,Training mean,Denmark,8.36738
+reference,reference baseline,Training mean,Ecuador,9.73261
+reference,reference baseline,Training mean,Egypt,5.41311
+reference,reference baseline,Training mean,Estonia,6.96744
+reference,reference baseline,Training mean,Finland,11.41678
+reference,reference baseline,Training mean,France,2.33767
+reference,reference baseline,Training mean,Germany,3.79471
+reference,reference baseline,Training mean,Greece,4.15678
+reference,reference baseline,Training mean,Hong Kong,10.50279
+reference,reference baseline,Training mean,Hungary,7.35922
+reference,reference baseline,Training mean,India,3.32755
+reference,reference baseline,Training mean,Indonesia,6.19627
+reference,reference baseline,Training mean,Iran,8.91211
+reference,reference baseline,Training mean,Iraq,9.97996
+reference,reference baseline,Training mean,Ireland,4.38889
+reference,reference baseline,Training mean,Israel,9.79483
+reference,reference baseline,Training mean,Italy,4.12556
+reference,reference baseline,Training mean,Japan,4.30194
+reference,reference baseline,Training mean,Kazakhstan,6.37277
+reference,reference baseline,Training mean,Latvia,10.67106
+reference,reference baseline,Training mean,Lithuania,5.57561
+reference,reference baseline,Training mean,Luxembourg,7.32372
+reference,reference baseline,Training mean,Malaysia,7.01011
+reference,reference baseline,Training mean,Mexico,4.83222
+reference,reference baseline,Training mean,Morocco,6.48689
+reference,reference baseline,Training mean,Netherlands,7.30894
+reference,reference baseline,Training mean,New Zealand,26.26789
+reference,reference baseline,Training mean,North Macedonia,3.62554
+reference,reference baseline,Training mean,Norway,57.83684
+reference,reference baseline,Training mean,Pakistan,1.78194
+reference,reference baseline,Training mean,Peru,19.47789
+reference,reference baseline,Training mean,Philippines,5.14245
+reference,reference baseline,Training mean,Poland,6.99327
+reference,reference baseline,Training mean,Portugal,10.05933
+reference,reference baseline,Training mean,Romania,3.20321
+reference,reference baseline,Training mean,Russia,4.21627
+reference,reference baseline,Training mean,Slovakia,2.36789
+reference,reference baseline,Training mean,Slovenia,4.56745
+reference,reference baseline,Training mean,South Africa,9.55561
+reference,reference baseline,Training mean,South Korea,9.50794
+reference,reference baseline,Training mean,Spain,4.32545
+reference,reference baseline,Training mean,Sweden,27.38661
+reference,reference baseline,Training mean,Switzerland,19.86239
+reference,reference baseline,Training mean,Taiwan,8.67289
+reference,reference baseline,Training mean,Thailand,6.79427
+reference,reference baseline,Training mean,Trinidad and Tobago,10.66876
+reference,reference baseline,Training mean,Turkey,2.07931
+reference,reference baseline,Training mean,Ukraine,8.05222
+reference,reference baseline,Training mean,United Kingdom,5.64417
+reference,reference baseline,Training mean,United States,4.40527
+reference,reference baseline,Training mean,Uzbekistan,7.138
+reference,reference baseline,Training mean,Venezuela,12.20139
+reference,reference baseline,Training mean,Vietnam,8.72595

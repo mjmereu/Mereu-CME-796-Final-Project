@@ -1,0 +1,206 @@
+country,year,actual,predicted,lag1,Q,variant,featset,fold,model,seed
+Algeria,2016,0.146,0.32972134311282086,0.097,Q1,change,hybrid,4,Ridge,42
+Algeria,2017,0.247,0.3380363596560016,0.146,Q1,change,hybrid,4,Ridge,42
+Algeria,2018,0.288,0.2720080656261256,0.247,Q1,change,hybrid,4,Ridge,42
+Argentina,2016,10.172,11.02781797387837,10.893,Q1,change,hybrid,4,Ridge,42
+Argentina,2017,10.979,10.677506252289433,10.172,Q1,change,hybrid,4,Ridge,42
+Argentina,2018,11.332,11.629230812184591,10.979,Q1,change,hybrid,4,Ridge,42
+Australia,2016,7.186,6.935788398784712,6.282,Q1,change,hybrid,4,Ridge,42
+Australia,2017,6.743,7.195283587413878,7.186,Q1,change,hybrid,4,Ridge,42
+Australia,2018,8.278,7.706174947721522,6.743,Q1,change,hybrid,4,Ridge,42
+Austria,2016,35.699,35.5697330378429,35.003,Q1,change,hybrid,4,Ridge,42
+Austria,2017,34.538,34.90776549381848,35.699,Q1,change,hybrid,4,Ridge,42
+Austria,2018,34.528,34.71961298918648,34.538,Q1,change,hybrid,4,Ridge,42
+Azerbaijan,2016,3.331,3.315714268263058,2.747,Q1,change,hybrid,4,Ridge,42
+Azerbaijan,2017,3.035,3.503407348688628,3.331,Q1,change,hybrid,4,Ridge,42
+Azerbaijan,2018,3.066,3.267796036783049,3.035,Q1,change,hybrid,4,Ridge,42
+Bangladesh,2016,0.773,0.9251877727431901,0.773,Q1,change,hybrid,4,Ridge,42
+Bangladesh,2017,0.852,0.8956339191216753,0.773,Q1,change,hybrid,4,Ridge,42
+Bangladesh,2018,0.707,0.8147674716482,0.852,Q1,change,hybrid,4,Ridge,42
+Belarus,2016,0.422,0.566121769882081,0.357,Q1,change,hybrid,4,Ridge,42
+Belarus,2017,0.763,0.7510755729955192,0.422,Q1,change,hybrid,4,Ridge,42
+Belarus,2018,0.626,0.6793052645155838,0.763,Q1,change,hybrid,4,Ridge,42
+Belgium,2016,6.483,9.750327402235236,6.798,Q1,change,hybrid,4,Ridge,42
+Belgium,2017,7.061,6.4395327394894,6.483,Q1,change,hybrid,4,Ridge,42
+Belgium,2018,7.538,4.604917785547967,7.061,Q1,change,hybrid,4,Ridge,42
+Brazil,2016,42.978,42.54432575980319,40.034,Q1,change,hybrid,4,Ridge,42
+Brazil,2017,42.651,42.76188730177736,42.978,Q1,change,hybrid,4,Ridge,42
+Brazil,2018,45.428,45.031213179548544,42.651,Q1,change,hybrid,4,Ridge,42
+Bulgaria,2016,9.809,11.43072055850005,11.299,Q1,change,hybrid,4,Ridge,42
+Bulgaria,2017,8.443,8.431947861348252,9.809,Q1,change,hybrid,4,Ridge,42
+Bulgaria,2018,12.589,11.543956231857601,8.443,Q1,change,hybrid,4,Ridge,42
+Canada,2016,29.699,29.556226178136242,28.815,Q1,change,hybrid,4,Ridge,42
+Canada,2017,29.773,29.67047045442648,29.699,Q1,change,hybrid,4,Ridge,42
+Canada,2018,28.892,29.082306660992664,29.773,Q1,change,hybrid,4,Ridge,42
+Chile,2016,20.18,20.93878666930793,21.905,Q1,change,hybrid,4,Ridge,42
+Chile,2017,22.318,21.602233377413512,20.18,Q1,change,hybrid,4,Ridge,42
+Chile,2018,24.334,23.691068897021268,22.318,Q1,change,hybrid,4,Ridge,42
+China,2016,11.726,11.526207984188018,10.833,Q1,change,hybrid,4,Ridge,42
+China,2017,12.292,12.116908939344516,11.726,Q1,change,hybrid,4,Ridge,42
+China,2018,12.862,12.684948435301305,12.292,Q1,change,hybrid,4,Ridge,42
+Colombia,2016,25.639,26.05784250444666,27.785,Q1,change,hybrid,4,Ridge,42
+Colombia,2017,30.292,28.63446003394375,25.639,Q1,change,hybrid,4,Ridge,42
+Colombia,2018,29.727,29.930019826903745,30.292,Q1,change,hybrid,4,Ridge,42
+Croatia,2016,23.881,23.517374314295342,22.672,Q1,change,hybrid,4,Ridge,42
+Croatia,2017,20.28,21.883288624799476,23.881,Q1,change,hybrid,4,Ridge,42
+Croatia,2018,27.056,24.49137858985222,20.28,Q1,change,hybrid,4,Ridge,42
+Czechia,2016,6.7,6.090162776813286,6.633,Q1,change,hybrid,4,Ridge,42
+Czechia,2017,6.5,7.5401436708873915,6.7,Q1,change,hybrid,4,Ridge,42
+Czechia,2018,6.36,7.0665586757408825,6.5,Q1,change,hybrid,4,Ridge,42
+Denmark,2016,27.455,28.04423559017681,28.598,Q1,change,hybrid,4,Ridge,42
+Denmark,2017,32.162,30.727819743914857,27.455,Q1,change,hybrid,4,Ridge,42
+Denmark,2018,30.938,31.59349378905689,32.162,Q1,change,hybrid,4,Ridge,42
+Ecuador,2016,23.698,22.119181929856325,19.69,Q1,change,hybrid,4,Ridge,42
+Ecuador,2017,28.489,26.72655679573016,23.698,Q1,change,hybrid,4,Ridge,42
+Ecuador,2018,27.487,27.711621468175224,28.489,Q1,change,hybrid,4,Ridge,42
+Egypt,2016,4.131,4.250379161502479,4.329,Q1,change,hybrid,4,Ridge,42
+Egypt,2017,3.87,4.045751421867703,4.131,Q1,change,hybrid,4,Ridge,42
+Egypt,2018,4.082,4.093764642220962,3.87,Q1,change,hybrid,4,Ridge,42
+Estonia,2016,6.731,6.949929382239008,6.9,Q1,change,hybrid,4,Ridge,42
+Estonia,2017,7.134,6.917962159326873,6.731,Q1,change,hybrid,4,Ridge,42
+Estonia,2018,8.033,7.818533826342991,7.134,Q1,change,hybrid,4,Ridge,42
+Finland,2016,26.694,26.560549197870454,28.262,Q1,change,hybrid,4,Ridge,42
+Finland,2017,28.758,28.293782779323838,26.694,Q1,change,hybrid,4,Ridge,42
+Finland,2018,28.736,28.60487579708316,28.758,Q1,change,hybrid,4,Ridge,42
+France,2016,10.783,8.064223993756887,9.986,Q1,change,hybrid,4,Ridge,42
+France,2017,10.245,9.788432136275889,10.783,Q1,change,hybrid,4,Ridge,42
+France,2018,11.961,11.96834724517152,10.245,Q1,change,hybrid,4,Ridge,42
+Germany,2016,14.66,14.645492714335202,14.878,Q1,change,hybrid,4,Ridge,42
+Germany,2017,16.246,15.507189223908428,14.66,Q1,change,hybrid,4,Ridge,42
+Germany,2018,17.135,17.158025729650582,16.246,Q1,change,hybrid,4,Ridge,42
+Greece,2016,13.663,13.791255959276844,13.46,Q1,change,hybrid,4,Ridge,42
+Greece,2017,12.054,12.820940804030187,13.663,Q1,change,hybrid,4,Ridge,42
+Greece,2018,13.841,13.182541359982316,12.054,Q1,change,hybrid,4,Ridge,42
+Hong Kong,2016,0.102,0.40483988369345053,0.085,Q1,change,hybrid,4,Ridge,42
+Hong Kong,2017,0.114,0.3326003602997331,0.102,Q1,change,hybrid,4,Ridge,42
+Hong Kong,2018,0.123,0.4576093222467108,0.114,Q1,change,hybrid,4,Ridge,42
+Hungary,2016,4.676,4.645626188065476,4.698,Q1,change,hybrid,4,Ridge,42
+Hungary,2017,4.567,4.073134251604133,4.676,Q1,change,hybrid,4,Ridge,42
+Hungary,2018,4.958,4.606268487988692,4.567,Q1,change,hybrid,4,Ridge,42
+India,2016,7.096,7.259685493633045,7.282,Q1,change,hybrid,4,Ridge,42
+India,2017,7.605,7.4519525423083275,7.096,Q1,change,hybrid,4,Ridge,42
+India,2018,8.069,7.92454351089939,7.605,Q1,change,hybrid,4,Ridge,42
+Indonesia,2016,5.7,4.989238556400192,3.919,Q1,change,hybrid,4,Ridge,42
+Indonesia,2017,5.551,5.775790828675534,5.7,Q1,change,hybrid,4,Ridge,42
+Indonesia,2018,7.851,6.784790699780746,5.551,Q1,change,hybrid,4,Ridge,42
+Iran,2016,1.452,1.637313316841031,1.316,Q1,change,hybrid,4,Ridge,42
+Iran,2017,1.574,1.7195308177976165,1.452,Q1,change,hybrid,4,Ridge,42
+Iran,2018,0.929,1.4431387183005122,1.574,Q1,change,hybrid,4,Ridge,42
+Iraq,2018,0.96,1.1509678431042822,0.994,Q1,change,hybrid,4,Ridge,42
+Ireland,2016,11.984,12.762138110759707,13.121,Q1,change,hybrid,4,Ridge,42
+Ireland,2017,14.194,13.533320411202803,11.984,Q1,change,hybrid,4,Ridge,42
+Ireland,2018,15.684,15.36239422780438,14.194,Q1,change,hybrid,4,Ridge,42
+Israel,2016,1.841,1.8613227363992473,1.35,Q1,change,hybrid,4,Ridge,42
+Israel,2017,1.838,2.118556678968516,1.841,Q1,change,hybrid,4,Ridge,42
+Israel,2018,1.996,2.196000711543581,1.838,Q1,change,hybrid,4,Ridge,42
+Italy,2016,17.232,17.496055648145425,17.51,Q1,change,hybrid,4,Ridge,42
+Italy,2017,16.371,16.877226922538817,17.232,Q1,change,hybrid,4,Ridge,42
+Italy,2018,17.727,17.28825916555578,16.371,Q1,change,hybrid,4,Ridge,42
+Japan,2016,8.07,8.72191442767666,8.143,Q1,change,hybrid,4,Ridge,42
+Japan,2017,8.739,9.019829248604205,8.07,Q1,change,hybrid,4,Ridge,42
+Japan,2018,9.424,9.932454221399874,8.739,Q1,change,hybrid,4,Ridge,42
+Kazakhstan,2016,4.448,4.184761620285923,3.962,Q1,change,hybrid,4,Ridge,42
+Kazakhstan,2017,3.99,4.261221455925829,4.448,Q1,change,hybrid,4,Ridge,42
+Kazakhstan,2018,3.593,3.9647504227046193,3.99,Q1,change,hybrid,4,Ridge,42
+Latvia,2016,22.236,21.334627148525527,19.562,Q1,change,hybrid,4,Ridge,42
+Latvia,2017,30.942,27.987392836466334,22.236,Q1,change,hybrid,4,Ridge,42
+Latvia,2018,23.443,26.89741570831925,30.942,Q1,change,hybrid,4,Ridge,42
+Lithuania,2016,9.966,9.649350032085142,8.653,Q1,change,hybrid,4,Ridge,42
+Lithuania,2017,11.26,10.881625164461944,9.966,Q1,change,hybrid,4,Ridge,42
+Lithuania,2018,10.193,10.950277687943434,11.26,Q1,change,hybrid,4,Ridge,42
+Luxembourg,2016,5.434,5.676443740066103,5.03,Q1,change,hybrid,4,Ridge,42
+Luxembourg,2017,6.696,6.404111347879145,5.434,Q1,change,hybrid,4,Ridge,42
+Luxembourg,2018,7.141,7.237323271389819,6.696,Q1,change,hybrid,4,Ridge,42
+Malaysia,2016,5.234,4.771006333521511,4.051,Q1,change,hybrid,4,Ridge,42
+Malaysia,2017,6.662,6.107702009865038,5.234,Q1,change,hybrid,4,Ridge,42
+Malaysia,2018,6.672,6.837374050535419,6.662,Q1,change,hybrid,4,Ridge,42
+Mexico,2016,5.911,6.125182571122555,5.891,Q1,change,hybrid,4,Ridge,42
+Mexico,2017,6.116,6.307333793115104,5.911,Q1,change,hybrid,4,Ridge,42
+Mexico,2018,6.611,6.862302759665781,6.116,Q1,change,hybrid,4,Ridge,42
+Morocco,2016,5.583,5.662352238925271,5.377,Q1,change,hybrid,4,Ridge,42
+Morocco,2017,5.276,5.53082422854807,5.583,Q1,change,hybrid,4,Ridge,42
+Morocco,2018,7.095,6.314793739106367,5.276,Q1,change,hybrid,4,Ridge,42
+Netherlands,2016,4.318,4.673167651889447,4.163,Q1,change,hybrid,4,Ridge,42
+Netherlands,2017,5.011,5.060542454629914,4.318,Q1,change,hybrid,4,Ridge,42
+Netherlands,2018,5.75,5.9232149809085906,5.011,Q1,change,hybrid,4,Ridge,42
+New Zealand,2016,38.975,38.81881732809509,38.142,Q1,change,hybrid,4,Ridge,42
+New Zealand,2017,37.033,37.49246886098735,38.975,Q1,change,hybrid,4,Ridge,42
+New Zealand,2018,38.037,37.85926444179303,37.033,Q1,change,hybrid,4,Ridge,42
+North Macedonia,2016,18.149,18.494721403729358,18.577,Q1,change,hybrid,4,Ridge,42
+North Macedonia,2017,11.817,14.997441407886011,18.149,Q1,change,hybrid,4,Ridge,42
+North Macedonia,2018,17.791,15.241910058822816,11.817,Q1,change,hybrid,4,Ridge,42
+Norway,2016,70.526,71.16760391882579,69.148,Q1,change,hybrid,4,Ridge,42
+Norway,2017,70.312,70.12139995161685,70.526,Q1,change,hybrid,4,Ridge,42
+Norway,2018,69.601,69.21569929813082,70.312,Q1,change,hybrid,4,Ridge,42
+Pakistan,2016,11.015,11.271975498102204,11.175,Q1,change,hybrid,4,Ridge,42
+Pakistan,2017,9.592,10.708076805981289,11.015,Q1,change,hybrid,4,Ridge,42
+Pakistan,2018,9.339,9.715240195173754,9.592,Q1,change,hybrid,4,Ridge,42
+Peru,2016,24.635,25.049098811987992,25.961,Q1,change,hybrid,4,Ridge,42
+Peru,2017,28.802,27.32852376395149,24.635,Q1,change,hybrid,4,Ridge,42
+Peru,2018,29.432,29.211979642427,28.802,Q1,change,hybrid,4,Ridge,42
+Philippines,2016,13.009,13.158800319045614,13.525,Q1,change,hybrid,4,Ridge,42
+Philippines,2017,12.526,12.650558112488513,13.009,Q1,change,hybrid,4,Ridge,42
+Philippines,2018,12.231,12.444755693967913,12.526,Q1,change,hybrid,4,Ridge,42
+Poland,2016,6.05,6.396593392672661,6.562,Q1,change,hybrid,4,Ridge,42
+Poland,2017,6.191,6.2366467193050035,6.05,Q1,change,hybrid,4,Ridge,42
+Poland,2018,5.851,6.192043813711407,6.191,Q1,change,hybrid,4,Ridge,42
+Portugal,2016,29.276,27.616208053199617,24.459,Q1,change,hybrid,4,Ridge,42
+Portugal,2017,21.442,24.47234181027862,29.276,Q1,change,hybrid,4,Ridge,42
+Portugal,2018,26.878,24.85343058288411,21.442,Q1,change,hybrid,4,Ridge,42
+Romania,2016,19.693,19.522971245142422,18.997,Q1,change,hybrid,4,Ridge,42
+Romania,2017,17.503,18.479524950534703,19.693,Q1,change,hybrid,4,Ridge,42
+Romania,2018,18.401,18.141058200833506,17.503,Q1,change,hybrid,4,Ridge,42
+Russia,2016,6.147,5.939312264505008,5.737,Q1,change,hybrid,4,Ridge,42
+Russia,2017,6.101,6.266162767522316,6.147,Q1,change,hybrid,4,Ridge,42
+Russia,2018,6.031,5.953952788936161,6.101,Q1,change,hybrid,4,Ridge,42
+Slovakia,2016,10.976,10.193936444891781,10.29,Q1,change,hybrid,4,Ridge,42
+Slovakia,2017,10.269,9.853966050038782,10.976,Q1,change,hybrid,4,Ridge,42
+Slovakia,2018,9.377,9.698528903888812,10.269,Q1,change,hybrid,4,Ridge,42
+Slovenia,2016,17.387,16.307524292794497,16.312,Q1,change,hybrid,4,Ridge,42
+Slovenia,2017,15.197,17.02340363293428,17.387,Q1,change,hybrid,4,Ridge,42
+Slovenia,2018,18.003,15.906571091809456,15.197,Q1,change,hybrid,4,Ridge,42
+South Africa,2016,1.571,1.7644933931151447,1.356,Q1,change,hybrid,4,Ridge,42
+South Africa,2017,2.29,2.0997183642369714,1.571,Q1,change,hybrid,4,Ridge,42
+South Africa,2018,2.408,2.5241467096907604,2.29,Q1,change,hybrid,4,Ridge,42
+South Korea,2016,1.541,1.1957419235582645,1.351,Q1,change,hybrid,4,Ridge,42
+South Korea,2017,1.835,1.1993025299546436,1.541,Q1,change,hybrid,4,Ridge,42
+South Korea,2018,2.304,1.5367555955194305,1.835,Q1,change,hybrid,4,Ridge,42
+Spain,2016,18.61,18.454332674457426,17.508,Q1,change,hybrid,4,Ridge,42
+Spain,2017,15.682,16.712239740855992,18.61,Q1,change,hybrid,4,Ridge,42
+Spain,2018,18.231,17.121520206920035,15.682,Q1,change,hybrid,4,Ridge,42
+Sweden,2016,42.112,44.45214770856023,46.612,Q1,change,hybrid,4,Ridge,42
+Sweden,2017,43.363,43.99308577560395,42.112,Q1,change,hybrid,4,Ridge,42
+Sweden,2018,42.241,43.98196611335268,43.363,Q1,change,hybrid,4,Ridge,42
+Switzerland,2016,32.582,32.470890310717,33.335,Q1,change,hybrid,4,Ridge,42
+Switzerland,2017,32.481,31.988987827399782,32.582,Q1,change,hybrid,4,Ridge,42
+Switzerland,2018,32.541,35.17610386427525,32.481,Q1,change,hybrid,4,Ridge,42
+Taiwan,2016,2.256,1.9156521884668831,1.833,Q1,change,hybrid,4,Ridge,42
+Taiwan,2017,2.183,1.7603636046472018,2.256,Q1,change,hybrid,4,Ridge,42
+Taiwan,2018,2.179,3.000870548927582,2.183,Q1,change,hybrid,4,Ridge,42
+Thailand,2016,4.727,4.5968750078078155,4.316,Q1,change,hybrid,4,Ridge,42
+Thailand,2017,5.459,5.174619484824061,4.727,Q1,change,hybrid,4,Ridge,42
+Thailand,2018,6.558,6.0659569575691075,5.459,Q1,change,hybrid,4,Ridge,42
+Trinidad and Tobago,2016,0.008,0.34150565271094546,0.007,Q1,change,hybrid,4,Ridge,42
+Trinidad and Tobago,2017,0.007,0.0,0.008,Q1,change,hybrid,4,Ridge,42
+Trinidad and Tobago,2018,0.007,0.15835390268837649,0.007,Q1,change,hybrid,4,Ridge,42
+Turkey,2016,14.547,14.353540976839858,14.111,Q1,change,hybrid,4,Ridge,42
+Turkey,2017,13.24,13.763407657202556,14.547,Q1,change,hybrid,4,Ridge,42
+Turkey,2018,14.941,14.27119420197101,13.24,Q1,change,hybrid,4,Ridge,42
+Ukraine,2016,2.408,0.2029440770095816,1.953,Q1,change,hybrid,4,Ridge,42
+Ukraine,2017,3.029,4.1763635452842145,2.408,Q1,change,hybrid,4,Ridge,42
+Ukraine,2018,3.462,2.254591823832063,3.029,Q1,change,hybrid,4,Ridge,42
+United Kingdom,2016,11.043,11.436169262696545,10.982,Q1,change,hybrid,4,Ridge,42
+United Kingdom,2017,12.913,12.283828643340613,11.043,Q1,change,hybrid,4,Ridge,42
+United Kingdom,2018,14.488,13.768696967754346,12.913,Q1,change,hybrid,4,Ridge,42
+United States,2016,8.285,8.10857610967226,7.469,Q1,change,hybrid,4,Ridge,42
+United States,2017,9.082,8.83258692465422,8.285,Q1,change,hybrid,4,Ridge,42
+United States,2018,8.964,8.901720576720223,9.082,Q1,change,hybrid,4,Ridge,42
+Uzbekistan,2016,3.568,3.483640503765769,3.013,Q1,change,hybrid,4,Ridge,42
+Uzbekistan,2017,3.972,3.798347344094494,3.568,Q1,change,hybrid,4,Ridge,42
+Uzbekistan,2018,2.927,3.58494677178571,3.972,Q1,change,hybrid,4,Ridge,42
+Venezuela,2016,20.002,20.63145824924629,20.806,Q1,change,hybrid,4,Ridge,42
+Venezuela,2017,21.94,21.061271800791317,20.002,Q1,change,hybrid,4,Ridge,42
+Venezuela,2018,24.067,23.266104038038417,21.94,Q1,change,hybrid,4,Ridge,42
+Vietnam,2016,19.182,18.760607942616033,18.647,Q1,change,hybrid,4,Ridge,42
+Vietnam,2017,24.208,22.082802052297115,19.182,Q1,change,hybrid,4,Ridge,42
+Vietnam,2018,20.762,21.469550621501206,24.208,Q1,change,hybrid,4,Ridge,42

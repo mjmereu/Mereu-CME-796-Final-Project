@@ -1,0 +1,477 @@
+group,model,country,Acc
+hybrid,Logit,Algeria,1.0
+hybrid,Logit,Argentina,0.94118
+hybrid,Logit,Australia,0.88235
+hybrid,Logit,Austria,1.0
+hybrid,Logit,Azerbaijan,0.88235
+hybrid,Logit,Bangladesh,1.0
+hybrid,Logit,Belarus,1.0
+hybrid,Logit,Belgium,1.0
+hybrid,Logit,Brazil,1.0
+hybrid,Logit,Bulgaria,0.52941
+hybrid,Logit,Canada,1.0
+hybrid,Logit,Chile,1.0
+hybrid,Logit,China,0.82353
+hybrid,Logit,Colombia,1.0
+hybrid,Logit,Croatia,1.0
+hybrid,Logit,Czechia,1.0
+hybrid,Logit,Denmark,1.0
+hybrid,Logit,Ecuador,1.0
+hybrid,Logit,Egypt,0.82353
+hybrid,Logit,Estonia,0.82353
+hybrid,Logit,Finland,1.0
+hybrid,Logit,France,0.94118
+hybrid,Logit,Germany,0.82353
+hybrid,Logit,Greece,0.82353
+hybrid,Logit,Hong Kong,1.0
+hybrid,Logit,Hungary,1.0
+hybrid,Logit,India,0.70588
+hybrid,Logit,Indonesia,1.0
+hybrid,Logit,Iran,0.94118
+hybrid,Logit,Ireland,0.76471
+hybrid,Logit,Israel,1.0
+hybrid,Logit,Italy,1.0
+hybrid,Logit,Japan,0.47059
+hybrid,Logit,Kazakhstan,1.0
+hybrid,Logit,Latvia,1.0
+hybrid,Logit,Lithuania,0.70588
+hybrid,Logit,Luxembourg,1.0
+hybrid,Logit,Malaysia,1.0
+hybrid,Logit,Mexico,0.82353
+hybrid,Logit,Morocco,1.0
+hybrid,Logit,Netherlands,0.94118
+hybrid,Logit,New Zealand,1.0
+hybrid,Logit,North Macedonia,0.94118
+hybrid,Logit,Norway,1.0
+hybrid,Logit,Pakistan,0.70588
+hybrid,Logit,Peru,1.0
+hybrid,Logit,Philippines,0.94118
+hybrid,Logit,Poland,1.0
+hybrid,Logit,Portugal,1.0
+hybrid,Logit,Romania,1.0
+hybrid,Logit,Russia,0.58824
+hybrid,Logit,Slovakia,0.70588
+hybrid,Logit,Slovenia,1.0
+hybrid,Logit,South Africa,1.0
+hybrid,Logit,South Korea,1.0
+hybrid,Logit,Spain,1.0
+hybrid,Logit,Sweden,1.0
+hybrid,Logit,Switzerland,1.0
+hybrid,Logit,Taiwan,1.0
+hybrid,Logit,Thailand,1.0
+hybrid,Logit,Trinidad and Tobago,1.0
+hybrid,Logit,Turkey,1.0
+hybrid,Logit,Ukraine,1.0
+hybrid,Logit,United Kingdom,0.82353
+hybrid,Logit,United States,0.11765
+hybrid,Logit,Uzbekistan,1.0
+hybrid,Logit,Venezuela,1.0
+hybrid,Logit,Vietnam,1.0
+hybrid,RF,Algeria,1.0
+hybrid,RF,Argentina,0.94118
+hybrid,RF,Australia,0.81176
+hybrid,RF,Austria,1.0
+hybrid,RF,Azerbaijan,0.83529
+hybrid,RF,Bangladesh,1.0
+hybrid,RF,Belarus,1.0
+hybrid,RF,Belgium,0.98824
+hybrid,RF,Brazil,1.0
+hybrid,RF,Bulgaria,0.6
+hybrid,RF,Canada,1.0
+hybrid,RF,Chile,1.0
+hybrid,RF,China,0.87059
+hybrid,RF,Colombia,1.0
+hybrid,RF,Croatia,1.0
+hybrid,RF,Czechia,0.98824
+hybrid,RF,Denmark,1.0
+hybrid,RF,Ecuador,1.0
+hybrid,RF,Egypt,0.70588
+hybrid,RF,Estonia,0.83529
+hybrid,RF,Finland,1.0
+hybrid,RF,France,0.94118
+hybrid,RF,Germany,0.75294
+hybrid,RF,Greece,0.8
+hybrid,RF,Hong Kong,1.0
+hybrid,RF,Hungary,1.0
+hybrid,RF,India,0.41176
+hybrid,RF,Indonesia,1.0
+hybrid,RF,Iran,1.0
+hybrid,RF,Ireland,0.78824
+hybrid,RF,Israel,1.0
+hybrid,RF,Italy,1.0
+hybrid,RF,Japan,0.57647
+hybrid,RF,Kazakhstan,0.87059
+hybrid,RF,Latvia,1.0
+hybrid,RF,Lithuania,0.81176
+hybrid,RF,Luxembourg,1.0
+hybrid,RF,Malaysia,1.0
+hybrid,RF,Mexico,0.67059
+hybrid,RF,Morocco,1.0
+hybrid,RF,Netherlands,0.94118
+hybrid,RF,New Zealand,1.0
+hybrid,RF,North Macedonia,1.0
+hybrid,RF,Norway,1.0
+hybrid,RF,Pakistan,0.74118
+hybrid,RF,Peru,1.0
+hybrid,RF,Philippines,0.94118
+hybrid,RF,Poland,0.94118
+hybrid,RF,Portugal,1.0
+hybrid,RF,Romania,1.0
+hybrid,RF,Russia,0.62353
+hybrid,RF,Slovakia,0.71765
+hybrid,RF,Slovenia,1.0
+hybrid,RF,South Africa,1.0
+hybrid,RF,South Korea,1.0
+hybrid,RF,Spain,1.0
+hybrid,RF,Sweden,1.0
+hybrid,RF,Switzerland,1.0
+hybrid,RF,Taiwan,1.0
+hybrid,RF,Thailand,1.0
+hybrid,RF,Trinidad and Tobago,1.0
+hybrid,RF,Turkey,1.0
+hybrid,RF,Ukraine,1.0
+hybrid,RF,United Kingdom,0.81176
+hybrid,RF,United States,0.72941
+hybrid,RF,Uzbekistan,1.0
+hybrid,RF,Venezuela,1.0
+hybrid,RF,Vietnam,1.0
+hybrid,XGB,Algeria,1.0
+hybrid,XGB,Argentina,0.97647
+hybrid,XGB,Australia,0.85882
+hybrid,XGB,Austria,1.0
+hybrid,XGB,Azerbaijan,0.8
+hybrid,XGB,Bangladesh,1.0
+hybrid,XGB,Belarus,1.0
+hybrid,XGB,Belgium,0.96471
+hybrid,XGB,Brazil,1.0
+hybrid,XGB,Bulgaria,0.6
+hybrid,XGB,Canada,1.0
+hybrid,XGB,Chile,1.0
+hybrid,XGB,China,0.89412
+hybrid,XGB,Colombia,1.0
+hybrid,XGB,Croatia,1.0
+hybrid,XGB,Czechia,1.0
+hybrid,XGB,Denmark,1.0
+hybrid,XGB,Ecuador,1.0
+hybrid,XGB,Egypt,0.70588
+hybrid,XGB,Estonia,0.74118
+hybrid,XGB,Finland,1.0
+hybrid,XGB,France,0.94118
+hybrid,XGB,Germany,0.72941
+hybrid,XGB,Greece,0.8
+hybrid,XGB,Hong Kong,1.0
+hybrid,XGB,Hungary,1.0
+hybrid,XGB,India,0.44706
+hybrid,XGB,Indonesia,1.0
+hybrid,XGB,Iran,1.0
+hybrid,XGB,Ireland,0.8
+hybrid,XGB,Israel,1.0
+hybrid,XGB,Italy,1.0
+hybrid,XGB,Japan,0.75294
+hybrid,XGB,Kazakhstan,0.82353
+hybrid,XGB,Latvia,1.0
+hybrid,XGB,Lithuania,0.82353
+hybrid,XGB,Luxembourg,0.95294
+hybrid,XGB,Malaysia,1.0
+hybrid,XGB,Mexico,0.84706
+hybrid,XGB,Morocco,0.98824
+hybrid,XGB,Netherlands,0.94118
+hybrid,XGB,New Zealand,1.0
+hybrid,XGB,North Macedonia,1.0
+hybrid,XGB,Norway,1.0
+hybrid,XGB,Pakistan,0.82353
+hybrid,XGB,Peru,1.0
+hybrid,XGB,Philippines,0.94118
+hybrid,XGB,Poland,0.97647
+hybrid,XGB,Portugal,1.0
+hybrid,XGB,Romania,1.0
+hybrid,XGB,Russia,0.55294
+hybrid,XGB,Slovakia,0.70588
+hybrid,XGB,Slovenia,1.0
+hybrid,XGB,South Africa,1.0
+hybrid,XGB,South Korea,1.0
+hybrid,XGB,Spain,1.0
+hybrid,XGB,Sweden,1.0
+hybrid,XGB,Switzerland,1.0
+hybrid,XGB,Taiwan,1.0
+hybrid,XGB,Thailand,1.0
+hybrid,XGB,Trinidad and Tobago,1.0
+hybrid,XGB,Turkey,1.0
+hybrid,XGB,Ukraine,1.0
+hybrid,XGB,United Kingdom,0.87059
+hybrid,XGB,United States,0.64706
+hybrid,XGB,Uzbekistan,1.0
+hybrid,XGB,Venezuela,1.0
+hybrid,XGB,Vietnam,1.0
+lag-only,Logit,Algeria,1.0
+lag-only,Logit,Argentina,0.94118
+lag-only,Logit,Australia,0.88235
+lag-only,Logit,Austria,1.0
+lag-only,Logit,Azerbaijan,0.82353
+lag-only,Logit,Bangladesh,1.0
+lag-only,Logit,Belarus,1.0
+lag-only,Logit,Belgium,1.0
+lag-only,Logit,Brazil,1.0
+lag-only,Logit,Bulgaria,0.58824
+lag-only,Logit,Canada,1.0
+lag-only,Logit,Chile,1.0
+lag-only,Logit,China,0.88235
+lag-only,Logit,Colombia,1.0
+lag-only,Logit,Croatia,1.0
+lag-only,Logit,Czechia,1.0
+lag-only,Logit,Denmark,1.0
+lag-only,Logit,Ecuador,1.0
+lag-only,Logit,Egypt,0.70588
+lag-only,Logit,Estonia,0.82353
+lag-only,Logit,Finland,1.0
+lag-only,Logit,France,0.94118
+lag-only,Logit,Germany,0.76471
+lag-only,Logit,Greece,0.76471
+lag-only,Logit,Hong Kong,1.0
+lag-only,Logit,Hungary,1.0
+lag-only,Logit,India,0.52941
+lag-only,Logit,Indonesia,1.0
+lag-only,Logit,Iran,1.0
+lag-only,Logit,Ireland,0.76471
+lag-only,Logit,Israel,1.0
+lag-only,Logit,Italy,1.0
+lag-only,Logit,Japan,0.76471
+lag-only,Logit,Kazakhstan,0.82353
+lag-only,Logit,Latvia,1.0
+lag-only,Logit,Lithuania,0.76471
+lag-only,Logit,Luxembourg,1.0
+lag-only,Logit,Malaysia,1.0
+lag-only,Logit,Mexico,0.76471
+lag-only,Logit,Morocco,1.0
+lag-only,Logit,Netherlands,0.94118
+lag-only,Logit,New Zealand,1.0
+lag-only,Logit,North Macedonia,1.0
+lag-only,Logit,Norway,1.0
+lag-only,Logit,Pakistan,0.70588
+lag-only,Logit,Peru,1.0
+lag-only,Logit,Philippines,0.94118
+lag-only,Logit,Poland,1.0
+lag-only,Logit,Portugal,1.0
+lag-only,Logit,Romania,1.0
+lag-only,Logit,Russia,0.58824
+lag-only,Logit,Slovakia,0.70588
+lag-only,Logit,Slovenia,1.0
+lag-only,Logit,South Africa,1.0
+lag-only,Logit,South Korea,1.0
+lag-only,Logit,Spain,1.0
+lag-only,Logit,Sweden,1.0
+lag-only,Logit,Switzerland,1.0
+lag-only,Logit,Taiwan,1.0
+lag-only,Logit,Thailand,1.0
+lag-only,Logit,Trinidad and Tobago,1.0
+lag-only,Logit,Turkey,1.0
+lag-only,Logit,Ukraine,1.0
+lag-only,Logit,United Kingdom,0.76471
+lag-only,Logit,United States,0.64706
+lag-only,Logit,Uzbekistan,1.0
+lag-only,Logit,Venezuela,1.0
+lag-only,Logit,Vietnam,1.0
+lag-only,RF,Algeria,1.0
+lag-only,RF,Argentina,0.94118
+lag-only,RF,Australia,0.88235
+lag-only,RF,Austria,1.0
+lag-only,RF,Azerbaijan,0.82353
+lag-only,RF,Bangladesh,1.0
+lag-only,RF,Belarus,1.0
+lag-only,RF,Belgium,1.0
+lag-only,RF,Brazil,1.0
+lag-only,RF,Bulgaria,0.6
+lag-only,RF,Canada,1.0
+lag-only,RF,Chile,1.0
+lag-only,RF,China,0.88235
+lag-only,RF,Colombia,1.0
+lag-only,RF,Croatia,1.0
+lag-only,RF,Czechia,1.0
+lag-only,RF,Denmark,1.0
+lag-only,RF,Ecuador,1.0
+lag-only,RF,Egypt,0.69412
+lag-only,RF,Estonia,0.82353
+lag-only,RF,Finland,1.0
+lag-only,RF,France,0.92941
+lag-only,RF,Germany,0.74118
+lag-only,RF,Greece,0.72941
+lag-only,RF,Hong Kong,1.0
+lag-only,RF,Hungary,1.0
+lag-only,RF,India,0.47059
+lag-only,RF,Indonesia,1.0
+lag-only,RF,Iran,1.0
+lag-only,RF,Ireland,0.71765
+lag-only,RF,Israel,1.0
+lag-only,RF,Italy,1.0
+lag-only,RF,Japan,0.81176
+lag-only,RF,Kazakhstan,0.82353
+lag-only,RF,Latvia,1.0
+lag-only,RF,Lithuania,0.8
+lag-only,RF,Luxembourg,1.0
+lag-only,RF,Malaysia,1.0
+lag-only,RF,Mexico,0.69412
+lag-only,RF,Morocco,1.0
+lag-only,RF,Netherlands,0.94118
+lag-only,RF,New Zealand,1.0
+lag-only,RF,North Macedonia,1.0
+lag-only,RF,Norway,1.0
+lag-only,RF,Pakistan,0.75294
+lag-only,RF,Peru,1.0
+lag-only,RF,Philippines,0.94118
+lag-only,RF,Poland,1.0
+lag-only,RF,Portugal,1.0
+lag-only,RF,Romania,1.0
+lag-only,RF,Russia,0.62353
+lag-only,RF,Slovakia,0.70588
+lag-only,RF,Slovenia,1.0
+lag-only,RF,South Africa,1.0
+lag-only,RF,South Korea,1.0
+lag-only,RF,Spain,1.0
+lag-only,RF,Sweden,1.0
+lag-only,RF,Switzerland,1.0
+lag-only,RF,Taiwan,1.0
+lag-only,RF,Thailand,1.0
+lag-only,RF,Trinidad and Tobago,1.0
+lag-only,RF,Turkey,1.0
+lag-only,RF,Ukraine,1.0
+lag-only,RF,United Kingdom,0.77647
+lag-only,RF,United States,0.63529
+lag-only,RF,Uzbekistan,1.0
+lag-only,RF,Venezuela,1.0
+lag-only,RF,Vietnam,1.0
+lag-only,XGB,Algeria,1.0
+lag-only,XGB,Argentina,0.94118
+lag-only,XGB,Australia,0.88235
+lag-only,XGB,Austria,1.0
+lag-only,XGB,Azerbaijan,0.81176
+lag-only,XGB,Bangladesh,1.0
+lag-only,XGB,Belarus,1.0
+lag-only,XGB,Belgium,1.0
+lag-only,XGB,Brazil,1.0
+lag-only,XGB,Bulgaria,0.58824
+lag-only,XGB,Canada,1.0
+lag-only,XGB,Chile,1.0
+lag-only,XGB,China,0.87059
+lag-only,XGB,Colombia,1.0
+lag-only,XGB,Croatia,1.0
+lag-only,XGB,Czechia,1.0
+lag-only,XGB,Denmark,1.0
+lag-only,XGB,Ecuador,1.0
+lag-only,XGB,Egypt,0.70588
+lag-only,XGB,Estonia,0.83529
+lag-only,XGB,Finland,1.0
+lag-only,XGB,France,0.94118
+lag-only,XGB,Germany,0.69412
+lag-only,XGB,Greece,0.70588
+lag-only,XGB,Hong Kong,1.0
+lag-only,XGB,Hungary,1.0
+lag-only,XGB,India,0.38824
+lag-only,XGB,Indonesia,1.0
+lag-only,XGB,Iran,1.0
+lag-only,XGB,Ireland,0.70588
+lag-only,XGB,Israel,1.0
+lag-only,XGB,Italy,1.0
+lag-only,XGB,Japan,0.70588
+lag-only,XGB,Kazakhstan,0.82353
+lag-only,XGB,Latvia,1.0
+lag-only,XGB,Lithuania,0.76471
+lag-only,XGB,Luxembourg,1.0
+lag-only,XGB,Malaysia,0.95294
+lag-only,XGB,Mexico,0.8
+lag-only,XGB,Morocco,0.97647
+lag-only,XGB,Netherlands,0.94118
+lag-only,XGB,New Zealand,1.0
+lag-only,XGB,North Macedonia,1.0
+lag-only,XGB,Norway,1.0
+lag-only,XGB,Pakistan,0.70588
+lag-only,XGB,Peru,1.0
+lag-only,XGB,Philippines,0.94118
+lag-only,XGB,Poland,1.0
+lag-only,XGB,Portugal,1.0
+lag-only,XGB,Romania,1.0
+lag-only,XGB,Russia,0.58824
+lag-only,XGB,Slovakia,0.70588
+lag-only,XGB,Slovenia,1.0
+lag-only,XGB,South Africa,1.0
+lag-only,XGB,South Korea,1.0
+lag-only,XGB,Spain,1.0
+lag-only,XGB,Sweden,1.0
+lag-only,XGB,Switzerland,1.0
+lag-only,XGB,Taiwan,1.0
+lag-only,XGB,Thailand,0.96471
+lag-only,XGB,Trinidad and Tobago,1.0
+lag-only,XGB,Turkey,1.0
+lag-only,XGB,Ukraine,0.98824
+lag-only,XGB,United Kingdom,0.8
+lag-only,XGB,United States,0.49412
+lag-only,XGB,Uzbekistan,1.0
+lag-only,XGB,Venezuela,1.0
+lag-only,XGB,Vietnam,1.0
+matching baseline,Persistence,Algeria,1.0
+matching baseline,Persistence,Argentina,0.94118
+matching baseline,Persistence,Australia,0.88235
+matching baseline,Persistence,Austria,1.0
+matching baseline,Persistence,Azerbaijan,0.88235
+matching baseline,Persistence,Bangladesh,1.0
+matching baseline,Persistence,Belarus,1.0
+matching baseline,Persistence,Belgium,1.0
+matching baseline,Persistence,Brazil,1.0
+matching baseline,Persistence,Bulgaria,0.52941
+matching baseline,Persistence,Canada,1.0
+matching baseline,Persistence,Chile,1.0
+matching baseline,Persistence,China,0.82353
+matching baseline,Persistence,Colombia,1.0
+matching baseline,Persistence,Croatia,1.0
+matching baseline,Persistence,Czechia,1.0
+matching baseline,Persistence,Denmark,1.0
+matching baseline,Persistence,Ecuador,1.0
+matching baseline,Persistence,Egypt,0.70588
+matching baseline,Persistence,Estonia,0.82353
+matching baseline,Persistence,Finland,1.0
+matching baseline,Persistence,France,0.88235
+matching baseline,Persistence,Germany,0.70588
+matching baseline,Persistence,Greece,0.70588
+matching baseline,Persistence,Hong Kong,1.0
+matching baseline,Persistence,Hungary,1.0
+matching baseline,Persistence,India,0.58824
+matching baseline,Persistence,Indonesia,1.0
+matching baseline,Persistence,Iran,1.0
+matching baseline,Persistence,Ireland,0.70588
+matching baseline,Persistence,Israel,1.0
+matching baseline,Persistence,Italy,1.0
+matching baseline,Persistence,Japan,0.94118
+matching baseline,Persistence,Kazakhstan,0.88235
+matching baseline,Persistence,Latvia,1.0
+matching baseline,Persistence,Lithuania,0.76471
+matching baseline,Persistence,Luxembourg,1.0
+matching baseline,Persistence,Malaysia,1.0
+matching baseline,Persistence,Mexico,0.82353
+matching baseline,Persistence,Morocco,1.0
+matching baseline,Persistence,Netherlands,0.94118
+matching baseline,Persistence,New Zealand,1.0
+matching baseline,Persistence,North Macedonia,1.0
+matching baseline,Persistence,Norway,1.0
+matching baseline,Persistence,Pakistan,0.76471
+matching baseline,Persistence,Peru,1.0
+matching baseline,Persistence,Philippines,0.94118
+matching baseline,Persistence,Poland,1.0
+matching baseline,Persistence,Portugal,1.0
+matching baseline,Persistence,Romania,1.0
+matching baseline,Persistence,Russia,0.70588
+matching baseline,Persistence,Slovakia,0.70588
+matching baseline,Persistence,Slovenia,1.0
+matching baseline,Persistence,South Africa,1.0
+matching baseline,Persistence,South Korea,1.0
+matching baseline,Persistence,Spain,1.0
+matching baseline,Persistence,Sweden,1.0
+matching baseline,Persistence,Switzerland,1.0
+matching baseline,Persistence,Taiwan,1.0
+matching baseline,Persistence,Thailand,1.0
+matching baseline,Persistence,Trinidad and Tobago,1.0
+matching baseline,Persistence,Turkey,1.0
+matching baseline,Persistence,Ukraine,1.0
+matching baseline,Persistence,United Kingdom,0.70588
+matching baseline,Persistence,United States,0.76471
+matching baseline,Persistence,Uzbekistan,1.0
+matching baseline,Persistence,Venezuela,1.0
+matching baseline,Persistence,Vietnam,1.0

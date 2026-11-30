@@ -1,0 +1,29 @@
+fold,config,n_features,RMSE,MAE,R2
+1,lag only,1,1.5932,0.9846,0.9839
+1,"lag + level features (gdp, population, energy per capita, energy per GDP)",5,1.5949,0.9876,0.9839
+1,lag + nuclear_share_elec,2,1.5998,0.9932,0.9838
+1,lag + same-year consumption changes (6 change_pct columns),7,0.8822,0.4948,0.9951
+1,lag + energy and fossil consumption change only,3,0.886,0.4923,0.995
+1,lag + all other Set B features except consumption changes,6,1.6018,0.9959,0.9838
+1,full hybrid (lag + all Set B),12,0.8672,0.4932,0.9952
+2,lag only,1,1.6303,1.0298,0.9834
+2,"lag + level features (gdp, population, energy per capita, energy per GDP)",5,1.6262,1.0322,0.9835
+2,lag + nuclear_share_elec,2,1.6304,1.0304,0.9834
+2,lag + same-year consumption changes (6 change_pct columns),7,0.8204,0.5203,0.9958
+2,lag + energy and fossil consumption change only,3,0.819,0.5173,0.9958
+2,lag + all other Set B features except consumption changes,6,1.6277,1.0344,0.9834
+2,full hybrid (lag + all Set B),12,0.8115,0.5177,0.9959
+3,lag only,1,1.9738,1.2181,0.976
+3,"lag + level features (gdp, population, energy per capita, energy per GDP)",5,1.9598,1.2048,0.9763
+3,lag + nuclear_share_elec,2,1.9732,1.2178,0.976
+3,lag + same-year consumption changes (6 change_pct columns),7,1.0081,0.6342,0.9937
+3,lag + energy and fossil consumption change only,3,1.0028,0.6315,0.9938
+3,lag + all other Set B features except consumption changes,6,1.9598,1.2051,0.9763
+3,full hybrid (lag + all Set B),12,0.9959,0.6395,0.9939
+4,lag only,1,1.8994,1.1504,0.9785
+4,"lag + level features (gdp, population, energy per capita, energy per GDP)",5,1.8966,1.1586,0.9786
+4,lag + nuclear_share_elec,2,1.9017,1.1508,0.9785
+4,lag + same-year consumption changes (6 change_pct columns),7,0.8986,0.579,0.9952
+4,lag + energy and fossil consumption change only,3,0.8998,0.5773,0.9952
+4,lag + all other Set B features except consumption changes,6,1.8968,1.1591,0.9786
+4,full hybrid (lag + all Set B),12,0.8969,0.5846,0.9952

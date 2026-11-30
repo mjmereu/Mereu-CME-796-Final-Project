@@ -1,0 +1,19 @@
+variant,group,model,RMSE_mean,RMSE_sd,MAE_mean,MAE_sd,R2_mean,R2_sd,RMSE_sd_over_seeds_of_mean
+change,hybrid,RF,0.893,0.117,0.535,0.057,0.995,0.001,0.03
+change,hybrid,Ridge,0.912,0.093,0.569,0.076,0.995,0.001,
+change,hybrid,XGB,0.684,0.117,0.419,0.058,0.997,0.001,0.017
+change,lag-only,RF,1.779,0.189,1.095,0.097,0.98,0.004,0.003
+change,lag-only,Ridge,1.775,0.19,1.095,0.107,0.98,0.004,
+change,lag-only,XGB,1.79,0.188,1.096,0.095,0.98,0.004,0.008
+level,hybrid,RF,1.628,0.194,1.017,0.098,0.983,0.004,0.041
+level,hybrid,Ridge,0.893,0.077,0.559,0.066,0.995,0.001,
+level,hybrid,XGB,1.233,0.145,0.752,0.08,0.99,0.002,0.13
+level,lag-only,RF,1.854,0.21,1.152,0.111,0.979,0.005,0.011
+level,lag-only,Ridge,1.774,0.191,1.096,0.107,0.98,0.004,
+level,lag-only,XGB,2.189,0.331,1.235,0.121,0.97,0.008,0.017
+reference,MAIN (same rows),RF,10.905,0.548,8.045,0.353,0.264,0.062,
+reference,MAIN (same rows),Ridge,12.858,0.315,9.277,0.103,-0.02,0.023,
+reference,MAIN (same rows),XGB,9.966,0.473,7.349,0.445,0.386,0.045,
+reference,matching baseline,Previous-year share,1.786,0.195,1.102,0.111,0.98,0.004,
+reference,reference baseline,Last known share,2.349,0.383,1.495,0.295,0.965,0.012,
+reference,reference baseline,Training mean,12.881,0.328,9.296,0.106,-0.024,0.025,

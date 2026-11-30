@@ -3,6 +3,7 @@ import os, re, json
 import numpy as np, pandas as pd
 R = 'results'
 M, V_, S_, SUPP, LK = 'MAIN', 'VARIANT', 'SENSITIVITY', 'SUPPLEMENTARY (TabPFN)', 'LEAKY (Set A)'
+HYB = 'SUPPLEMENTARY (hybrid lagged-share)'
 def read_multi(path):
     raw = pd.read_csv(path, header=None, dtype=str, keep_default_na=False)
     k = int((raw.iloc[0] == '').cumprod().sum())           # leading index columns have an empty first header row
@@ -95,6 +96,22 @@ T = [
  ('forward_chaining_q1_distance_to_last_known.csv', 'SENS_fc_q1_dist_lastknown', S_, 'SENSITIVITY (forward-chaining tuning): mean |prediction - last-known prediction| per fold (hypothesis diagnostic).', 'plain'),
  ('forward_chaining_q2_disagreement_with_persistence.csv', 'SENS_fc_q2_disagree_pers', S_, 'SENSITIVITY (forward-chaining tuning): share of Q2 test rows where the prediction differs from persistence (hypothesis diagnostic).', 'plain'),
  (None, 'SENS_fc_runs', S_, 'Every forward-chaining run (77): inner-split counts and sizes, metrics, best hyperparameters, edge flags, run time.', 'json_fc'),
+ ('hybrid_q1_per_fold.csv', 'HYB_q1_per_fold', HYB, 'Hybrid Q1 per fold (expanding, kept rows): hybrid, lag-only control, MAIN on the same rows, previous-year baseline and reference baselines; level and change-target variants.', 'plain'),
+ ('hybrid_q1_summary.csv', 'HYB_q1_summary', HYB, 'Hybrid Q1 mean and SD across folds (and SD over seeds) per variant, group and model.', 'plain'),
+ ('hybrid_q1_energy_metric_gain.csv', 'HYB_q1_energy_gain', HYB, 'Hybrid Q1: RMSE/MAE of lag-only minus hybrid per fold (positive = the energy metrics help).', 'plain'),
+ ('hybrid_q2_per_fold.csv', 'HYB_q2_per_fold', HYB, 'Hybrid Q2 per fold: accuracy, F1, balanced accuracy, AUC, predicted class-1 rate for hybrid, lag-only control, MAIN and persistence.', 'plain'),
+ ('hybrid_q2_summary.csv', 'HYB_q2_summary', HYB, 'Hybrid Q2 mean and SD across folds (and SD over seeds).', 'plain'),
+ ('hybrid_q2_energy_metric_gain.csv', 'HYB_q2_energy_gain', HYB, 'Hybrid Q2: hybrid minus lag-only accuracy, AUC and balanced accuracy per fold (positive = the energy metrics help).', 'plain'),
+ ('hybrid_row_counts.csv', 'HYB_row_counts', HYB, 'Hybrid: train/test rows before and after dropping rows without a t-1 lag (Q2: none dropped).', 'plain'),
+ ('hybrid_best_params.csv', 'HYB_best_params', HYB, 'Hybrid: best hyperparameters and Ridge/Logit edge flags per run.', 'plain'),
+ ('hybrid_paired_tests.csv', 'HYB_paired_tests', HYB, 'Hybrid paired tests: three separate Holm families (Q1 level target, Q1 change target, Q2), each hybrid model vs the matching baseline and vs its lag-only counterpart.', 'plain'),
+ ('hybrid_q1_per_country_mae.csv', 'HYB_q1_per_country_mae', HYB, 'Hybrid Q1 per-country MAE (seed-averaged) for every variant, group and model.', 'plain'),
+ ('hybrid_q2_per_country_acc.csv', 'HYB_q2_per_country_acc', HYB, 'Hybrid Q2 per-country accuracy (seed-averaged).', 'plain'),
+ ('hybrid_q1_residuals_by_year.csv', 'HYB_q1_resid_by_year', HYB, 'Hybrid Q1 signed bias, RMSE and MAE by test year (Step 17 style).', 'plain'),
+ ('hybrid_q2_residuals_by_target_year.csv', 'HYB_q2_resid_target_year', HYB, 'Hybrid Q2 signed bias and error rate by target year.', 'plain'),
+ ('hybrid_q2_residuals_by_feature_year.csv', 'HYB_q2_resid_feature_year', HYB, 'Hybrid Q2 signed bias and error rate by feature year.', 'plain'),
+ ('hybrid_ridge_feature_ablation.csv', 'HYB_ridge_ablation', HYB, 'Hybrid diagnostic (Q1, Ridge, same tuning): RMSE per fold for the lag plus one feature group; shows which Set B features carry the gain.', 'plain'),
+ (None, 'HYB_runs', HYB, 'Every hybrid run (264): kept row counts, metrics, best hyperparameters, edge flags, run time.', 'json_hyb'),
 ]
 def load_frames():
     F = {}
@@ -107,6 +124,7 @@ def load_frames():
             d = d[['Q'] + [c for c in d.columns if c != 'Q']]
         elif kind == 'json_tabpfn': d = runs_json(f'{R}/step16_runs')
         elif kind == 'json_fc': d = runs_json(f'{R}/forward_chaining_runs')
+        elif kind == 'json_hyb': d = runs_json(f'{R}/hybrid_runs')
         F[sheet] = d
     return F
 def row_label(row, default, cols):
@@ -117,6 +135,9 @@ def row_label(row, default, cols):
         s = row['label']; lab = 'SENSITIVITY (forward-chaining tuning)' if '(FC)' in s else ('MAIN' if '(MAIN)' in s else ('SUPPLEMENTARY (TabPFN)' if 'TabPFN' in s else ('MAIN (baseline)' if default.startswith('SENS') else lab)))
     if 'model' in cols and 'TabPFN' in str(row['model']): lab = 'SUPPLEMENTARY (TabPFN)'
     if 'subset' in cols: lab = f"{default} [{row['subset']}]"
+    if default == HYB:
+        if 'group' in cols: lab = {'hybrid': HYB, 'lag-only': HYB + ': lag-only control', 'matching baseline': 'matching baseline (previous-year share / persistence)', 'MAIN (same rows)': 'MAIN (same rows, descriptive only)', 'reference baseline': 'MAIN baseline (same rows)'}.get(row['group'], HYB)
+        if 'variant' in cols and row['variant'] == 'change': lab += ' [change-target variant]'
     s = row['Set'] if 'Set' in cols else (row['featset'] if 'featset' in cols else None)
     if s in ('A', 'A (leaky)'): lab = 'LEAKY (Set A), no claims; ' + lab
     return lab

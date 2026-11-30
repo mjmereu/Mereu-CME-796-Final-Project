@@ -1,0 +1,325 @@
+variant,group,model,year,MAE,RMSE,Bias,n
+change,hybrid,RF,2001,0.6029,1.0751,0.2125,66.0
+change,hybrid,RF,2002,0.5105,0.7571,0.1502,66.0
+change,hybrid,RF,2003,0.6571,1.083,-0.0633,66.0
+change,hybrid,RF,2004,0.5898,0.9286,-0.0871,66.0
+change,hybrid,RF,2005,0.4758,0.728,-0.0714,66.0
+change,hybrid,RF,2006,0.4147,0.8454,-0.0611,66.0
+change,hybrid,RF,2007,0.3963,0.5715,0.0392,66.0
+change,hybrid,RF,2008,0.457,0.6241,-0.0254,66.0
+change,hybrid,RF,2009,0.5781,0.8294,-0.2067,67.0
+change,hybrid,RF,2010,0.7218,1.1654,-0.3334,67.0
+change,hybrid,RF,2011,0.7192,1.2101,0.2459,68.0
+change,hybrid,RF,2012,0.6013,1.044,-0.0352,68.0
+change,hybrid,RF,2013,0.6572,1.2105,-0.4278,68.0
+change,hybrid,RF,2014,0.4308,0.6547,0.177,68.0
+change,hybrid,RF,2015,0.5633,0.9772,-0.0743,68.0
+change,hybrid,RF,2016,0.4254,0.7051,-0.0725,68.0
+change,hybrid,RF,2017,0.4595,0.7433,-0.0484,68.0
+change,hybrid,RF,2018,0.5112,0.8518,-0.0765,69.0
+change,hybrid,Ridge,2001,0.5638,1.0245,0.1447,66.0
+change,hybrid,Ridge,2002,0.4705,0.8273,0.2205,66.0
+change,hybrid,Ridge,2003,0.5572,0.9481,-0.1471,66.0
+change,hybrid,Ridge,2004,0.4398,0.701,-0.0402,66.0
+change,hybrid,Ridge,2005,0.4327,0.7977,0.051,66.0
+change,hybrid,Ridge,2006,0.4448,0.7523,-0.1249,66.0
+change,hybrid,Ridge,2007,0.4937,0.7793,0.0618,66.0
+change,hybrid,Ridge,2008,0.3952,0.5089,-0.0501,66.0
+change,hybrid,Ridge,2009,0.6284,0.9064,-0.1113,67.0
+change,hybrid,Ridge,2010,0.6497,1.0386,-0.3596,67.0
+change,hybrid,Ridge,2011,0.778,1.1955,0.2869,68.0
+change,hybrid,Ridge,2012,0.685,1.0451,-0.0571,68.0
+change,hybrid,Ridge,2013,0.6695,1.0786,-0.2355,68.0
+change,hybrid,Ridge,2014,0.4857,0.705,0.1692,68.0
+change,hybrid,Ridge,2015,0.6822,1.081,-0.0939,68.0
+change,hybrid,Ridge,2016,0.5184,0.8255,0.0039,68.0
+change,hybrid,Ridge,2017,0.6489,0.9605,-0.0077,68.0
+change,hybrid,Ridge,2018,0.6384,0.9858,-0.1174,69.0
+change,hybrid,XGB,2001,0.547,0.9351,0.1898,66.0
+change,hybrid,XGB,2002,0.4403,0.642,0.1409,66.0
+change,hybrid,XGB,2003,0.5139,0.8587,-0.0535,66.0
+change,hybrid,XGB,2004,0.434,0.6457,-0.0568,66.0
+change,hybrid,XGB,2005,0.3894,0.6119,-0.0703,66.0
+change,hybrid,XGB,2006,0.3246,0.5758,-0.0761,66.0
+change,hybrid,XGB,2007,0.3514,0.5381,0.1369,66.0
+change,hybrid,XGB,2008,0.3631,0.513,0.0153,66.0
+change,hybrid,XGB,2009,0.478,0.6954,-0.0512,67.0
+change,hybrid,XGB,2010,0.6086,0.9831,-0.3024,67.0
+change,hybrid,XGB,2011,0.5396,0.9653,0.1963,68.0
+change,hybrid,XGB,2012,0.4655,0.8031,0.0054,68.0
+change,hybrid,XGB,2013,0.4874,0.8454,-0.2657,68.0
+change,hybrid,XGB,2014,0.3387,0.4768,0.1074,68.0
+change,hybrid,XGB,2015,0.4128,0.7214,-0.0211,68.0
+change,hybrid,XGB,2016,0.3599,0.5644,0.0022,68.0
+change,hybrid,XGB,2017,0.3077,0.4521,-0.0179,68.0
+change,hybrid,XGB,2018,0.3372,0.5307,-0.0295,69.0
+change,lag-only,RF,2001,1.0213,1.5759,0.3459,66.0
+change,lag-only,RF,2002,0.8925,1.4222,0.2118,66.0
+change,lag-only,RF,2003,1.1546,1.829,0.2284,66.0
+change,lag-only,RF,2004,1.0514,1.7164,-0.1763,66.0
+change,lag-only,RF,2005,0.8756,1.4356,0.0302,66.0
+change,lag-only,RF,2006,0.808,1.4069,-0.062,66.0
+change,lag-only,RF,2007,1.0032,1.5814,0.1345,66.0
+change,lag-only,RF,2008,0.8316,1.1715,-0.3057,66.0
+change,lag-only,RF,2009,1.1629,1.7049,-0.6961,67.0
+change,lag-only,RF,2010,1.3169,2.1148,-0.3389,67.0
+change,lag-only,RF,2011,1.3308,2.0558,0.269,68.0
+change,lag-only,RF,2012,1.2205,1.95,-0.3004,68.0
+change,lag-only,RF,2013,1.3314,2.346,-0.5917,68.0
+change,lag-only,RF,2014,0.9063,1.3004,-0.2318,68.0
+change,lag-only,RF,2015,1.1917,1.9909,-0.0951,68.0
+change,lag-only,RF,2016,0.8595,1.3527,-0.0743,68.0
+change,lag-only,RF,2017,1.4438,2.3752,-0.126,68.0
+change,lag-only,RF,2018,1.1739,1.9077,-0.4307,69.0
+change,lag-only,Ridge,2001,1.0108,1.5656,0.3619,66.0
+change,lag-only,Ridge,2002,0.915,1.4315,0.2568,66.0
+change,lag-only,Ridge,2003,1.0857,1.787,0.2432,66.0
+change,lag-only,Ridge,2004,1.0484,1.7366,-0.222,66.0
+change,lag-only,Ridge,2005,0.8594,1.4167,0.0064,66.0
+change,lag-only,Ridge,2006,0.8054,1.4146,-0.0699,66.0
+change,lag-only,Ridge,2007,0.9903,1.5928,0.1222,66.0
+change,lag-only,Ridge,2008,0.8356,1.1786,-0.2881,66.0
+change,lag-only,Ridge,2009,1.1924,1.6866,-0.6708,67.0
+change,lag-only,Ridge,2010,1.318,2.1199,-0.3781,67.0
+change,lag-only,Ridge,2011,1.3294,2.0599,0.2232,68.0
+change,lag-only,Ridge,2012,1.2553,1.9721,-0.3562,68.0
+change,lag-only,Ridge,2013,1.3756,2.3543,-0.5992,68.0
+change,lag-only,Ridge,2014,0.8922,1.2924,-0.2766,68.0
+change,lag-only,Ridge,2015,1.2307,2.0314,-0.1493,68.0
+change,lag-only,Ridge,2016,0.8338,1.2842,-0.1237,68.0
+change,lag-only,Ridge,2017,1.4258,2.3218,-0.1495,68.0
+change,lag-only,Ridge,2018,1.1893,1.9436,-0.4491,69.0
+change,lag-only,XGB,2001,1.0445,1.6098,0.3154,66.0
+change,lag-only,XGB,2002,0.8755,1.4071,0.2251,66.0
+change,lag-only,XGB,2003,1.1688,1.8842,0.2323,66.0
+change,lag-only,XGB,2004,1.0375,1.6969,-0.2007,66.0
+change,lag-only,XGB,2005,0.8809,1.446,-0.0121,66.0
+change,lag-only,XGB,2006,0.8086,1.427,-0.0641,66.0
+change,lag-only,XGB,2007,0.9989,1.5659,0.1374,66.0
+change,lag-only,XGB,2008,0.8419,1.2012,-0.3093,66.0
+change,lag-only,XGB,2009,1.1587,1.7185,-0.6938,67.0
+change,lag-only,XGB,2010,1.3322,2.1183,-0.3289,67.0
+change,lag-only,XGB,2011,1.3318,2.0622,0.2852,68.0
+change,lag-only,XGB,2012,1.212,1.9606,-0.2863,68.0
+change,lag-only,XGB,2013,1.3467,2.3634,-0.6011,68.0
+change,lag-only,XGB,2014,0.9079,1.3099,-0.2338,68.0
+change,lag-only,XGB,2015,1.1859,1.994,-0.0483,68.0
+change,lag-only,XGB,2016,0.8831,1.407,-0.0624,68.0
+change,lag-only,XGB,2017,1.4356,2.3788,-0.0993,68.0
+change,lag-only,XGB,2018,1.1499,1.9044,-0.4009,69.0
+level,hybrid,RF,2001,1.1382,1.9206,0.2418,66.0
+level,hybrid,RF,2002,1.0725,1.8269,0.292,66.0
+level,hybrid,RF,2003,1.0718,1.5948,0.1733,66.0
+level,hybrid,RF,2004,1.0604,1.7585,0.009,66.0
+level,hybrid,RF,2005,0.9485,1.6941,-0.0124,66.0
+level,hybrid,RF,2006,0.7439,1.2749,-0.1022,66.0
+level,hybrid,RF,2007,0.8779,1.2808,0.0678,66.0
+level,hybrid,RF,2008,0.8416,1.212,-0.192,66.0
+level,hybrid,RF,2009,1.0709,1.4988,-0.5102,67.0
+level,hybrid,RF,2010,1.1623,1.8326,-0.4549,67.0
+level,hybrid,RF,2011,1.264,1.9996,0.3739,68.0
+level,hybrid,RF,2012,1.1523,1.7957,-0.0223,68.0
+level,hybrid,RF,2013,1.2419,2.0971,-0.4572,68.0
+level,hybrid,RF,2014,0.9124,1.3051,-0.0213,68.0
+level,hybrid,RF,2015,1.1133,1.8144,0.0371,68.0
+level,hybrid,RF,2016,0.7834,1.1176,-0.1825,68.0
+level,hybrid,RF,2017,1.0222,1.7333,-0.323,68.0
+level,hybrid,RF,2018,0.9925,1.5299,-0.324,69.0
+level,hybrid,Ridge,2001,0.5642,1.0247,0.1446,66.0
+level,hybrid,Ridge,2002,0.4711,0.8271,0.2207,66.0
+level,hybrid,Ridge,2003,0.558,0.9487,-0.1469,66.0
+level,hybrid,Ridge,2004,0.44,0.7005,-0.0399,66.0
+level,hybrid,Ridge,2005,0.4327,0.7971,0.0513,66.0
+level,hybrid,Ridge,2006,0.4435,0.7516,-0.1251,66.0
+level,hybrid,Ridge,2007,0.4886,0.7768,0.062,66.0
+level,hybrid,Ridge,2008,0.3898,0.5016,-0.046,66.0
+level,hybrid,Ridge,2009,0.6237,0.9029,-0.1039,67.0
+level,hybrid,Ridge,2010,0.6394,1.0245,-0.357,67.0
+level,hybrid,Ridge,2011,0.7562,1.155,0.2886,68.0
+level,hybrid,Ridge,2012,0.6695,1.0202,-0.0415,68.0
+level,hybrid,Ridge,2013,0.6353,1.0085,-0.2196,68.0
+level,hybrid,Ridge,2014,0.4806,0.7013,0.1876,68.0
+level,hybrid,Ridge,2015,0.6559,1.0368,-0.0918,68.0
+level,hybrid,Ridge,2016,0.5141,0.8296,0.0178,68.0
+level,hybrid,Ridge,2017,0.6198,0.8959,0.0072,68.0
+level,hybrid,Ridge,2018,0.6193,0.9596,-0.0955,69.0
+level,hybrid,XGB,2001,0.8871,1.6128,0.2755,66.0
+level,hybrid,XGB,2002,0.7649,1.3397,0.1883,66.0
+level,hybrid,XGB,2003,0.8144,1.1665,-0.0654,66.0
+level,hybrid,XGB,2004,0.8422,1.4185,-0.0111,66.0
+level,hybrid,XGB,2005,0.8115,1.389,-0.1603,66.0
+level,hybrid,XGB,2006,0.5723,0.8979,-0.1059,66.0
+level,hybrid,XGB,2007,0.6292,0.8845,0.062,66.0
+level,hybrid,XGB,2008,0.6672,0.9054,-0.1317,66.0
+level,hybrid,XGB,2009,0.7905,1.0609,-0.141,67.0
+level,hybrid,XGB,2010,0.9148,1.6007,-0.489,67.0
+level,hybrid,XGB,2011,0.8333,1.3369,0.2849,68.0
+level,hybrid,XGB,2012,0.7649,1.1353,0.0323,68.0
+level,hybrid,XGB,2013,0.9084,1.4691,-0.3032,68.0
+level,hybrid,XGB,2014,0.7498,1.031,-0.0456,68.0
+level,hybrid,XGB,2015,0.7966,1.2991,-0.0112,68.0
+level,hybrid,XGB,2016,0.7047,1.4541,0.1087,68.0
+level,hybrid,XGB,2017,0.618,0.872,-0.0812,68.0
+level,hybrid,XGB,2018,0.6456,0.9162,-0.0224,69.0
+level,lag-only,RF,2001,1.0122,1.6249,0.2279,66.0
+level,lag-only,RF,2002,0.9778,1.5939,0.2922,66.0
+level,lag-only,RF,2003,1.2658,1.9369,0.261,66.0
+level,lag-only,RF,2004,1.1585,1.9052,-0.0915,66.0
+level,lag-only,RF,2005,0.9102,1.4418,0.0009,66.0
+level,lag-only,RF,2006,0.8833,1.4952,-0.046,66.0
+level,lag-only,RF,2007,1.0482,1.5637,0.0839,66.0
+level,lag-only,RF,2008,0.8515,1.204,-0.28,66.0
+level,lag-only,RF,2009,1.2109,1.7942,-0.7581,67.0
+level,lag-only,RF,2010,1.3249,2.0518,-0.3908,67.0
+level,lag-only,RF,2011,1.4206,2.2007,0.42,68.0
+level,lag-only,RF,2012,1.2466,1.9493,-0.1594,68.0
+level,lag-only,RF,2013,1.5394,2.602,-0.6155,68.0
+level,lag-only,RF,2014,1.056,1.5235,-0.1794,68.0
+level,lag-only,RF,2015,1.2142,2.0421,0.0026,68.0
+level,lag-only,RF,2016,0.9114,1.3927,-0.0921,68.0
+level,lag-only,RF,2017,1.4352,2.4391,-0.1278,68.0
+level,lag-only,RF,2018,1.2003,1.9179,-0.425,69.0
+level,lag-only,Ridge,2001,1.0103,1.5599,0.3609,66.0
+level,lag-only,Ridge,2002,0.9163,1.4312,0.256,66.0
+level,lag-only,Ridge,2003,1.0854,1.7823,0.2426,66.0
+level,lag-only,Ridge,2004,1.0501,1.7367,-0.2224,66.0
+level,lag-only,Ridge,2005,0.8608,1.4204,0.0057,66.0
+level,lag-only,Ridge,2006,0.8041,1.4108,-0.0707,66.0
+level,lag-only,Ridge,2007,0.9952,1.596,0.1212,66.0
+level,lag-only,Ridge,2008,0.8364,1.1811,-0.2889,66.0
+level,lag-only,Ridge,2009,1.1927,1.6879,-0.6719,67.0
+level,lag-only,Ridge,2010,1.3137,2.116,-0.3802,67.0
+level,lag-only,Ridge,2011,1.3311,2.0598,0.2221,68.0
+level,lag-only,Ridge,2012,1.2576,1.9745,-0.3572,68.0
+level,lag-only,Ridge,2013,1.3747,2.3526,-0.6005,68.0
+level,lag-only,Ridge,2014,0.8944,1.295,-0.2784,68.0
+level,lag-only,Ridge,2015,1.2327,2.0314,-0.1514,68.0
+level,lag-only,Ridge,2016,0.8346,1.2846,-0.1251,68.0
+level,lag-only,Ridge,2017,1.4264,2.3222,-0.151,68.0
+level,lag-only,Ridge,2018,1.1896,1.9437,-0.4507,69.0
+level,lag-only,XGB,2001,1.0692,1.7093,0.2092,66.0
+level,lag-only,XGB,2002,0.9657,1.5909,0.2569,66.0
+level,lag-only,XGB,2003,1.2579,1.9506,0.1781,66.0
+level,lag-only,XGB,2004,1.3796,2.9613,-0.4904,66.0
+level,lag-only,XGB,2005,1.2445,3.3078,-0.395,66.0
+level,lag-only,XGB,2006,0.9002,1.5657,-0.0789,66.0
+level,lag-only,XGB,2007,1.0195,1.599,0.12,66.0
+level,lag-only,XGB,2008,0.9041,1.3332,-0.3752,66.0
+level,lag-only,XGB,2009,1.209,1.8155,-0.7943,67.0
+level,lag-only,XGB,2010,1.3999,2.202,-0.4315,67.0
+level,lag-only,XGB,2011,1.424,2.1945,0.3731,68.0
+level,lag-only,XGB,2012,1.3118,2.1514,-0.2554,68.0
+level,lag-only,XGB,2013,1.607,2.6196,-0.721,68.0
+level,lag-only,XGB,2014,0.9969,1.4812,-0.2268,68.0
+level,lag-only,XGB,2015,1.3402,2.2285,0.0746,68.0
+level,lag-only,XGB,2016,1.2518,2.8245,0.1761,68.0
+level,lag-only,XGB,2017,1.4961,2.4445,-0.127,68.0
+level,lag-only,XGB,2018,1.254,2.0283,-0.4121,69.0
+reference,MAIN (same rows),RF,2001,7.8137,9.8768,-0.1223,66.0
+reference,MAIN (same rows),RF,2002,7.5876,9.7774,0.1145,66.0
+reference,MAIN (same rows),RF,2003,7.6447,10.3237,0.1216,66.0
+reference,MAIN (same rows),RF,2004,8.048,11.1502,0.1884,66.0
+reference,MAIN (same rows),RF,2005,8.0069,10.825,0.2907,66.0
+reference,MAIN (same rows),RF,2006,7.6067,10.1333,-0.0296,66.0
+reference,MAIN (same rows),RF,2007,7.479,10.0359,0.1435,66.0
+reference,MAIN (same rows),RF,2008,7.5887,10.1012,-0.1518,66.0
+reference,MAIN (same rows),RF,2009,7.7441,10.7863,-0.8867,67.0
+reference,MAIN (same rows),RF,2010,7.921,11.2814,-1.3857,67.0
+reference,MAIN (same rows),RF,2011,7.9833,11.2999,-0.7163,68.0
+reference,MAIN (same rows),RF,2012,8.2918,11.1746,-0.9492,68.0
+reference,MAIN (same rows),RF,2013,8.4214,11.6925,-1.8766,68.0
+reference,MAIN (same rows),RF,2014,8.5047,11.6831,-2.0704,68.0
+reference,MAIN (same rows),RF,2015,8.455,11.7518,-2.2564,68.0
+reference,MAIN (same rows),RF,2016,8.2279,10.9076,-2.1551,68.0
+reference,MAIN (same rows),RF,2017,8.2779,11.223,-2.3736,68.0
+reference,MAIN (same rows),RF,2018,8.5754,11.4807,-2.7243,69.0
+reference,MAIN (same rows),Ridge,2001,9.5826,12.7827,-0.6197,66.0
+reference,MAIN (same rows),Ridge,2002,9.3962,12.7826,-0.4451,66.0
+reference,MAIN (same rows),Ridge,2003,9.1578,12.2183,-0.2758,66.0
+reference,MAIN (same rows),Ridge,2004,9.1979,12.3003,-0.5799,66.0
+reference,MAIN (same rows),Ridge,2005,9.3007,12.753,-0.6567,66.0
+reference,MAIN (same rows),Ridge,2006,9.1621,12.4158,-0.5993,66.0
+reference,MAIN (same rows),Ridge,2007,9.1197,12.7011,-0.5103,66.0
+reference,MAIN (same rows),Ridge,2008,9.2125,12.8161,-0.8393,66.0
+reference,MAIN (same rows),Ridge,2009,9.2529,12.9094,-1.3905,67.0
+reference,MAIN (same rows),Ridge,2010,9.0542,12.536,-1.7824,67.0
+reference,MAIN (same rows),Ridge,2011,8.9991,12.5196,-1.195,68.0
+reference,MAIN (same rows),Ridge,2012,9.3559,13.064,-1.6404,68.0
+reference,MAIN (same rows),Ridge,2013,9.2275,12.7379,-2.3295,68.0
+reference,MAIN (same rows),Ridge,2014,9.3053,13.0569,-2.6878,68.0
+reference,MAIN (same rows),Ridge,2015,9.2559,13.1203,-2.9071,68.0
+reference,MAIN (same rows),Ridge,2016,9.2361,13.0847,-2.7258,68.0
+reference,MAIN (same rows),Ridge,2017,9.3356,13.3548,-2.9975,68.0
+reference,MAIN (same rows),Ridge,2018,9.6045,13.4037,-3.3822,69.0
+reference,MAIN (same rows),XGB,2001,6.7518,8.7553,-0.0756,66.0
+reference,MAIN (same rows),XGB,2002,6.8765,9.0584,0.1464,66.0
+reference,MAIN (same rows),XGB,2003,6.689,9.3548,0.1817,66.0
+reference,MAIN (same rows),XGB,2004,7.5123,10.785,0.3418,66.0
+reference,MAIN (same rows),XGB,2005,7.5942,10.6215,0.3643,66.0
+reference,MAIN (same rows),XGB,2006,6.5545,8.8558,0.2516,66.0
+reference,MAIN (same rows),XGB,2007,6.7557,9.1917,0.522,66.0
+reference,MAIN (same rows),XGB,2008,6.9397,9.2838,0.2832,66.0
+reference,MAIN (same rows),XGB,2009,7.0173,9.5988,-0.361,67.0
+reference,MAIN (same rows),XGB,2010,7.1292,10.0745,-0.8615,67.0
+reference,MAIN (same rows),XGB,2011,7.0021,9.6413,-0.1013,68.0
+reference,MAIN (same rows),XGB,2012,7.4609,9.8657,-0.3919,68.0
+reference,MAIN (same rows),XGB,2013,7.5199,9.9928,-1.1357,68.0
+reference,MAIN (same rows),XGB,2014,7.891,10.4672,-1.4811,68.0
+reference,MAIN (same rows),XGB,2015,8.0356,11.1259,-1.9185,68.0
+reference,MAIN (same rows),XGB,2016,7.5584,9.9792,-1.6729,68.0
+reference,MAIN (same rows),XGB,2017,7.8079,10.5969,-1.8868,68.0
+reference,MAIN (same rows),XGB,2018,8.1767,10.7977,-2.0765,69.0
+reference,matching baseline,Previous-year share,2001,0.996,1.5692,0.2817,66.0
+reference,matching baseline,Previous-year share,2002,0.9045,1.4208,0.1755,66.0
+reference,matching baseline,Previous-year share,2003,1.0634,1.7945,0.1613,66.0
+reference,matching baseline,Previous-year share,2004,1.0566,1.7496,-0.3045,66.0
+reference,matching baseline,Previous-year share,2005,0.8647,1.4063,-0.0749,66.0
+reference,matching baseline,Previous-year share,2006,0.8251,1.4403,-0.1089,66.0
+reference,matching baseline,Previous-year share,2007,0.9728,1.5768,0.0839,66.0
+reference,matching baseline,Previous-year share,2008,0.8469,1.1812,-0.327,66.0
+reference,matching baseline,Previous-year share,2009,1.2158,1.7007,-0.7085,67.0
+reference,matching baseline,Previous-year share,2010,1.3569,2.1499,-0.4106,67.0
+reference,matching baseline,Previous-year share,2011,1.3138,2.0546,0.133,68.0
+reference,matching baseline,Previous-year share,2012,1.256,1.9681,-0.4476,68.0
+reference,matching baseline,Previous-year share,2013,1.4163,2.4049,-0.6867,68.0
+reference,matching baseline,Previous-year share,2014,0.885,1.2918,-0.3582,68.0
+reference,matching baseline,Previous-year share,2015,1.2358,2.0436,-0.2279,68.0
+reference,matching baseline,Previous-year share,2016,0.8478,1.3023,-0.2482,68.0
+reference,matching baseline,Previous-year share,2017,1.4326,2.3304,-0.272,68.0
+reference,matching baseline,Previous-year share,2018,1.2106,1.9817,-0.571,69.0
+reference,reference baseline,Last known share,2001,0.996,1.5692,0.2817,66.0
+reference,reference baseline,Last known share,2002,1.1196,1.7262,0.4572,66.0
+reference,reference baseline,Last known share,2003,1.6427,2.6613,0.6185,66.0
+reference,reference baseline,Last known share,2004,1.2451,2.145,0.314,66.0
+reference,reference baseline,Last known share,2005,1.4113,2.1143,0.2391,66.0
+reference,reference baseline,Last known share,2006,0.8251,1.4403,-0.1089,66.0
+reference,reference baseline,Last known share,2007,1.1447,1.8873,-0.025,66.0
+reference,reference baseline,Last known share,2008,1.4024,2.0224,-0.352,66.0
+reference,reference baseline,Last known share,2009,1.7623,2.552,-1.0553,67.0
+reference,reference baseline,Last known share,2010,2.3462,3.6559,-1.4659,67.0
+reference,reference baseline,Last known share,2011,1.3138,2.0546,0.133,68.0
+reference,reference baseline,Last known share,2012,1.9321,2.9711,-0.3146,68.0
+reference,reference baseline,Last known share,2013,1.7193,2.478,-1.0013,68.0
+reference,reference baseline,Last known share,2014,2.2768,3.2212,-1.3595,68.0
+reference,reference baseline,Last known share,2015,2.3138,3.3351,-1.5874,68.0
+reference,reference baseline,Last known share,2016,0.8478,1.3023,-0.2482,68.0
+reference,reference baseline,Last known share,2017,1.4717,2.4536,-0.5202,68.0
+reference,reference baseline,Last known share,2018,1.538,2.1412,-1.0161,69.0
+reference,reference baseline,Training mean,2001,9.5918,12.7947,-0.6329,66.0
+reference,reference baseline,Training mean,2002,9.4022,12.7921,-0.4574,66.0
+reference,reference baseline,Training mean,2003,9.1649,12.2266,-0.2961,66.0
+reference,reference baseline,Training mean,2004,9.2125,12.315,-0.6005,66.0
+reference,reference baseline,Training mean,2005,9.3052,12.7606,-0.6755,66.0
+reference,reference baseline,Training mean,2006,9.1822,12.4336,-0.6209,66.0
+reference,reference baseline,Training mean,2007,9.1323,12.7167,-0.537,66.0
+reference,reference baseline,Training mean,2008,9.2268,12.8334,-0.864,66.0
+reference,reference baseline,Training mean,2009,9.2698,12.9254,-1.4069,67.0
+reference,reference baseline,Training mean,2010,9.0673,12.5547,-1.8175,67.0
+reference,reference baseline,Training mean,2011,9.0173,12.5414,-1.2243,68.0
+reference,reference baseline,Training mean,2012,9.3701,13.0873,-1.6719,68.0
+reference,reference baseline,Training mean,2013,9.2538,12.7674,-2.3586,68.0
+reference,reference baseline,Training mean,2014,9.331,13.0848,-2.7168,68.0
+reference,reference baseline,Training mean,2015,9.2785,13.1494,-2.9446,68.0
+reference,reference baseline,Training mean,2016,9.2624,13.1236,-2.7689,68.0
+reference,reference baseline,Training mean,2017,9.3702,13.3947,-3.0409,68.0
+reference,reference baseline,Training mean,2018,9.6292,13.4467,-3.4237,69.0

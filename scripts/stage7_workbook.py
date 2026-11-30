@@ -25,6 +25,7 @@ with pd.ExcelWriter(OUTX, engine='openpyxl') as xw:
      ['VARIANT = labeled alternative preprocessing: raw features, or narrow Ridge/Logit search range.'],
      ['SENSITIVITY = robustness checks that change one thing: unseen-country rows dropped, forward-chaining tuning, and the Step 15 variants (tercile labels, complete-case rows).'],
      ['SUPPLEMENTARY (TabPFN) = pretrained model outside the class methods, not tuned on this data; never part of the headline comparison.'],
+     ['SUPPLEMENTARY (hybrid lagged-share) = Set B plus a leak-free lagged share (Q1: share at t-1; Q2: share_t and share_t minus the year-t median), with a lag-only control and a matching baseline; sheets HYB_*. Not part of the headline comparison; read together with the notes on the accounting relation in limitations_notes.md.'],
      ['LEAKY (Set A) = Set A contains fossil_fuel_consumption and so leaks the target; rows with Set A carry row_label "LEAKY (Set A), no claims". No claim in the summary rests on Set A.'],
      ['DESIGN = settings, folds and data checks (no model results).'], [''],
      ['Notes:'],

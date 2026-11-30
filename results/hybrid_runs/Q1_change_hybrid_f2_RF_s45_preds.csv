@@ -1,0 +1,333 @@
+country,year,actual,predicted,lag1,Q,variant,featset,fold,model,seed
+Algeria,2006,0.163,0.4571699999999999,0.434,Q1,change,hybrid,2,RF,45
+Algeria,2007,0.16,0.18026500000000018,0.163,Q1,change,hybrid,2,RF,45
+Algeria,2008,0.188,0.09281000000000011,0.16,Q1,change,hybrid,2,RF,45
+Algeria,2009,0.213,0.20857000000000014,0.188,Q1,change,hybrid,2,RF,45
+Algeria,2010,0.115,0.2707049999999999,0.213,Q1,change,hybrid,2,RF,45
+Argentina,2006,13.45,13.41265,12.79,Q1,change,hybrid,2,RF,45
+Argentina,2007,10.613,11.25413,13.45,Q1,change,hybrid,2,RF,45
+Argentina,2008,10.447,10.43534,10.613,Q1,change,hybrid,2,RF,45
+Argentina,2009,11.798,11.189205,10.447,Q1,change,hybrid,2,RF,45
+Argentina,2010,11.65,11.527525,11.798,Q1,change,hybrid,2,RF,45
+Australia,2006,4.233,4.249955,4.314,Q1,change,hybrid,2,RF,45
+Australia,2007,3.977,4.040455,4.233,Q1,change,hybrid,2,RF,45
+Australia,2008,3.681,3.88144,3.977,Q1,change,hybrid,2,RF,45
+Australia,2009,3.92,3.83508,3.681,Q1,change,hybrid,2,RF,45
+Australia,2010,4.313,4.2096849999999995,3.92,Q1,change,hybrid,2,RF,45
+Austria,2006,28.572,28.340684999999997,27.929,Q1,change,hybrid,2,RF,45
+Austria,2007,30.967,30.45467,28.572,Q1,change,hybrid,2,RF,45
+Austria,2008,31.33,31.307719999999996,30.967,Q1,change,hybrid,2,RF,45
+Austria,2009,34.317,33.505345,31.33,Q1,change,hybrid,2,RF,45
+Austria,2010,31.599,31.866105,34.317,Q1,change,hybrid,2,RF,45
+Azerbaijan,2006,4.366,5.164905,5.165,Q1,change,hybrid,2,RF,45
+Azerbaijan,2007,4.425,5.025239999999999,4.366,Q1,change,hybrid,2,RF,45
+Azerbaijan,2008,4.116,4.35912,4.425,Q1,change,hybrid,2,RF,45
+Azerbaijan,2009,4.931,4.973864999999999,4.116,Q1,change,hybrid,2,RF,45
+Azerbaijan,2010,7.42,5.874464999999999,4.931,Q1,change,hybrid,2,RF,45
+Bangladesh,2006,1.048,1.1745849999999998,1.136,Q1,change,hybrid,2,RF,45
+Bangladesh,2007,1.022,0.9766650000000001,1.048,Q1,change,hybrid,2,RF,45
+Bangladesh,2008,1.224,1.096465,1.022,Q1,change,hybrid,2,RF,45
+Bangladesh,2009,0.513,1.46112,1.224,Q1,change,hybrid,2,RF,45
+Bangladesh,2010,0.864,0.9908100000000002,0.513,Q1,change,hybrid,2,RF,45
+Belarus,2006,0.036,0.18379000000000006,0.037,Q1,change,hybrid,2,RF,45
+Belarus,2007,0.05,0.11603000000000002,0.036,Q1,change,hybrid,2,RF,45
+Belarus,2008,0.1,0.13873500000000005,0.05,Q1,change,hybrid,2,RF,45
+Belarus,2009,0.197,0.28698500000000016,0.1,Q1,change,hybrid,2,RF,45
+Belarus,2010,0.257,0.4060949999999999,0.197,Q1,change,hybrid,2,RF,45
+Belgium,2006,1.21,0.9029849999999999,0.867,Q1,change,hybrid,2,RF,45
+Belgium,2007,1.415,1.32321,1.21,Q1,change,hybrid,2,RF,45
+Belgium,2008,1.764,1.43935,1.415,Q1,change,hybrid,2,RF,45
+Belgium,2009,2.555,2.1909949999999996,1.764,Q1,change,hybrid,2,RF,45
+Belgium,2010,3.191,2.46951,2.555,Q1,change,hybrid,2,RF,45
+Brazil,2006,42.398,42.82933,42.512,Q1,change,hybrid,2,RF,45
+Brazil,2007,43.479,43.228265,42.398,Q1,change,hybrid,2,RF,45
+Brazil,2008,42.632,42.57889,43.479,Q1,change,hybrid,2,RF,45
+Brazil,2009,45.542,45.252745,42.632,Q1,change,hybrid,2,RF,45
+Brazil,2010,43.858,44.4553,45.542,Q1,change,hybrid,2,RF,45
+Bulgaria,2006,5.032,5.279935,5.264,Q1,change,hybrid,2,RF,45
+Bulgaria,2007,3.548,2.9530700000000016,5.032,Q1,change,hybrid,2,RF,45
+Bulgaria,2008,3.626,3.944425,3.548,Q1,change,hybrid,2,RF,45
+Bulgaria,2009,5.167,4.24529,3.626,Q1,change,hybrid,2,RF,45
+Bulgaria,2010,7.689,6.19274,5.167,Q1,change,hybrid,2,RF,45
+Canada,2006,27.618,27.64233,28.265,Q1,change,hybrid,2,RF,45
+Canada,2007,27.695,27.438409999999998,27.618,Q1,change,hybrid,2,RF,45
+Canada,2008,28.591,28.460440000000002,27.695,Q1,change,hybrid,2,RF,45
+Canada,2009,29.211,28.87781,28.591,Q1,change,hybrid,2,RF,45
+Canada,2010,27.808,28.282999999999998,29.211,Q1,change,hybrid,2,RF,45
+Chile,2006,22.958,22.931425,22.099,Q1,change,hybrid,2,RF,45
+Chile,2007,19.44,19.068144999999994,22.958,Q1,change,hybrid,2,RF,45
+Chile,2008,21.595,20.98956,19.44,Q1,change,hybrid,2,RF,45
+Chile,2009,22.961,23.406855,21.595,Q1,change,hybrid,2,RF,45
+Chile,2010,19.836,20.601625,22.961,Q1,change,hybrid,2,RF,45
+China,2006,5.578,5.325010000000001,5.554,Q1,change,hybrid,2,RF,45
+China,2007,5.719,5.528825,5.578,Q1,change,hybrid,2,RF,45
+China,2008,7.269,6.749760000000001,5.719,Q1,change,hybrid,2,RF,45
+China,2009,6.936,7.144595,7.269,Q1,change,hybrid,2,RF,45
+China,2010,7.616,7.4754950000000004,6.936,Q1,change,hybrid,2,RF,45
+Colombia,2006,32.251,32.74431,34.173,Q1,change,hybrid,2,RF,45
+Colombia,2007,32.766,32.542105,32.251,Q1,change,hybrid,2,RF,45
+Colombia,2008,32.606,32.584534999999995,32.766,Q1,change,hybrid,2,RF,45
+Colombia,2009,29.995,30.233820000000005,32.606,Q1,change,hybrid,2,RF,45
+Colombia,2010,28.606,28.241699999999998,29.995,Q1,change,hybrid,2,RF,45
+Croatia,2006,17.524,17.41841,18.501,Q1,change,hybrid,2,RF,45
+Croatia,2007,12.393,14.248270000000003,17.524,Q1,change,hybrid,2,RF,45
+Croatia,2008,15.262,13.767959999999999,12.393,Q1,change,hybrid,2,RF,45
+Croatia,2009,19.717,18.025395000000003,15.262,Q1,change,hybrid,2,RF,45
+Croatia,2010,23.851,23.58849,19.717,Q1,change,hybrid,2,RF,45
+Czechia,2006,1.99,2.01055,1.779,Q1,change,hybrid,2,RF,45
+Czechia,2007,1.966,2.09886,1.99,Q1,change,hybrid,2,RF,45
+Czechia,2008,2.397,2.175975,1.966,Q1,change,hybrid,2,RF,45
+Czechia,2009,3.248,2.938115,2.397,Q1,change,hybrid,2,RF,45
+Czechia,2010,3.894,3.437075,3.248,Q1,change,hybrid,2,RF,45
+Denmark,2006,10.851,12.23258,12.804,Q1,change,hybrid,2,RF,45
+Denmark,2007,12.716,12.462539999999999,10.851,Q1,change,hybrid,2,RF,45
+Denmark,2008,13.08,13.958214999999997,12.716,Q1,change,hybrid,2,RF,45
+Denmark,2009,13.767,14.606974999999998,13.08,Q1,change,hybrid,2,RF,45
+Denmark,2010,16.117,15.47721,13.767,Q1,change,hybrid,2,RF,45
+Ecuador,2006,16.252,16.23571,16.597,Q1,change,hybrid,2,RF,45
+Ecuador,2007,19.557,18.58081,16.252,Q1,change,hybrid,2,RF,45
+Ecuador,2008,22.618,21.20696,19.557,Q1,change,hybrid,2,RF,45
+Ecuador,2009,18.929,19.451945000000002,22.618,Q1,change,hybrid,2,RF,45
+Ecuador,2010,15.956,17.933425,18.929,Q1,change,hybrid,2,RF,45
+Egypt,2006,5.172,5.263275,5.386,Q1,change,hybrid,2,RF,45
+Egypt,2007,5.363,5.39661,5.172,Q1,change,hybrid,2,RF,45
+Egypt,2008,5.414,5.368390000000001,5.363,Q1,change,hybrid,2,RF,45
+Egypt,2009,4.801,5.167549999999999,5.414,Q1,change,hybrid,2,RF,45
+Egypt,2010,4.462,4.7546800000000005,4.801,Q1,change,hybrid,2,RF,45
+Estonia,2006,0.612,0.6657900000000001,0.501,Q1,change,hybrid,2,RF,45
+Estonia,2007,0.597,0.69179,0.612,Q1,change,hybrid,2,RF,45
+Estonia,2008,0.915,0.7255050000000002,0.597,Q1,change,hybrid,2,RF,45
+Estonia,2009,2.821,1.23,0.915,Q1,change,hybrid,2,RF,45
+Estonia,2010,4.513,2.29315,2.821,Q1,change,hybrid,2,RF,45
+Finland,2006,17.649,17.953910000000004,19.67,Q1,change,hybrid,2,RF,45
+Finland,2007,18.95,18.952395000000003,17.649,Q1,change,hybrid,2,RF,45
+Finland,2008,22.497,21.345574999999997,18.95,Q1,change,hybrid,2,RF,45
+Finland,2009,19.204,21.781670000000002,22.497,Q1,change,hybrid,2,RF,45
+Finland,2010,19.707,18.143185000000003,19.204,Q1,change,hybrid,2,RF,45
+France,2006,5.97,5.4003250000000005,5.365,Q1,change,hybrid,2,RF,45
+France,2007,6.639,6.26135,5.97,Q1,change,hybrid,2,RF,45
+France,2008,7.632,7.271955,6.639,Q1,change,hybrid,2,RF,45
+France,2009,7.706,7.175045000000001,7.632,Q1,change,hybrid,2,RF,45
+France,2010,8.22,8.534395,7.706,Q1,change,hybrid,2,RF,45
+Germany,2006,6.026,5.586355,5.208,Q1,change,hybrid,2,RF,45
+Germany,2007,7.654,6.50256,6.026,Q1,change,hybrid,2,RF,45
+Germany,2008,7.818,7.7581299999999995,7.654,Q1,change,hybrid,2,RF,45
+Germany,2009,8.454,8.502245,7.818,Q1,change,hybrid,2,RF,45
+Germany,2010,8.792,8.541335,8.454,Q1,change,hybrid,2,RF,45
+Greece,2006,5.45,5.417154999999998,4.601,Q1,change,hybrid,2,RF,45
+Greece,2007,3.345,3.876520000000001,5.45,Q1,change,hybrid,2,RF,45
+Greece,2008,4.134,3.844705,3.345,Q1,change,hybrid,2,RF,45
+Greece,2009,5.996,4.9654549999999995,4.134,Q1,change,hybrid,2,RF,45
+Greece,2010,8.132,6.95017,5.996,Q1,change,hybrid,2,RF,45
+Hong Kong,2009,0.001,0.0777599999999999,0.001,Q1,change,hybrid,2,RF,45
+Hong Kong,2010,0.054,0.11945500000000002,0.001,Q1,change,hybrid,2,RF,45
+Hungary,2006,1.593,1.9565400000000002,1.925,Q1,change,hybrid,2,RF,45
+Hungary,2007,2.089,2.0044150000000003,1.593,Q1,change,hybrid,2,RF,45
+Hungary,2008,3.152,2.4646,2.089,Q1,change,hybrid,2,RF,45
+Hungary,2009,4.023,4.0190850000000005,3.152,Q1,change,hybrid,2,RF,45
+Hungary,2010,4.081,3.9681999999999995,4.023,Q1,change,hybrid,2,RF,45
+India,2006,7.706,7.340365,6.894,Q1,change,hybrid,2,RF,45
+India,2007,7.856,7.73108,7.706,Q1,change,hybrid,2,RF,45
+India,2008,7.257,7.54978,7.856,Q1,change,hybrid,2,RF,45
+India,2009,6.492,7.0072849999999995,7.257,Q1,change,hybrid,2,RF,45
+India,2010,6.609,6.364495,6.492,Q1,change,hybrid,2,RF,45
+Indonesia,2006,3.231,3.436895,3.526,Q1,change,hybrid,2,RF,45
+Indonesia,2007,3.379,3.2574799999999997,3.231,Q1,change,hybrid,2,RF,45
+Indonesia,2008,3.587,3.39833,3.379,Q1,change,hybrid,2,RF,45
+Indonesia,2009,3.672,3.5247100000000002,3.587,Q1,change,hybrid,2,RF,45
+Indonesia,2010,4.403,3.729415,3.672,Q1,change,hybrid,2,RF,45
+Iran,2006,2.501,2.18401,2.143,Q1,change,hybrid,2,RF,45
+Iran,2007,2.271,2.5117499999999997,2.501,Q1,change,hybrid,2,RF,45
+Iran,2008,0.923,1.8433449999999993,2.271,Q1,change,hybrid,2,RF,45
+Iran,2009,0.816,0.8979400000000002,0.923,Q1,change,hybrid,2,RF,45
+Iran,2010,1.196,0.9611899999999995,0.816,Q1,change,hybrid,2,RF,45
+Ireland,2006,3.656,3.2856899999999998,2.879,Q1,change,hybrid,2,RF,45
+Ireland,2007,4.154,3.829985,3.656,Q1,change,hybrid,2,RF,45
+Ireland,2008,5.489,4.77281,4.154,Q1,change,hybrid,2,RF,45
+Ireland,2009,7.055,6.775884999999998,5.489,Q1,change,hybrid,2,RF,45
+Ireland,2010,6.468,6.75416,7.055,Q1,change,hybrid,2,RF,45
+Israel,2006,0.069,0.107575,0.12,Q1,change,hybrid,2,RF,45
+Israel,2007,0.061,0.16149499999999994,0.069,Q1,change,hybrid,2,RF,45
+Israel,2008,0.07,0.11331500000000003,0.061,Q1,change,hybrid,2,RF,45
+Israel,2009,0.154,0.3264600000000003,0.07,Q1,change,hybrid,2,RF,45
+Israel,2010,0.23,0.238725,0.154,Q1,change,hybrid,2,RF,45
+Italy,2006,6.73,6.724795,6.434,Q1,change,hybrid,2,RF,45
+Italy,2007,6.432,6.870715000000001,6.73,Q1,change,hybrid,2,RF,45
+Italy,2008,8.195,7.18656,6.432,Q1,change,hybrid,2,RF,45
+Italy,2009,10.586,9.49461,8.195,Q1,change,hybrid,2,RF,45
+Italy,2010,11.431,11.156945,10.586,Q1,change,hybrid,2,RF,45
+Japan,2006,5.31,5.397505,4.79,Q1,change,hybrid,2,RF,45
+Japan,2007,4.764,4.504359999999999,5.31,Q1,change,hybrid,2,RF,45
+Japan,2008,4.833,4.700865,4.764,Q1,change,hybrid,2,RF,45
+Japan,2009,5.023,5.667495000000001,4.833,Q1,change,hybrid,2,RF,45
+Japan,2010,5.724,5.44655,5.023,Q1,change,hybrid,2,RF,45
+Kazakhstan,2006,4.047,4.1629000000000005,4.432,Q1,change,hybrid,2,RF,45
+Kazakhstan,2007,3.818,3.4944399999999995,4.047,Q1,change,hybrid,2,RF,45
+Kazakhstan,2008,3.285,3.50589,3.818,Q1,change,hybrid,2,RF,45
+Kazakhstan,2009,3.355,3.77691,3.285,Q1,change,hybrid,2,RF,45
+Kazakhstan,2010,3.624,3.379215,3.355,Q1,change,hybrid,2,RF,45
+Latvia,2006,17.916,19.19166,20.919,Q1,change,hybrid,2,RF,45
+Latvia,2007,17.49,17.769735,17.916,Q1,change,hybrid,2,RF,45
+Latvia,2008,19.6,19.79695,17.49,Q1,change,hybrid,2,RF,45
+Latvia,2009,22.802,21.35001,19.6,Q1,change,hybrid,2,RF,45
+Latvia,2010,20.997,22.146919999999998,22.802,Q1,change,hybrid,2,RF,45
+Lithuania,2006,1.643,0.0,1.445,Q1,change,hybrid,2,RF,45
+Lithuania,2007,2.323,2.7235350000000005,1.643,Q1,change,hybrid,2,RF,45
+Lithuania,2008,2.503,2.57015,2.323,Q1,change,hybrid,2,RF,45
+Lithuania,2009,2.831,3.248595,2.503,Q1,change,hybrid,2,RF,45
+Lithuania,2010,4.735,0.781335000000003,2.831,Q1,change,hybrid,2,RF,45
+Luxembourg,2006,1.391,1.3430499999999999,1.168,Q1,change,hybrid,2,RF,45
+Luxembourg,2007,2.558,1.6743500000000002,1.391,Q1,change,hybrid,2,RF,45
+Luxembourg,2008,2.665,2.8776249999999997,2.558,Q1,change,hybrid,2,RF,45
+Luxembourg,2009,2.63,3.18018,2.665,Q1,change,hybrid,2,RF,45
+Luxembourg,2010,2.5,2.67965,2.63,Q1,change,hybrid,2,RF,45
+Malaysia,2006,2.377,2.290095,2.286,Q1,change,hybrid,2,RF,45
+Malaysia,2007,2.181,2.309465,2.377,Q1,change,hybrid,2,RF,45
+Malaysia,2008,2.678,2.443575,2.181,Q1,change,hybrid,2,RF,45
+Malaysia,2009,2.629,2.9548349999999997,2.678,Q1,change,hybrid,2,RF,45
+Malaysia,2010,2.33,2.55377,2.629,Q1,change,hybrid,2,RF,45
+Mexico,2006,5.299,5.20684,5.106,Q1,change,hybrid,2,RF,45
+Mexico,2007,4.92,5.36978,5.299,Q1,change,hybrid,2,RF,45
+Mexico,2008,6.208,5.742375,4.92,Q1,change,hybrid,2,RF,45
+Mexico,2009,4.632,5.33477,6.208,Q1,change,hybrid,2,RF,45
+Mexico,2010,6.029,5.383055,4.632,Q1,change,hybrid,2,RF,45
+Morocco,2006,2.015,2.02056,2.079,Q1,change,hybrid,2,RF,45
+Morocco,2007,2.046,2.17246,2.015,Q1,change,hybrid,2,RF,45
+Morocco,2008,1.894,2.4665549999999996,2.046,Q1,change,hybrid,2,RF,45
+Morocco,2009,4.702,2.733599999999999,1.894,Q1,change,hybrid,2,RF,45
+Morocco,2010,5.875,4.415235,4.702,Q1,change,hybrid,2,RF,45
+Netherlands,2006,2.315,2.29987,2.078,Q1,change,hybrid,2,RF,45
+Netherlands,2007,2.417,2.3862449999999997,2.315,Q1,change,hybrid,2,RF,45
+Netherlands,2008,2.913,2.566325,2.417,Q1,change,hybrid,2,RF,45
+Netherlands,2009,3.43,3.04723,2.913,Q1,change,hybrid,2,RF,45
+Netherlands,2010,3.136,3.05269,3.43,Q1,change,hybrid,2,RF,45
+New Zealand,2006,34.872,34.801309999999994,34.672,Q1,change,hybrid,2,RF,45
+New Zealand,2007,35.474,35.70324,34.872,Q1,change,hybrid,2,RF,45
+New Zealand,2008,34.491,34.64523,35.474,Q1,change,hybrid,2,RF,45
+New Zealand,2009,37.97,37.368050000000004,34.491,Q1,change,hybrid,2,RF,45
+New Zealand,2010,38.803,38.56687,37.97,Q1,change,hybrid,2,RF,45
+North Macedonia,2006,14.141,13.574765,13.081,Q1,change,hybrid,2,RF,45
+North Macedonia,2007,8.661,9.998414999999994,14.141,Q1,change,hybrid,2,RF,45
+North Macedonia,2008,7.438,8.382674999999999,8.661,Q1,change,hybrid,2,RF,45
+North Macedonia,2009,11.347,8.931975,7.438,Q1,change,hybrid,2,RF,45
+North Macedonia,2010,19.775,16.180785,11.347,Q1,change,hybrid,2,RF,45
+Norway,2006,66.739,66.71085000000001,69.735,Q1,change,hybrid,2,RF,45
+Norway,2007,69.299,70.02004000000001,66.739,Q1,change,hybrid,2,RF,45
+Norway,2008,70.057,70.71594,69.299,Q1,change,hybrid,2,RF,45
+Norway,2009,67.998,68.00675000000001,70.057,Q1,change,hybrid,2,RF,45
+Norway,2010,65.738,64.98811500000001,67.998,Q1,change,hybrid,2,RF,45
+Pakistan,2006,12.633,12.976135000000001,13.598,Q1,change,hybrid,2,RF,45
+Pakistan,2007,12.365,12.437769999999999,12.633,Q1,change,hybrid,2,RF,45
+Pakistan,2008,10.553,12.15634,12.365,Q1,change,hybrid,2,RF,45
+Pakistan,2009,10.886,10.54518,10.553,Q1,change,hybrid,2,RF,45
+Pakistan,2010,11.175,11.095614999999999,10.886,Q1,change,hybrid,2,RF,45
+Peru,2006,34.891,34.90078,32.168,Q1,change,hybrid,2,RF,45
+Peru,2007,31.92,33.293045,34.891,Q1,change,hybrid,2,RF,45
+Peru,2008,28.834,30.419135,31.92,Q1,change,hybrid,2,RF,45
+Peru,2009,29.686,29.431055,28.834,Q1,change,hybrid,2,RF,45
+Peru,2010,26.665,28.35202,29.686,Q1,change,hybrid,2,RF,45
+Philippines,2006,18.689,18.521389999999997,16.014,Q1,change,hybrid,2,RF,45
+Philippines,2007,16.632,16.773515000000003,18.689,Q1,change,hybrid,2,RF,45
+Philippines,2008,17.64,17.607465,16.632,Q1,change,hybrid,2,RF,45
+Philippines,2009,17.199,17.106825,17.64,Q1,change,hybrid,2,RF,45
+Philippines,2010,14.876,15.633865000000002,17.199,Q1,change,hybrid,2,RF,45
+Poland,2006,1.249,1.18351,1.135,Q1,change,hybrid,2,RF,45
+Poland,2007,1.562,1.4213600000000002,1.249,Q1,change,hybrid,2,RF,45
+Poland,2008,2.208,1.8251050000000002,1.562,Q1,change,hybrid,2,RF,45
+Poland,2009,3.066,2.538075,2.208,Q1,change,hybrid,2,RF,45
+Poland,2010,3.454,3.300695,3.066,Q1,change,hybrid,2,RF,45
+Portugal,2006,15.573,10.63195,8.116,Q1,change,hybrid,2,RF,45
+Portugal,2007,16.144,15.943705000000001,15.573,Q1,change,hybrid,2,RF,45
+Portugal,2008,15.147,15.780984999999998,16.144,Q1,change,hybrid,2,RF,45
+Portugal,2009,18.849,18.245040000000003,15.147,Q1,change,hybrid,2,RF,45
+Portugal,2010,27.393,24.006465000000002,18.849,Q1,change,hybrid,2,RF,45
+Romania,2006,11.173,11.632784999999998,12.629,Q1,change,hybrid,2,RF,45
+Romania,2007,10.139,11.180535,11.173,Q1,change,hybrid,2,RF,45
+Romania,2008,10.973,11.690309999999998,10.139,Q1,change,hybrid,2,RF,45
+Romania,2009,11.454,12.986930000000001,10.973,Q1,change,hybrid,2,RF,45
+Romania,2010,14.469,13.976119999999998,11.454,Q1,change,hybrid,2,RF,45
+Russia,2006,6.31,6.273210000000001,6.604,Q1,change,hybrid,2,RF,45
+Russia,2007,6.371,6.482444999999999,6.31,Q1,change,hybrid,2,RF,45
+Russia,2008,5.867,6.165360000000001,6.371,Q1,change,hybrid,2,RF,45
+Russia,2009,6.485,6.48752,5.867,Q1,change,hybrid,2,RF,45
+Russia,2010,5.932,6.105925,6.485,Q1,change,hybrid,2,RF,45
+Slovakia,2006,6.482,6.64807,5.972,Q1,change,hybrid,2,RF,45
+Slovakia,2007,7.169,6.395205000000001,6.482,Q1,change,hybrid,2,RF,45
+Slovakia,2008,6.531,7.551924999999999,7.169,Q1,change,hybrid,2,RF,45
+Slovakia,2009,7.752,7.2246049999999995,6.531,Q1,change,hybrid,2,RF,45
+Slovakia,2010,8.702,8.23613,7.752,Q1,change,hybrid,2,RF,45
+Slovenia,2006,12.315,11.340595,12.046,Q1,change,hybrid,2,RF,45
+Slovenia,2007,11.383,11.375235,12.315,Q1,change,hybrid,2,RF,45
+Slovenia,2008,13.359,13.466414999999998,11.383,Q1,change,hybrid,2,RF,45
+Slovenia,2009,16.353,15.83846,13.359,Q1,change,hybrid,2,RF,45
+Slovenia,2010,15.926,15.382500000000002,16.353,Q1,change,hybrid,2,RF,45
+South Africa,2006,0.731,0.5680549999999999,0.409,Q1,change,hybrid,2,RF,45
+South Africa,2007,0.76,0.72456,0.731,Q1,change,hybrid,2,RF,45
+South Africa,2008,0.39,0.8443650000000001,0.76,Q1,change,hybrid,2,RF,45
+South Africa,2009,0.409,0.467885,0.39,Q1,change,hybrid,2,RF,45
+South Africa,2010,0.326,0.42183,0.409,Q1,change,hybrid,2,RF,45
+South Korea,2006,0.45,0.407035,0.454,Q1,change,hybrid,2,RF,45
+South Korea,2007,0.504,0.22670500000000018,0.45,Q1,change,hybrid,2,RF,45
+South Korea,2008,0.529,0.6064099999999999,0.504,Q1,change,hybrid,2,RF,45
+South Korea,2009,0.57,0.535255,0.529,Q1,change,hybrid,2,RF,45
+South Korea,2010,0.662,0.3004900000000003,0.57,Q1,change,hybrid,2,RF,45
+Spain,2006,8.361,8.143990000000002,6.923,Q1,change,hybrid,2,RF,45
+Spain,2007,9.065,8.073020000000001,8.361,Q1,change,hybrid,2,RF,45
+Spain,2008,9.948,9.704934999999999,9.065,Q1,change,hybrid,2,RF,45
+Spain,2009,12.662,11.546804999999999,9.948,Q1,change,hybrid,2,RF,45
+Spain,2010,16.743,15.602995000000002,12.662,Q1,change,hybrid,2,RF,45
+Sweden,2006,32.325,31.93215,34.65,Q1,change,hybrid,2,RF,45
+Sweden,2007,34.601,34.733180000000004,32.325,Q1,change,hybrid,2,RF,45
+Sweden,2008,37.008,36.188655,34.601,Q1,change,hybrid,2,RF,45
+Sweden,2009,39.18,37.606245,37.008,Q1,change,hybrid,2,RF,45
+Sweden,2010,38.56,39.206345,39.18,Q1,change,hybrid,2,RF,45
+Switzerland,2006,26.049,28.797105,27.377,Q1,change,hybrid,2,RF,45
+Switzerland,2007,29.712,29.040480000000002,26.049,Q1,change,hybrid,2,RF,45
+Switzerland,2008,29.264,28.354605,29.712,Q1,change,hybrid,2,RF,45
+Switzerland,2009,28.949,28.480425,29.264,Q1,change,hybrid,2,RF,45
+Switzerland,2010,29.909,29.024030000000003,28.949,Q1,change,hybrid,2,RF,45
+Taiwan,2006,1.477,1.4427050000000001,1.474,Q1,change,hybrid,2,RF,45
+Taiwan,2007,1.599,1.5178,1.477,Q1,change,hybrid,2,RF,45
+Taiwan,2008,1.578,1.7923200000000001,1.599,Q1,change,hybrid,2,RF,45
+Taiwan,2009,1.525,1.77583,1.578,Q1,change,hybrid,2,RF,45
+Taiwan,2010,1.593,1.4338199999999999,1.525,Q1,change,hybrid,2,RF,45
+Thailand,2006,2.977,2.69988,2.275,Q1,change,hybrid,2,RF,45
+Thailand,2007,2.964,2.92569,2.977,Q1,change,hybrid,2,RF,45
+Thailand,2008,3.019,2.99206,2.964,Q1,change,hybrid,2,RF,45
+Thailand,2009,3.156,3.02149,3.019,Q1,change,hybrid,2,RF,45
+Thailand,2010,2.904,2.9487750000000004,3.156,Q1,change,hybrid,2,RF,45
+Turkey,2006,11.477,11.381455,11.419,Q1,change,hybrid,2,RF,45
+Turkey,2007,8.792,9.813085000000001,11.477,Q1,change,hybrid,2,RF,45
+Turkey,2008,8.227,8.38853,8.792,Q1,change,hybrid,2,RF,45
+Turkey,2009,8.93,8.223700000000001,8.227,Q1,change,hybrid,2,RF,45
+Turkey,2010,12.286,10.993179999999999,8.93,Q1,change,hybrid,2,RF,45
+Ukraine,2006,2.263,2.246195,2.212,Q1,change,hybrid,2,RF,45
+Ukraine,2007,1.836,2.1413349999999998,2.263,Q1,change,hybrid,2,RF,45
+Ukraine,2008,2.133,2.1361650000000005,1.836,Q1,change,hybrid,2,RF,45
+Ukraine,2009,2.548,2.6423450000000006,2.133,Q1,change,hybrid,2,RF,45
+Ukraine,2010,2.61,2.588905,2.548,Q1,change,hybrid,2,RF,45
+United Kingdom,2006,2.121,2.18628,1.928,Q1,change,hybrid,2,RF,45
+United Kingdom,2007,2.423,2.1578049999999998,2.121,Q1,change,hybrid,2,RF,45
+United Kingdom,2008,2.91,2.67951,2.423,Q1,change,hybrid,2,RF,45
+United Kingdom,2009,3.549,3.63933,2.91,Q1,change,hybrid,2,RF,45
+United Kingdom,2010,3.671,3.378535,3.549,Q1,change,hybrid,2,RF,45
+United States,2006,4.679,4.232810000000001,4.219,Q1,change,hybrid,2,RF,45
+United States,2007,4.373,4.53096,4.679,Q1,change,hybrid,2,RF,45
+United States,2008,5.005,4.54573,4.373,Q1,change,hybrid,2,RF,45
+United States,2009,5.8,5.612295,5.005,Q1,change,hybrid,2,RF,45
+United States,2010,5.841,5.74063,5.8,Q1,change,hybrid,2,RF,45
+Uzbekistan,2006,3.159,3.8479400000000004,3.499,Q1,change,hybrid,2,RF,45
+Uzbekistan,2007,3.236,3.1144049999999996,3.159,Q1,change,hybrid,2,RF,45
+Uzbekistan,2008,2.329,3.48821,3.236,Q1,change,hybrid,2,RF,45
+Uzbekistan,2009,3.448,2.5425050000000002,2.329,Q1,change,hybrid,2,RF,45
+Uzbekistan,2010,4.281,3.7644650000000004,3.448,Q1,change,hybrid,2,RF,45
+Venezuela,2006,24.402,24.237904999999998,24.534,Q1,change,hybrid,2,RF,45
+Venezuela,2007,23.413,23.559305000000002,24.402,Q1,change,hybrid,2,RF,45
+Venezuela,2008,24.759,24.19176,23.413,Q1,change,hybrid,2,RF,45
+Venezuela,2009,24.416,24.007725,24.759,Q1,change,hybrid,2,RF,45
+Venezuela,2010,22.484,23.76697,24.416,Q1,change,hybrid,2,RF,45
+Vietnam,2006,16.607,14.572229999999998,12.847,Q1,change,hybrid,2,RF,45
+Vietnam,2007,17.202,16.75617,16.607,Q1,change,hybrid,2,RF,45
+Vietnam,2008,16.01,15.040100000000002,17.202,Q1,change,hybrid,2,RF,45
+Vietnam,2009,17.948,17.430215,16.01,Q1,change,hybrid,2,RF,45
+Vietnam,2010,14.712,16.331535000000002,17.948,Q1,change,hybrid,2,RF,45

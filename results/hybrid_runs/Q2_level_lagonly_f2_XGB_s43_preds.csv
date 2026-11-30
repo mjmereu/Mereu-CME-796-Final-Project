@@ -1,0 +1,335 @@
+country,year,label_year,actual,predicted,proba,Q,variant,featset,fold,model,seed
+Algeria,2006,2011,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Algeria,2007,2012,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Algeria,2008,2013,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Algeria,2009,2014,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Algeria,2010,2015,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Argentina,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Argentina,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Argentina,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Argentina,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Argentina,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Australia,2006,2011,0,0,0.37335804,Q2,level,lagonly,2,XGB,43
+Australia,2007,2012,0,0,0.006102361,Q2,level,lagonly,2,XGB,43
+Australia,2008,2013,0,0,0.02270957,Q2,level,lagonly,2,XGB,43
+Australia,2009,2014,0,0,0.0018122543,Q2,level,lagonly,2,XGB,43
+Australia,2010,2015,0,0,0.047419067,Q2,level,lagonly,2,XGB,43
+Austria,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Austria,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Austria,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Austria,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Austria,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Azerbaijan,2006,2011,0,0,0.14916204,Q2,level,lagonly,2,XGB,43
+Azerbaijan,2007,2012,0,0,0.44382995,Q2,level,lagonly,2,XGB,43
+Azerbaijan,2008,2013,0,0,0.101121604,Q2,level,lagonly,2,XGB,43
+Azerbaijan,2009,2014,0,1,0.61854017,Q2,level,lagonly,2,XGB,43
+Azerbaijan,2010,2015,0,1,0.9411809,Q2,level,lagonly,2,XGB,43
+Bangladesh,2006,2011,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Bangladesh,2007,2012,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Bangladesh,2008,2013,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Bangladesh,2009,2014,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Bangladesh,2010,2015,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Belarus,2006,2011,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Belarus,2007,2012,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Belarus,2008,2013,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Belarus,2009,2014,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Belarus,2010,2015,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Belgium,2006,2011,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Belgium,2007,2012,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Belgium,2008,2013,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Belgium,2009,2014,0,0,0.006764418,Q2,level,lagonly,2,XGB,43
+Belgium,2010,2015,0,0,0.004453933,Q2,level,lagonly,2,XGB,43
+Brazil,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Brazil,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Brazil,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Brazil,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Brazil,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Bulgaria,2006,2011,0,0,0.2285654,Q2,level,lagonly,2,XGB,43
+Bulgaria,2007,2012,1,0,0.002178019,Q2,level,lagonly,2,XGB,43
+Bulgaria,2008,2013,1,0,0.019734042,Q2,level,lagonly,2,XGB,43
+Bulgaria,2009,2014,1,1,0.70479697,Q2,level,lagonly,2,XGB,43
+Bulgaria,2010,2015,1,1,0.96998256,Q2,level,lagonly,2,XGB,43
+Canada,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Canada,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Canada,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Canada,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Canada,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Chile,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Chile,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Chile,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Chile,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Chile,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+China,2006,2011,1,1,0.55119437,Q2,level,lagonly,2,XGB,43
+China,2007,2012,1,0,0.34484404,Q2,level,lagonly,2,XGB,43
+China,2008,2013,1,1,0.9240682,Q2,level,lagonly,2,XGB,43
+China,2009,2014,1,1,0.6592704,Q2,level,lagonly,2,XGB,43
+China,2010,2015,1,1,0.95732856,Q2,level,lagonly,2,XGB,43
+Colombia,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Colombia,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Colombia,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Colombia,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Colombia,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Croatia,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Croatia,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Croatia,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Croatia,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Croatia,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Czechia,2006,2011,0,0,0.0072705722,Q2,level,lagonly,2,XGB,43
+Czechia,2007,2012,0,0,0.0074486653,Q2,level,lagonly,2,XGB,43
+Czechia,2008,2013,0,0,0.0063634804,Q2,level,lagonly,2,XGB,43
+Czechia,2009,2014,0,0,0.004453933,Q2,level,lagonly,2,XGB,43
+Czechia,2010,2015,0,0,0.0018122543,Q2,level,lagonly,2,XGB,43
+Denmark,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Denmark,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Denmark,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Denmark,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Denmark,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Ecuador,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Ecuador,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Ecuador,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Ecuador,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Ecuador,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Egypt,2006,2011,0,0,0.100648336,Q2,level,lagonly,2,XGB,43
+Egypt,2007,2012,0,0,0.48909357,Q2,level,lagonly,2,XGB,43
+Egypt,2008,2013,0,0,0.15703642,Q2,level,lagonly,2,XGB,43
+Egypt,2009,2014,0,0,0.27521,Q2,level,lagonly,2,XGB,43
+Egypt,2010,2015,0,0,0.008310091,Q2,level,lagonly,2,XGB,43
+Estonia,2006,2011,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Estonia,2007,2012,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Estonia,2008,2013,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Estonia,2009,2014,0,0,0.0051926062,Q2,level,lagonly,2,XGB,43
+Estonia,2010,2015,0,0,0.009246396,Q2,level,lagonly,2,XGB,43
+Finland,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Finland,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Finland,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Finland,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Finland,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+France,2006,2011,1,1,0.63895386,Q2,level,lagonly,2,XGB,43
+France,2007,2012,1,1,0.83163875,Q2,level,lagonly,2,XGB,43
+France,2008,2013,1,1,0.9975253,Q2,level,lagonly,2,XGB,43
+France,2009,2014,1,1,0.9293634,Q2,level,lagonly,2,XGB,43
+France,2010,2015,0,1,0.9293634,Q2,level,lagonly,2,XGB,43
+Germany,2006,2011,1,0,0.49196965,Q2,level,lagonly,2,XGB,43
+Germany,2007,2012,1,1,0.9975253,Q2,level,lagonly,2,XGB,43
+Germany,2008,2013,1,1,0.9967115,Q2,level,lagonly,2,XGB,43
+Germany,2009,2014,1,1,0.9967115,Q2,level,lagonly,2,XGB,43
+Germany,2010,2015,1,1,0.99744296,Q2,level,lagonly,2,XGB,43
+Greece,2006,2011,0,0,0.24505685,Q2,level,lagonly,2,XGB,43
+Greece,2007,2012,1,0,0.012868036,Q2,level,lagonly,2,XGB,43
+Greece,2008,2013,1,0,0.3126282,Q2,level,lagonly,2,XGB,43
+Greece,2009,2014,1,0,0.43618327,Q2,level,lagonly,2,XGB,43
+Greece,2010,2015,1,1,0.9293634,Q2,level,lagonly,2,XGB,43
+Hong Kong,2008,2013,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Hong Kong,2009,2014,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Hong Kong,2010,2015,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Hungary,2006,2011,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Hungary,2007,2012,0,0,0.009051624,Q2,level,lagonly,2,XGB,43
+Hungary,2008,2013,0,0,0.004504106,Q2,level,lagonly,2,XGB,43
+Hungary,2009,2014,0,0,0.0053749257,Q2,level,lagonly,2,XGB,43
+Hungary,2010,2015,0,0,0.002399907,Q2,level,lagonly,2,XGB,43
+India,2006,2011,1,1,0.9950948,Q2,level,lagonly,2,XGB,43
+India,2007,2012,0,1,0.9970872,Q2,level,lagonly,2,XGB,43
+India,2008,2013,0,1,0.9240682,Q2,level,lagonly,2,XGB,43
+India,2009,2014,0,0,0.36017296,Q2,level,lagonly,2,XGB,43
+India,2010,2015,0,1,0.7362735,Q2,level,lagonly,2,XGB,43
+Indonesia,2006,2011,0,0,0.014031992,Q2,level,lagonly,2,XGB,43
+Indonesia,2007,2012,0,0,0.012868036,Q2,level,lagonly,2,XGB,43
+Indonesia,2008,2013,0,0,0.0061959377,Q2,level,lagonly,2,XGB,43
+Indonesia,2009,2014,0,0,0.0019560615,Q2,level,lagonly,2,XGB,43
+Indonesia,2010,2015,0,0,0.026020303,Q2,level,lagonly,2,XGB,43
+Iran,2006,2011,0,0,0.00632332,Q2,level,lagonly,2,XGB,43
+Iran,2007,2012,0,0,0.059389673,Q2,level,lagonly,2,XGB,43
+Iran,2008,2013,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Iran,2009,2014,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Iran,2010,2015,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Ireland,2006,2011,1,0,0.0098825935,Q2,level,lagonly,2,XGB,43
+Ireland,2007,2012,1,0,0.08925852,Q2,level,lagonly,2,XGB,43
+Ireland,2008,2013,1,0,0.15703642,Q2,level,lagonly,2,XGB,43
+Ireland,2009,2014,1,1,0.8047148,Q2,level,lagonly,2,XGB,43
+Ireland,2010,2015,1,0,0.25536343,Q2,level,lagonly,2,XGB,43
+Israel,2006,2011,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Israel,2007,2012,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Israel,2008,2013,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Israel,2009,2014,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Israel,2010,2015,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Italy,2006,2011,1,1,0.7218106,Q2,level,lagonly,2,XGB,43
+Italy,2007,2012,1,1,0.51718855,Q2,level,lagonly,2,XGB,43
+Italy,2008,2013,1,1,0.9907511,Q2,level,lagonly,2,XGB,43
+Italy,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Italy,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Japan,2006,2011,0,0,0.090064384,Q2,level,lagonly,2,XGB,43
+Japan,2007,2012,0,0,0.103457324,Q2,level,lagonly,2,XGB,43
+Japan,2008,2013,0,0,0.08599734,Q2,level,lagonly,2,XGB,43
+Japan,2009,2014,0,0,0.16286932,Q2,level,lagonly,2,XGB,43
+Japan,2010,2015,0,1,0.7594351,Q2,level,lagonly,2,XGB,43
+Kazakhstan,2006,2011,0,0,0.023039378,Q2,level,lagonly,2,XGB,43
+Kazakhstan,2007,2012,0,0,0.018853795,Q2,level,lagonly,2,XGB,43
+Kazakhstan,2008,2013,0,0,0.004453933,Q2,level,lagonly,2,XGB,43
+Kazakhstan,2009,2014,0,0,0.012868036,Q2,level,lagonly,2,XGB,43
+Kazakhstan,2010,2015,0,0,0.0019560615,Q2,level,lagonly,2,XGB,43
+Latvia,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Latvia,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Latvia,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Latvia,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Latvia,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Lithuania,2006,2011,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Lithuania,2007,2012,0,0,0.037926268,Q2,level,lagonly,2,XGB,43
+Lithuania,2008,2013,0,0,0.00632332,Q2,level,lagonly,2,XGB,43
+Lithuania,2009,2014,0,0,0.0051926062,Q2,level,lagonly,2,XGB,43
+Lithuania,2010,2015,0,0,0.025825135,Q2,level,lagonly,2,XGB,43
+Luxembourg,2006,2011,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Luxembourg,2007,2012,0,0,0.006764418,Q2,level,lagonly,2,XGB,43
+Luxembourg,2008,2013,0,0,0.019014398,Q2,level,lagonly,2,XGB,43
+Luxembourg,2009,2014,0,0,0.006764418,Q2,level,lagonly,2,XGB,43
+Luxembourg,2010,2015,0,0,0.00632332,Q2,level,lagonly,2,XGB,43
+Malaysia,2006,2011,0,0,0.006987958,Q2,level,lagonly,2,XGB,43
+Malaysia,2007,2012,0,0,0.015319619,Q2,level,lagonly,2,XGB,43
+Malaysia,2008,2013,0,0,0.019014398,Q2,level,lagonly,2,XGB,43
+Malaysia,2009,2014,0,0,0.006764418,Q2,level,lagonly,2,XGB,43
+Malaysia,2010,2015,0,0,0.037926268,Q2,level,lagonly,2,XGB,43
+Mexico,2006,2011,0,0,0.090064384,Q2,level,lagonly,2,XGB,43
+Mexico,2007,2012,0,1,0.54560703,Q2,level,lagonly,2,XGB,43
+Mexico,2008,2013,0,1,0.94171524,Q2,level,lagonly,2,XGB,43
+Mexico,2009,2014,0,0,0.085870124,Q2,level,lagonly,2,XGB,43
+Mexico,2010,2015,0,1,0.53312194,Q2,level,lagonly,2,XGB,43
+Morocco,2006,2011,0,0,0.0072705722,Q2,level,lagonly,2,XGB,43
+Morocco,2007,2012,0,0,0.0072705722,Q2,level,lagonly,2,XGB,43
+Morocco,2008,2013,0,0,0.0075437063,Q2,level,lagonly,2,XGB,43
+Morocco,2009,2014,0,0,0.0840837,Q2,level,lagonly,2,XGB,43
+Morocco,2010,2015,0,1,0.591892,Q2,level,lagonly,2,XGB,43
+Netherlands,2006,2011,0,0,0.037926268,Q2,level,lagonly,2,XGB,43
+Netherlands,2007,2012,0,0,0.0063634804,Q2,level,lagonly,2,XGB,43
+Netherlands,2008,2013,0,0,0.00549989,Q2,level,lagonly,2,XGB,43
+Netherlands,2009,2014,0,0,0.012868036,Q2,level,lagonly,2,XGB,43
+Netherlands,2010,2015,0,0,0.004504106,Q2,level,lagonly,2,XGB,43
+New Zealand,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+New Zealand,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+New Zealand,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+New Zealand,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+New Zealand,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+North Macedonia,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+North Macedonia,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+North Macedonia,2008,2013,1,1,0.9635379,Q2,level,lagonly,2,XGB,43
+North Macedonia,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+North Macedonia,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Norway,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Norway,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Norway,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Norway,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Norway,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Pakistan,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Pakistan,2007,2012,0,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Pakistan,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Pakistan,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Pakistan,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Peru,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Peru,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Peru,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Peru,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Peru,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Philippines,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Philippines,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Philippines,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Philippines,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Philippines,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Poland,2006,2011,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Poland,2007,2012,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Poland,2008,2013,0,0,0.050357465,Q2,level,lagonly,2,XGB,43
+Poland,2009,2014,0,0,0.015864097,Q2,level,lagonly,2,XGB,43
+Poland,2010,2015,0,0,0.0021051452,Q2,level,lagonly,2,XGB,43
+Portugal,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Portugal,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Portugal,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Portugal,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Portugal,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Romania,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Romania,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Romania,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Romania,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Romania,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Russia,2006,2011,0,1,0.7032566,Q2,level,lagonly,2,XGB,43
+Russia,2007,2012,0,1,0.9715028,Q2,level,lagonly,2,XGB,43
+Russia,2008,2013,0,1,0.7013273,Q2,level,lagonly,2,XGB,43
+Russia,2009,2014,0,0,0.36017296,Q2,level,lagonly,2,XGB,43
+Russia,2010,2015,0,1,0.591892,Q2,level,lagonly,2,XGB,43
+Slovakia,2006,2011,1,1,0.7500168,Q2,level,lagonly,2,XGB,43
+Slovakia,2007,2012,1,1,0.7593287,Q2,level,lagonly,2,XGB,43
+Slovakia,2008,2013,1,1,0.6667773,Q2,level,lagonly,2,XGB,43
+Slovakia,2009,2014,1,1,0.86381733,Q2,level,lagonly,2,XGB,43
+Slovakia,2010,2015,1,1,0.9975253,Q2,level,lagonly,2,XGB,43
+Slovenia,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Slovenia,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Slovenia,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Slovenia,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Slovenia,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+South Africa,2006,2011,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+South Africa,2007,2012,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+South Africa,2008,2013,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+South Africa,2009,2014,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+South Africa,2010,2015,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+South Korea,2006,2011,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+South Korea,2007,2012,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+South Korea,2008,2013,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+South Korea,2009,2014,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+South Korea,2010,2015,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Spain,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Spain,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Spain,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Spain,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Spain,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Sweden,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Sweden,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Sweden,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Sweden,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Sweden,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Switzerland,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Switzerland,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Switzerland,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Switzerland,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Switzerland,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Taiwan,2006,2011,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Taiwan,2007,2012,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Taiwan,2008,2013,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Taiwan,2009,2014,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Taiwan,2010,2015,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Thailand,2006,2011,0,0,0.00549989,Q2,level,lagonly,2,XGB,43
+Thailand,2007,2012,0,0,0.00549989,Q2,level,lagonly,2,XGB,43
+Thailand,2008,2013,0,0,0.00549989,Q2,level,lagonly,2,XGB,43
+Thailand,2009,2014,0,0,0.004504106,Q2,level,lagonly,2,XGB,43
+Thailand,2010,2015,0,0,0.00549989,Q2,level,lagonly,2,XGB,43
+Trinidad and Tobago,2010,2015,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Turkey,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Turkey,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Turkey,2008,2013,1,1,0.9907511,Q2,level,lagonly,2,XGB,43
+Turkey,2009,2014,1,1,0.984854,Q2,level,lagonly,2,XGB,43
+Turkey,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Ukraine,2006,2011,0,0,0.059389673,Q2,level,lagonly,2,XGB,43
+Ukraine,2007,2012,0,0,0.0031152205,Q2,level,lagonly,2,XGB,43
+Ukraine,2008,2013,0,0,0.021667924,Q2,level,lagonly,2,XGB,43
+Ukraine,2009,2014,0,0,0.006764418,Q2,level,lagonly,2,XGB,43
+Ukraine,2010,2015,0,0,0.006764418,Q2,level,lagonly,2,XGB,43
+United Kingdom,2006,2011,0,0,0.021667924,Q2,level,lagonly,2,XGB,43
+United Kingdom,2007,2012,0,0,0.006262123,Q2,level,lagonly,2,XGB,43
+United Kingdom,2008,2013,0,0,0.00549989,Q2,level,lagonly,2,XGB,43
+United Kingdom,2009,2014,0,0,0.0019560615,Q2,level,lagonly,2,XGB,43
+United Kingdom,2010,2015,1,0,0.0019560615,Q2,level,lagonly,2,XGB,43
+United States,2006,2011,1,0,0.23993644,Q2,level,lagonly,2,XGB,43
+United States,2007,2012,1,0,0.38479295,Q2,level,lagonly,2,XGB,43
+United States,2008,2013,0,1,0.6561171,Q2,level,lagonly,2,XGB,43
+United States,2009,2014,0,1,0.58945644,Q2,level,lagonly,2,XGB,43
+United States,2010,2015,0,1,0.5901158,Q2,level,lagonly,2,XGB,43
+Uzbekistan,2006,2011,0,0,0.013288223,Q2,level,lagonly,2,XGB,43
+Uzbekistan,2007,2012,0,0,0.004453933,Q2,level,lagonly,2,XGB,43
+Uzbekistan,2008,2013,0,0,0.037926268,Q2,level,lagonly,2,XGB,43
+Uzbekistan,2009,2014,0,0,0.00242321,Q2,level,lagonly,2,XGB,43
+Uzbekistan,2010,2015,0,0,0.047419067,Q2,level,lagonly,2,XGB,43
+Venezuela,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Venezuela,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Venezuela,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Venezuela,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Venezuela,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Vietnam,2006,2011,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Vietnam,2007,2012,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Vietnam,2008,2013,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Vietnam,2009,2014,1,1,0.99669373,Q2,level,lagonly,2,XGB,43
+Vietnam,2010,2015,1,1,0.99669373,Q2,level,lagonly,2,XGB,43

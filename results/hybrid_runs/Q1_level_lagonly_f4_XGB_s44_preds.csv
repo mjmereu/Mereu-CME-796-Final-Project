@@ -1,0 +1,206 @@
+country,year,actual,predicted,lag1,Q,variant,featset,fold,model,seed
+Algeria,2016,0.146,0.17861219,0.097,Q1,level,lagonly,4,XGB,44
+Algeria,2017,0.247,0.17861219,0.146,Q1,level,lagonly,4,XGB,44
+Algeria,2018,0.288,0.23537761,0.247,Q1,level,lagonly,4,XGB,44
+Argentina,2016,10.172,11.688499,10.893,Q1,level,lagonly,4,XGB,44
+Argentina,2017,10.979,11.620585,10.172,Q1,level,lagonly,4,XGB,44
+Argentina,2018,11.332,11.688499,10.979,Q1,level,lagonly,4,XGB,44
+Australia,2016,7.186,6.6340218,6.282,Q1,level,lagonly,4,XGB,44
+Australia,2017,6.743,7.26905,7.186,Q1,level,lagonly,4,XGB,44
+Australia,2018,8.278,6.736097,6.743,Q1,level,lagonly,4,XGB,44
+Austria,2016,35.699,34.493656,35.003,Q1,level,lagonly,4,XGB,44
+Austria,2017,34.538,35.124012,35.699,Q1,level,lagonly,4,XGB,44
+Austria,2018,34.528,33.941525,34.538,Q1,level,lagonly,4,XGB,44
+Azerbaijan,2016,3.331,2.8839152,2.747,Q1,level,lagonly,4,XGB,44
+Azerbaijan,2017,3.035,3.2939608,3.331,Q1,level,lagonly,4,XGB,44
+Azerbaijan,2018,3.066,3.174349,3.035,Q1,level,lagonly,4,XGB,44
+Bangladesh,2016,0.773,0.9697276,0.773,Q1,level,lagonly,4,XGB,44
+Bangladesh,2017,0.852,0.9697276,0.773,Q1,level,lagonly,4,XGB,44
+Bangladesh,2018,0.707,0.9697276,0.852,Q1,level,lagonly,4,XGB,44
+Belarus,2016,0.422,0.42960864,0.357,Q1,level,lagonly,4,XGB,44
+Belarus,2017,0.763,0.4834491,0.422,Q1,level,lagonly,4,XGB,44
+Belarus,2018,0.626,0.9697276,0.763,Q1,level,lagonly,4,XGB,44
+Belgium,2016,6.483,6.6241536,6.798,Q1,level,lagonly,4,XGB,44
+Belgium,2017,7.061,6.736097,6.483,Q1,level,lagonly,4,XGB,44
+Belgium,2018,7.538,7.26905,7.061,Q1,level,lagonly,4,XGB,44
+Brazil,2016,42.978,39.188698,40.034,Q1,level,lagonly,4,XGB,44
+Brazil,2017,42.651,41.17782,42.978,Q1,level,lagonly,4,XGB,44
+Brazil,2018,45.428,41.17782,42.651,Q1,level,lagonly,4,XGB,44
+Bulgaria,2016,9.809,12.5129175,11.299,Q1,level,lagonly,4,XGB,44
+Bulgaria,2017,8.443,11.154877,9.809,Q1,level,lagonly,4,XGB,44
+Bulgaria,2018,12.589,9.044044,8.443,Q1,level,lagonly,4,XGB,44
+Canada,2016,29.699,29.377258,28.815,Q1,level,lagonly,4,XGB,44
+Canada,2017,29.773,30.811855,29.699,Q1,level,lagonly,4,XGB,44
+Canada,2018,28.892,30.811855,29.773,Q1,level,lagonly,4,XGB,44
+Chile,2016,20.18,21.140022,21.905,Q1,level,lagonly,4,XGB,44
+Chile,2017,22.318,20.073929,20.18,Q1,level,lagonly,4,XGB,44
+Chile,2018,24.334,20.885221,22.318,Q1,level,lagonly,4,XGB,44
+China,2016,11.726,10.799692,10.833,Q1,level,lagonly,4,XGB,44
+China,2017,12.292,11.8017845,11.726,Q1,level,lagonly,4,XGB,44
+China,2018,12.862,12.301413,12.292,Q1,level,lagonly,4,XGB,44
+Colombia,2016,25.639,27.89201,27.785,Q1,level,lagonly,4,XGB,44
+Colombia,2017,30.292,26.750109,25.639,Q1,level,lagonly,4,XGB,44
+Colombia,2018,29.727,29.034525,30.292,Q1,level,lagonly,4,XGB,44
+Croatia,2016,23.881,21.313942,22.672,Q1,level,lagonly,4,XGB,44
+Croatia,2017,20.28,22.232468,23.881,Q1,level,lagonly,4,XGB,44
+Croatia,2018,27.056,20.073929,20.28,Q1,level,lagonly,4,XGB,44
+Czechia,2016,6.7,6.736097,6.633,Q1,level,lagonly,4,XGB,44
+Czechia,2017,6.5,6.736097,6.7,Q1,level,lagonly,4,XGB,44
+Czechia,2018,6.36,6.736097,6.5,Q1,level,lagonly,4,XGB,44
+Denmark,2016,27.455,29.377258,28.598,Q1,level,lagonly,4,XGB,44
+Denmark,2017,32.162,27.89201,27.455,Q1,level,lagonly,4,XGB,44
+Denmark,2018,30.938,30.909254,32.162,Q1,level,lagonly,4,XGB,44
+Ecuador,2016,23.698,19.880949,19.69,Q1,level,lagonly,4,XGB,44
+Ecuador,2017,28.489,22.232468,23.698,Q1,level,lagonly,4,XGB,44
+Ecuador,2018,27.487,28.541279,28.489,Q1,level,lagonly,4,XGB,44
+Egypt,2016,4.131,4.6340837,4.329,Q1,level,lagonly,4,XGB,44
+Egypt,2017,3.87,4.6340837,4.131,Q1,level,lagonly,4,XGB,44
+Egypt,2018,4.082,3.9695568,3.87,Q1,level,lagonly,4,XGB,44
+Estonia,2016,6.731,6.848705,6.9,Q1,level,lagonly,4,XGB,44
+Estonia,2017,7.134,6.736097,6.731,Q1,level,lagonly,4,XGB,44
+Estonia,2018,8.033,7.26905,7.134,Q1,level,lagonly,4,XGB,44
+Finland,2016,26.694,29.372784,28.262,Q1,level,lagonly,4,XGB,44
+Finland,2017,28.758,26.73477,26.694,Q1,level,lagonly,4,XGB,44
+Finland,2018,28.736,29.377258,28.758,Q1,level,lagonly,4,XGB,44
+France,2016,10.783,11.620585,9.986,Q1,level,lagonly,4,XGB,44
+France,2017,10.245,10.799692,10.783,Q1,level,lagonly,4,XGB,44
+France,2018,11.961,11.100799,10.245,Q1,level,lagonly,4,XGB,44
+Germany,2016,14.66,15.019812,14.878,Q1,level,lagonly,4,XGB,44
+Germany,2017,16.246,15.019812,14.66,Q1,level,lagonly,4,XGB,44
+Germany,2018,17.135,16.921352,16.246,Q1,level,lagonly,4,XGB,44
+Greece,2016,13.663,12.538265,13.46,Q1,level,lagonly,4,XGB,44
+Greece,2017,12.054,12.538265,13.663,Q1,level,lagonly,4,XGB,44
+Greece,2018,13.841,11.8017845,12.054,Q1,level,lagonly,4,XGB,44
+Hong Kong,2016,0.102,0.17861219,0.085,Q1,level,lagonly,4,XGB,44
+Hong Kong,2017,0.114,0.17861219,0.102,Q1,level,lagonly,4,XGB,44
+Hong Kong,2018,0.123,0.17861219,0.114,Q1,level,lagonly,4,XGB,44
+Hungary,2016,4.676,4.8931923,4.698,Q1,level,lagonly,4,XGB,44
+Hungary,2017,4.567,4.8931923,4.676,Q1,level,lagonly,4,XGB,44
+Hungary,2018,4.958,4.6340837,4.567,Q1,level,lagonly,4,XGB,44
+India,2016,7.096,7.26905,7.282,Q1,level,lagonly,4,XGB,44
+India,2017,7.605,7.26905,7.096,Q1,level,lagonly,4,XGB,44
+India,2018,8.069,7.3825245,7.605,Q1,level,lagonly,4,XGB,44
+Indonesia,2016,5.7,3.9695568,3.919,Q1,level,lagonly,4,XGB,44
+Indonesia,2017,5.551,6.1159406,5.7,Q1,level,lagonly,4,XGB,44
+Indonesia,2018,7.851,6.1159406,5.551,Q1,level,lagonly,4,XGB,44
+Iran,2016,1.452,1.155507,1.316,Q1,level,lagonly,4,XGB,44
+Iran,2017,1.574,1.5953773,1.452,Q1,level,lagonly,4,XGB,44
+Iran,2018,0.929,1.5953773,1.574,Q1,level,lagonly,4,XGB,44
+Iraq,2018,0.96,1.101206,0.994,Q1,level,lagonly,4,XGB,44
+Ireland,2016,11.984,15.610414,13.121,Q1,level,lagonly,4,XGB,44
+Ireland,2017,14.194,11.8017845,11.984,Q1,level,lagonly,4,XGB,44
+Ireland,2018,15.684,13.559997,14.194,Q1,level,lagonly,4,XGB,44
+Israel,2016,1.841,1.155507,1.35,Q1,level,lagonly,4,XGB,44
+Israel,2017,1.838,2.2089622,1.841,Q1,level,lagonly,4,XGB,44
+Israel,2018,1.996,2.2089622,1.838,Q1,level,lagonly,4,XGB,44
+Italy,2016,17.232,17.513319,17.51,Q1,level,lagonly,4,XGB,44
+Italy,2017,16.371,16.56949,17.232,Q1,level,lagonly,4,XGB,44
+Italy,2018,17.727,16.624008,16.371,Q1,level,lagonly,4,XGB,44
+Japan,2016,8.07,9.044044,8.143,Q1,level,lagonly,4,XGB,44
+Japan,2017,8.739,8.297811,8.07,Q1,level,lagonly,4,XGB,44
+Japan,2018,9.424,9.580497,8.739,Q1,level,lagonly,4,XGB,44
+Kazakhstan,2016,4.448,3.9695568,3.962,Q1,level,lagonly,4,XGB,44
+Kazakhstan,2017,3.99,4.6340837,4.448,Q1,level,lagonly,4,XGB,44
+Kazakhstan,2018,3.593,3.9695568,3.99,Q1,level,lagonly,4,XGB,44
+Latvia,2016,22.236,19.880949,19.562,Q1,level,lagonly,4,XGB,44
+Latvia,2017,30.942,20.885221,22.236,Q1,level,lagonly,4,XGB,44
+Latvia,2018,23.443,31.111988,30.942,Q1,level,lagonly,4,XGB,44
+Lithuania,2016,9.966,8.6359,8.653,Q1,level,lagonly,4,XGB,44
+Lithuania,2017,11.26,11.620585,9.966,Q1,level,lagonly,4,XGB,44
+Lithuania,2018,10.193,12.5129175,11.26,Q1,level,lagonly,4,XGB,44
+Luxembourg,2016,5.434,5.374913,5.03,Q1,level,lagonly,4,XGB,44
+Luxembourg,2017,6.696,5.273763,5.434,Q1,level,lagonly,4,XGB,44
+Luxembourg,2018,7.141,6.736097,6.696,Q1,level,lagonly,4,XGB,44
+Malaysia,2016,5.234,3.9695568,4.051,Q1,level,lagonly,4,XGB,44
+Malaysia,2017,6.662,5.374913,5.234,Q1,level,lagonly,4,XGB,44
+Malaysia,2018,6.672,6.736097,6.662,Q1,level,lagonly,4,XGB,44
+Mexico,2016,5.911,6.1119876,5.891,Q1,level,lagonly,4,XGB,44
+Mexico,2017,6.116,6.1119876,5.911,Q1,level,lagonly,4,XGB,44
+Mexico,2018,6.611,6.0060463,6.116,Q1,level,lagonly,4,XGB,44
+Morocco,2016,5.583,5.42578,5.377,Q1,level,lagonly,4,XGB,44
+Morocco,2017,5.276,6.1159406,5.583,Q1,level,lagonly,4,XGB,44
+Morocco,2018,7.095,5.374913,5.276,Q1,level,lagonly,4,XGB,44
+Netherlands,2016,4.318,4.6340837,4.163,Q1,level,lagonly,4,XGB,44
+Netherlands,2017,5.011,4.6340837,4.318,Q1,level,lagonly,4,XGB,44
+Netherlands,2018,5.75,5.374913,5.011,Q1,level,lagonly,4,XGB,44
+New Zealand,2016,38.975,38.33869,38.142,Q1,level,lagonly,4,XGB,44
+New Zealand,2017,37.033,38.916256,38.975,Q1,level,lagonly,4,XGB,44
+New Zealand,2018,38.037,38.33869,37.033,Q1,level,lagonly,4,XGB,44
+North Macedonia,2016,18.149,18.188423,18.577,Q1,level,lagonly,4,XGB,44
+North Macedonia,2017,11.817,18.776545,18.149,Q1,level,lagonly,4,XGB,44
+North Macedonia,2018,17.791,11.8017845,11.817,Q1,level,lagonly,4,XGB,44
+Norway,2016,70.526,68.40457,69.148,Q1,level,lagonly,4,XGB,44
+Norway,2017,70.312,68.40457,70.526,Q1,level,lagonly,4,XGB,44
+Norway,2018,69.601,68.40457,70.312,Q1,level,lagonly,4,XGB,44
+Pakistan,2016,11.015,12.5129175,11.175,Q1,level,lagonly,4,XGB,44
+Pakistan,2017,9.592,11.688499,11.015,Q1,level,lagonly,4,XGB,44
+Pakistan,2018,9.339,11.154877,9.592,Q1,level,lagonly,4,XGB,44
+Peru,2016,24.635,26.73477,25.961,Q1,level,lagonly,4,XGB,44
+Peru,2017,28.802,23.501423,24.635,Q1,level,lagonly,4,XGB,44
+Peru,2018,29.432,29.377258,28.802,Q1,level,lagonly,4,XGB,44
+Philippines,2016,13.009,12.538265,13.525,Q1,level,lagonly,4,XGB,44
+Philippines,2017,12.526,15.610414,13.009,Q1,level,lagonly,4,XGB,44
+Philippines,2018,12.231,12.9619465,12.526,Q1,level,lagonly,4,XGB,44
+Poland,2016,6.05,6.736097,6.562,Q1,level,lagonly,4,XGB,44
+Poland,2017,6.191,6.0060463,6.05,Q1,level,lagonly,4,XGB,44
+Poland,2018,5.851,6.6340218,6.191,Q1,level,lagonly,4,XGB,44
+Portugal,2016,29.276,23.501423,24.459,Q1,level,lagonly,4,XGB,44
+Portugal,2017,21.442,29.291788,29.276,Q1,level,lagonly,4,XGB,44
+Portugal,2018,26.878,21.30409,21.442,Q1,level,lagonly,4,XGB,44
+Romania,2016,19.693,21.633047,18.997,Q1,level,lagonly,4,XGB,44
+Romania,2017,17.503,19.880949,19.693,Q1,level,lagonly,4,XGB,44
+Romania,2018,18.401,17.513319,17.503,Q1,level,lagonly,4,XGB,44
+Russia,2016,6.147,6.1119876,5.737,Q1,level,lagonly,4,XGB,44
+Russia,2017,6.101,6.0060463,6.147,Q1,level,lagonly,4,XGB,44
+Russia,2018,6.031,6.0060463,6.101,Q1,level,lagonly,4,XGB,44
+Slovakia,2016,10.976,11.100799,10.29,Q1,level,lagonly,4,XGB,44
+Slovakia,2017,10.269,11.688499,10.976,Q1,level,lagonly,4,XGB,44
+Slovakia,2018,9.377,11.100799,10.269,Q1,level,lagonly,4,XGB,44
+Slovenia,2016,17.387,16.624008,16.312,Q1,level,lagonly,4,XGB,44
+Slovenia,2017,15.197,18.012796,17.387,Q1,level,lagonly,4,XGB,44
+Slovenia,2018,18.003,16.028877,15.197,Q1,level,lagonly,4,XGB,44
+South Africa,2016,1.571,1.155507,1.356,Q1,level,lagonly,4,XGB,44
+South Africa,2017,2.29,1.5953773,1.571,Q1,level,lagonly,4,XGB,44
+South Africa,2018,2.408,2.2984731,2.29,Q1,level,lagonly,4,XGB,44
+South Korea,2016,1.541,1.155507,1.351,Q1,level,lagonly,4,XGB,44
+South Korea,2017,1.835,1.5953773,1.541,Q1,level,lagonly,4,XGB,44
+South Korea,2018,2.304,2.2089622,1.835,Q1,level,lagonly,4,XGB,44
+Spain,2016,18.61,17.513319,17.508,Q1,level,lagonly,4,XGB,44
+Spain,2017,15.682,18.188423,18.61,Q1,level,lagonly,4,XGB,44
+Spain,2018,18.231,16.508978,15.682,Q1,level,lagonly,4,XGB,44
+Sweden,2016,42.112,62.102745,46.612,Q1,level,lagonly,4,XGB,44
+Sweden,2017,43.363,41.17782,42.112,Q1,level,lagonly,4,XGB,44
+Sweden,2018,42.241,42.537094,43.363,Q1,level,lagonly,4,XGB,44
+Switzerland,2016,32.582,33.941525,33.335,Q1,level,lagonly,4,XGB,44
+Switzerland,2017,32.481,32.123253,32.582,Q1,level,lagonly,4,XGB,44
+Switzerland,2018,32.541,30.53869,32.481,Q1,level,lagonly,4,XGB,44
+Taiwan,2016,2.256,2.2089622,1.833,Q1,level,lagonly,4,XGB,44
+Taiwan,2017,2.183,2.2984731,2.256,Q1,level,lagonly,4,XGB,44
+Taiwan,2018,2.179,2.3370273,2.183,Q1,level,lagonly,4,XGB,44
+Thailand,2016,4.727,4.6340837,4.316,Q1,level,lagonly,4,XGB,44
+Thailand,2017,5.459,4.927795,4.727,Q1,level,lagonly,4,XGB,44
+Thailand,2018,6.558,5.273763,5.459,Q1,level,lagonly,4,XGB,44
+Trinidad and Tobago,2016,0.008,0.093808584,0.007,Q1,level,lagonly,4,XGB,44
+Trinidad and Tobago,2017,0.007,0.093808584,0.008,Q1,level,lagonly,4,XGB,44
+Trinidad and Tobago,2018,0.007,0.093808584,0.007,Q1,level,lagonly,4,XGB,44
+Turkey,2016,14.547,12.926645,14.111,Q1,level,lagonly,4,XGB,44
+Turkey,2017,13.24,15.019812,14.547,Q1,level,lagonly,4,XGB,44
+Turkey,2018,14.941,15.610414,13.24,Q1,level,lagonly,4,XGB,44
+Ukraine,2016,2.408,2.2089622,1.953,Q1,level,lagonly,4,XGB,44
+Ukraine,2017,3.029,2.6880243,2.408,Q1,level,lagonly,4,XGB,44
+Ukraine,2018,3.462,3.174349,3.029,Q1,level,lagonly,4,XGB,44
+United Kingdom,2016,11.043,11.688499,10.982,Q1,level,lagonly,4,XGB,44
+United Kingdom,2017,12.913,11.688499,11.043,Q1,level,lagonly,4,XGB,44
+United Kingdom,2018,14.488,15.610414,12.913,Q1,level,lagonly,4,XGB,44
+United States,2016,8.285,7.3825245,7.469,Q1,level,lagonly,4,XGB,44
+United States,2017,9.082,9.044044,8.285,Q1,level,lagonly,4,XGB,44
+United States,2018,8.964,10.95366,9.082,Q1,level,lagonly,4,XGB,44
+Uzbekistan,2016,3.568,3.174349,3.013,Q1,level,lagonly,4,XGB,44
+Uzbekistan,2017,3.972,3.9695568,3.568,Q1,level,lagonly,4,XGB,44
+Uzbekistan,2018,2.927,3.9695568,3.972,Q1,level,lagonly,4,XGB,44
+Venezuela,2016,20.002,19.685383,20.806,Q1,level,lagonly,4,XGB,44
+Venezuela,2017,21.94,20.086052,20.002,Q1,level,lagonly,4,XGB,44
+Venezuela,2018,24.067,21.140022,21.94,Q1,level,lagonly,4,XGB,44
+Vietnam,2016,19.182,20.124617,18.647,Q1,level,lagonly,4,XGB,44
+Vietnam,2017,24.208,21.633047,19.182,Q1,level,lagonly,4,XGB,44
+Vietnam,2018,20.762,23.501423,24.208,Q1,level,lagonly,4,XGB,44

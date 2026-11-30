@@ -27,13 +27,18 @@ def q2(model, design, m, sd=False, Set='B'):
     return f"{a} ± {V('MAIN_q2_summary_ext', f'{m}_std', '{:.3f}', design=design, Set=Set, model=model)}" if sd else a
 def p13(Q, design, a, b, col='p_holm'): return V('MAIN_step13_paired_tests', col, 'p', Q=Q, design=design, Set='B', A=a, B=b)
 
+HQ1, HQ2 = 'HYB_q1_summary', 'HYB_q2_summary'
+def h1(variant, group, model, col='RMSE_mean', fmt='{:.2f}'): return V(HQ1, col, fmt, variant=variant, group=group, model=model)
+def h1ms(variant, group, model): return f"{h1(variant, group, model)} ± {h1(variant, group, model, 'RMSE_sd')}"
+def h2(group, model, col, fmt='{:.3f}'): return V(HQ2, col, fmt, group=group, model=model)
+def h2ms(group, model, m): return f"{h2(group, model, m + '_mean')} ± {h2(group, model, m + '_std')}"
 A('# CME 796 final project: summary of results')
 A('')
 t = tg()
 A('Plain-language summary of the analysis of the World Energy Consumption data. Every number below comes from a saved table in `results/` (the same tables are sheets in `results/CME796_all_results.xlsx`). '
   'The tag at the end of each statement, such as [S3], points to Appendix A at the bottom, which lists the table, filter and column behind each number in that statement.')
 A('')
-A('**Reading guide.** MAIN = the headline pipeline. VARIANT = labeled alternative preprocessing. SENSITIVITY = a robustness check that changes one thing. SUPPLEMENTARY = TabPFN, a pretrained model that is not a class method. '
+A('**Reading guide.** MAIN = the headline pipeline. VARIANT = labeled alternative preprocessing. SENSITIVITY = a robustness check that changes one thing. SUPPLEMENTARY = TabPFN (a pretrained model that is not a class method) and the hybrid lagged-share model; both stay out of the headline comparison. '
   'Feature Set A is leaky (it contains `fossil_fuel_consumption`, which together with energy per capita and population reconstructs the target), so **no finding below rests on Set A**; Set B is the main feature set.')
 A('')
 A('## Short version')
@@ -47,6 +52,8 @@ t = tg()
 A(f"- **TabPFN (supplementary)** is much better than the class models and comes close to last-known-share on Q1 (RMSE {V('SUPP_q1_summary','RMSE_mean','{:.2f}',design='Expanding',model=TPF)} vs {V('SUPP_q1_summary','RMSE_mean','{:.2f}',design='Expanding',model='Last known share')}), but it still does not beat persistence on Q2 (accuracy {V('SUPP_q2_summary','Acc_mean','{:.3f}',design='Expanding',model=TPF)}). [{t}]")
 t = tg()
 A(f"- **Forward-chaining tuning (sensitivity)** moves the tuned trees part of the way toward last-known-share on Q1 (RF RMSE {V('SENS_fc_q1_summary','RMSE_mean','{:.2f}',label='RF (MAIN)')} to {V('SENS_fc_q1_summary','RMSE_mean','{:.2f}',label='RF (FC)')}) but not on Q2. [{t}]")
+t = tg()
+A(f"- **Hybrid lagged-share model (supplementary):** for Q2, adding the energy metrics to the country's own share gives no gain (hybrid accuracy {h2('hybrid','RF','Acc_mean')} for RF vs {h2('lag-only','RF','Acc_mean')} lag-only), and neither beats persistence ({h2('matching baseline','Persistence','Acc_mean')}). For Q1 the gain is a same-year accounting identity, not an energy-driver finding (see the hybrid section below). [{t}]")
 A('- The most likely reading is that, with these features, the models act partly as country look-ups. This is an interpretation, not something the tables prove (see Limitations).')
 A('')
 A('## 1. Design')
@@ -195,7 +202,49 @@ A(f"- **Ridge/Logit edge flags.** Q2 Logit under forward-chaining sits at the ed
   f"Q1 Ridge under forward-chaining is at an edge in {C('SENS_fc_best_params',"d[(d.Q=='Q1')&(d.model=='Ridge')&(d.tuning=='FC')].edge.sum()",'{:.0f}')} of {C('SENS_fc_best_params',"((d.Q=='Q1')&(d.model=='Ridge')&(d.tuning=='FC')).sum()",'{:.0f}')} folds, while MAIN Ridge sits at the upper edge in {C('SENS_fc_best_params',"d[(d.Q=='Q1')&(d.model=='Ridge')&(d.tuning=='MAIN')].edge.sum()",'{:.0f}')} of {C('SENS_fc_best_params',"((d.Q=='Q1')&(d.model=='Ridge')&(d.tuning=='MAIN')).sum()",'{:.0f}')} (a near-constant model, so not informative). [{t}]")
 A('- **Alternative explanations not separated:** smaller inner training sets, time-adjacent validation years that share regime and drift with the test years, and the single inner split in Q2 fold 2. Do not read this as a better pipeline: it is a sensitivity check.')
 A('')
-A('## 9. Limitations')
+A('## 9. Hybrid lagged-share model (SUPPLEMENTARY, expanding design only)')
+t = tg()
+A(f"This tests whether the energy metrics add anything beyond the country's own past share. It is run on Set B plus a leak-free lag, with the same models, log1p pipeline, folds and tuning as MAIN, and with a lag-only control (same models, lag features only) and a matching baseline. "
+  f"**Q1:** the lag is the country's share in the previous year (past years only); rows without a lag are dropped from train and test ({C('HYB_row_counts',"d[d.Q=='Q1'].train_dropped.sum()",'{:.0f}')} training rows and {C('HYB_row_counts',"d[d.Q=='Q1'].test_dropped.sum()",'{:.0f}')} test rows over all folds), so every model and baseline is scored on the same rows; the matching baseline is the previous-year share, and Q1 is run with the share itself as the target (level) and with the change from the previous year as the target (change), each with its own Holm family. "
+  f"**Q2:** the added features are share_t and rel_t (share_t minus that year's cross-country median, computed from that year's cross-section only); the gap rule is unchanged, no rows are dropped ({C('HYB_row_counts',"d[d.Q=='Q2'].train_dropped.sum()+d[d.Q=='Q2'].test_dropped.sum()",'{:.0f}')} dropped), and the matching baseline is persistence. Hybrid versus MAIN is descriptive only. [{t}]")
+A('')
+A('### Q2: adding the energy metrics to the country\'s own share gives no gain')
+A('')
+A('| Expanding, mean across folds | Accuracy: hybrid | lag-only | MAIN (same rows) | AUC: hybrid | lag-only | Predicted class-1 rate: hybrid |'); A('|---|---|---|---|---|---|---|')
+for mdl in ['Logit', 'RF', 'XGB']:
+    t = tg(); A(f"| {mdl} | {h2ms('hybrid', mdl, 'Acc')} | {h2('lag-only', mdl, 'Acc_mean')} | {h2('MAIN (same rows)', mdl, 'Acc_mean')} | {h2('hybrid', mdl, 'AUC_mean')} | {h2('lag-only', mdl, 'AUC_mean')} | {h2('hybrid', mdl, 'pct_pred1_mean')} | [{t}]")
+t = tg(); A(f"| baseline: Persistence | {h2ms('matching baseline', 'Persistence', 'Acc')} | | | {h2('matching baseline', 'Persistence', 'AUC_mean')} | | {h2('matching baseline', 'Persistence', 'pct_pred1_mean')} | [{t}]")
+A('')
+t = tg()
+A(f"- **No gain from the energy metrics, on this data and these models.** Hybrid and lag-only accuracy are essentially the same: the hybrid minus lag-only difference in accuracy, averaged over folds, is {C('HYB_q2_energy_gain',"d[d.model=='Logit'].Acc_gain_from_energy_metrics.mean()",'{:.3f}')} (Logit), {C('HYB_q2_energy_gain',"d[d.model=='RF'].Acc_gain_from_energy_metrics.mean()",'{:.3f}')} (RF) and {C('HYB_q2_energy_gain',"d[d.model=='XGB'].Acc_gain_from_energy_metrics.mean()",'{:.3f}')} (XGB, which is driven by a single fold: {V('HYB_q2_energy_gain','Acc_gain_from_energy_metrics','{:.3f}',model='XGB',fold=4)} in the last fold); the AUC differences are {C('HYB_q2_energy_gain',"d[d.model=='Logit'].AUC_gain_from_energy_metrics.mean()",'{:.3f}')}, {C('HYB_q2_energy_gain',"d[d.model=='RF'].AUC_gain_from_energy_metrics.mean()",'{:.3f}')} and {C('HYB_q2_energy_gain',"d[d.model=='XGB'].AUC_gain_from_energy_metrics.mean()",'{:.3f}')}. "
+  f"None of the {C('HYB_paired_tests',"len(d[d.Q=='Q2'])",'{:.0f}')} paired tests in the Q2 family (each hybrid model against persistence and against its lag-only counterpart) is significant; the smallest Holm p is {C('HYB_paired_tests',"d[d.Q=='Q2'].p_holm.min()",'{:.3f}')}. [{t}]")
+t = tg()
+A(f"- **Neither beats persistence.** Persistence accuracy is {h2('matching baseline','Persistence','Acc_mean')}; the hybrid models reach {h2('hybrid','Logit','Acc_mean')}, {h2('hybrid','RF','Acc_mean')} and {h2('hybrid','XGB','Acc_mean')}, and the lag-only models {h2('lag-only','Logit','Acc_mean')}, {h2('lag-only','RF','Acc_mean')} and {h2('lag-only','XGB','Acc_mean')}. All of the lift over MAIN (accuracy {h2('MAIN (same rows)','Logit','Acc_mean')}, {h2('MAIN (same rows)','RF','Acc_mean')}, {h2('MAIN (same rows)','XGB','Acc_mean')}) comes from the country's own share, and the over-prediction of class 1 disappears (predicted class-1 rate {h2('hybrid','Logit','pct_pred1_mean')} for the hybrid Logit versus {h2('MAIN (same rows)','Logit','pct_pred1_mean')} in MAIN). "
+  f"The hybrid AUC is higher than persistence's ({h2('hybrid','RF','AUC_mean')} for RF vs {h2('matching baseline','Persistence','AUC_mean')}), but persistence gives hard class predictions, so its AUC equals its balanced accuracy and the two are not directly comparable; on accuracy the hybrid ties it. [{t}]")
+A('')
+A('### Q1: the gain is a same-year accounting identity, not an energy-driver finding')
+A('')
+A('| RMSE, mean across folds | Level target: hybrid | lag-only | Change target: hybrid | lag-only |'); A('|---|---|---|---|---|')
+for mdl in ['Ridge', 'RF', 'XGB']:
+    t = tg(); A(f"| {mdl} | {h1ms('level', 'hybrid', mdl)} | {h1('level', 'lag-only', mdl)} | {h1ms('change', 'hybrid', mdl)} | {h1('change', 'lag-only', mdl)} | [{t}]")
+t = tg()
+A(f"| baseline: previous-year share | {h1ms('reference', 'matching baseline', 'Previous-year share')} | | | | [{t}]")
+A('')
+t = tg()
+A(f"- **The previous-year baseline is strong.** Its RMSE by fold is {V('HYB_q1_per_fold','RMSE','{:.2f}',variant='reference',group='matching baseline',model='Previous-year share',fold=1)}, {V('HYB_q1_per_fold','RMSE','{:.2f}',variant='reference',group='matching baseline',model='Previous-year share',fold=2)}, {V('HYB_q1_per_fold','RMSE','{:.2f}',variant='reference',group='matching baseline',model='Previous-year share',fold=3)} and {V('HYB_q1_per_fold','RMSE','{:.2f}',variant='reference',group='matching baseline',model='Previous-year share',fold=4)} (last-known-share on the same rows: {h1('reference','reference baseline','Last known share')}; MAIN on the same rows: {h1('reference','MAIN (same rows)','Ridge')} for Ridge, {h1('reference','MAIN (same rows)','RF')} for RF, {h1('reference','MAIN (same rows)','XGB')} for XGB). "
+  f"The lag-only models sit at about that level. With the level target, the lag-only trees are actually worse than the baseline (RF {h1('level','lag-only','RF')}, XGB {h1('level','lag-only','XGB')}) because trees approximate 'target equals lag' with a staircase; this is why the change-target variant was added. [{t}]")
+t = tg()
+A(f"- **The hybrid roughly halves the error.** Ridge goes from {h1('level','lag-only','Ridge')} (lag only) to {h1('level','hybrid','Ridge')} with the energy metrics, and the change-target trees reach {h1('change','hybrid','RF')} (RF) and {h1('change','hybrid','XGB')} (XGB). Every hybrid model beats its lag-only counterpart in the per-country tests (all {C('HYB_paired_tests',"len(d[(d.Q=='Q1')&d.B.str.startswith('lag-only')])",'{:.0f}')} Q1 comparisons against lag-only have Holm p {C('HYB_paired_tests',"d[(d.Q=='Q1')&d.B.str.startswith('lag-only')].p_holm.max()",'p')}), "
+  f"and the change-target models beat the previous-year baseline too (largest Holm p {C('HYB_paired_tests',"d[(d.Q=='Q1')&(d.variant=='change')&d.B.str.startswith('matching')].p_holm.max()",'p')}); with the level target the margins over the baseline are thinner for the trees (RF Holm p {V('HYB_paired_tests','p_holm','p',Q='Q1',variant='level',A='hybrid RF',B='matching baseline: Previous-year share')}, XGB {V('HYB_paired_tests','p_holm','p',Q='Q1',variant='level',A='hybrid XGB',B='matching baseline: Previous-year share')}). [{t}]")
+t = tg()
+A(f"- **Where the gain comes from (Ridge ablation, same tuning).** RMSE with only the lag is {C('HYB_ridge_ablation',"d[d.config=='lag only'].RMSE.mean()",'{:.2f}')}; adding the level features (gdp, population, energy per capita, energy per GDP) changes nothing ({C('HYB_ridge_ablation',"d[d.config.str.startswith('lag + level')].RMSE.mean()",'{:.2f}')}), nor does adding all the other non-consumption-change features ({C('HYB_ridge_ablation',"d[d.config.str.startswith('lag + all other')].RMSE.mean()",'{:.2f}')}). "
+  f"Adding just the same-year energy and fossil consumption changes brings it to {C('HYB_ridge_ablation',"d[d.config.str.startswith('lag + energy and fossil')].RMSE.mean()",'{:.2f}')}, essentially the full hybrid's {C('HYB_ridge_ablation',"d[d.config.str.startswith('full hybrid')].RMSE.mean()",'{:.2f}')}. [{t}]")
+A('- **Caution.** These same-year features are observed in the same year as the target and are mechanically linked to it: last year\'s share together with this year\'s changes in total and in fossil energy consumption almost determine this year\'s share. So the Q1 gain is a same-year accounting identity (previous share plus this year\'s total and fossil consumption changes), a nowcast, not an energy-driver finding, and it does not carry over to a forecast, where this year\'s consumption changes are not yet known. It is in the same family as the Set A problem.')
+t = tg()
+A(f"- **Ridge/Logit edge flags.** The lag-only Q1 Ridge sits at the lower edge of the search range in {C('HYB_best_params',"d[(d.Q=='Q1')&(d.variant=='level')&(d.group=='lag-only')&(d.model=='Ridge')].edge.sum()",'{:.0f}')} of {C('HYB_best_params',"((d.Q=='Q1')&(d.variant=='level')&(d.group=='lag-only')&(d.model=='Ridge')).sum()",'{:.0f}')} folds (one feature needs almost no regularization) and the lag-only Q2 Logit at the upper edge in {C('HYB_best_params',"d[(d.Q=='Q2')&(d.group=='lag-only')&(d.model=='Logit')].edge.sum()",'{:.0f}')} folds; no hybrid Ridge or Logit run is at an edge ({C('HYB_best_params',"d[(d.group=='hybrid')&d.model.isin(['Ridge','Logit'])].edge.sum()",'{:.0f}')} flagged). [{t}]")
+A('- **Not run:** the rolling design and the Q2 momentum variant (adding the share one year earlier as a trend feature) were not run; only the expanding design is reported.')
+A('')
+A('## 10. Limitations')
 t = tg()
 A(f"- **Q1 stops at {V('DESIGN_settings','value','{}',setting='q1_last_year')}**, so Q1 has no test years after the cap (Q2 target years run to {C('MAIN_step17_q2_resid_target','d.label_year.max()','{:.0f}')}). nuclear_cons_change_pct is missing in {C('DATA_missingness_by_year','d.nuclear_cons_change_pct.min()','{:.1f}')}% to {C('DATA_missingness_by_year','d.nuclear_cons_change_pct.max()','{:.1f}')}% of rows in every year (structural: many countries have no nuclear power); it is kept with a missing indicator. [{t}]")
 A('- **Set A is leaky** and is reported only as a labeled secondary comparison in the workbook; no conclusion here uses it.')
@@ -204,7 +253,7 @@ A('- **Dependence and power.** Countries share global trends and shocks, so the 
 A('- **Q2 tuning score.** Tuning used F1 on the positive class, which rewards over-predicting class 1; balanced accuracy, AUC and the predicted class-1 rate are reported next to it. Re-tuning on another score was not done.')
 A('- **Q2 fold 1 for the expanding design** trains on only a few years because of the gap rule, and the longest Step 12b training window does not exist for the earliest Q2 block.')
 A(f"- **TabPFN** is outside the class methods and is supplementary only. **Forward-chaining** is a sensitivity check with only {C('SENS_fc_runs','d.n_inner_splits.min()','{:.0f}')} to {C('SENS_fc_runs','d.n_inner_splits.max()','{:.0f}')} inner splits.")
-A('- **Out of scope / not done:** a separate Q1 run on the years after the cap without gdp and energy_per_gdp, re-tuning Q2 on a different score, and a forward-in-time tuning that also holds out whole countries.')
+A('- **Out of scope / not done:** a separate Q1 run on the years after the cap without gdp and energy_per_gdp, re-tuning Q2 on a different score, a forward-in-time tuning that also holds out whole countries, and, for the hybrid model, the rolling design and the Q2 momentum variant.')
 A('')
 body = '\n'.join(L)
 # ---------- Appendix A: sources ----------

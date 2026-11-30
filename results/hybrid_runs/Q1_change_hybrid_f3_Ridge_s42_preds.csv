@@ -1,0 +1,341 @@
+country,year,actual,predicted,lag1,Q,variant,featset,fold,model,seed
+Algeria,2011,0.235,0.2490622245610764,0.115,Q1,change,hybrid,3,Ridge,42
+Algeria,2012,0.225,0.2068453905103491,0.235,Q1,change,hybrid,3,Ridge,42
+Algeria,2013,0.065,0.2226305805311678,0.225,Q1,change,hybrid,3,Ridge,42
+Algeria,2014,0.118,0.05891991026868075,0.065,Q1,change,hybrid,3,Ridge,42
+Algeria,2015,0.097,0.16965181397108883,0.118,Q1,change,hybrid,3,Ridge,42
+Argentina,2011,10.914,11.42216859618649,11.65,Q1,change,hybrid,3,Ridge,42
+Argentina,2012,10.177,10.769636930178498,10.914,Q1,change,hybrid,3,Ridge,42
+Argentina,2013,10.94,10.758249664558564,10.177,Q1,change,hybrid,3,Ridge,42
+Argentina,2014,11.039,11.268635196285185,10.94,Q1,change,hybrid,3,Ridge,42
+Argentina,2015,10.893,11.447473370757649,11.039,Q1,change,hybrid,3,Ridge,42
+Australia,2011,5.688,5.033744418895499,4.313,Q1,change,hybrid,3,Ridge,42
+Australia,2012,5.688,5.90635885465608,5.688,Q1,change,hybrid,3,Ridge,42
+Australia,2013,6.512,6.212244816886151,5.688,Q1,change,hybrid,3,Ridge,42
+Australia,2014,5.967,6.427926993424167,6.512,Q1,change,hybrid,3,Ridge,42
+Australia,2015,6.282,6.240763457750512,5.967,Q1,change,hybrid,3,Ridge,42
+Austria,2011,30.51,31.266984145333748,31.599,Q1,change,hybrid,3,Ridge,42
+Austria,2012,35.895,33.98295525199377,30.51,Q1,change,hybrid,3,Ridge,42
+Austria,2013,35.275,35.63151018854353,35.895,Q1,change,hybrid,3,Ridge,42
+Austria,2014,36.643,36.3784042948331,35.275,Q1,change,hybrid,3,Ridge,42
+Austria,2015,35.003,35.67456550055323,36.643,Q1,change,hybrid,3,Ridge,42
+Azerbaijan,2011,5.035,6.07599692390641,7.42,Q1,change,hybrid,3,Ridge,42
+Azerbaijan,2012,3.303,4.438257734213296,5.035,Q1,change,hybrid,3,Ridge,42
+Azerbaijan,2013,2.765,3.2979030892197687,3.303,Q1,change,hybrid,3,Ridge,42
+Azerbaijan,2014,2.424,2.880966075849025,2.765,Q1,change,hybrid,3,Ridge,42
+Azerbaijan,2015,2.747,2.6222865602315046,2.424,Q1,change,hybrid,3,Ridge,42
+Bangladesh,2011,0.952,0.8313173506014476,0.864,Q1,change,hybrid,3,Ridge,42
+Bangladesh,2012,0.813,0.8271500806071341,0.952,Q1,change,hybrid,3,Ridge,42
+Bangladesh,2013,0.768,0.8572578170058341,0.813,Q1,change,hybrid,3,Ridge,42
+Bangladesh,2014,0.63,0.784532057130982,0.768,Q1,change,hybrid,3,Ridge,42
+Bangladesh,2015,0.773,0.2800340050805068,0.63,Q1,change,hybrid,3,Ridge,42
+Belarus,2011,0.249,0.4958602035460312,0.257,Q1,change,hybrid,3,Ridge,42
+Belarus,2012,0.263,0.21863231926755247,0.249,Q1,change,hybrid,3,Ridge,42
+Belarus,2013,0.315,0.7610943626717848,0.263,Q1,change,hybrid,3,Ridge,42
+Belarus,2014,0.304,0.5284062892225184,0.315,Q1,change,hybrid,3,Ridge,42
+Belarus,2015,0.357,0.8151860925899681,0.304,Q1,change,hybrid,3,Ridge,42
+Belgium,2011,4.078,4.432282819768431,3.191,Q1,change,hybrid,3,Ridge,42
+Belgium,2012,5.148,3.5664483878260427,4.078,Q1,change,hybrid,3,Ridge,42
+Belgium,2013,5.46,5.517199226800944,5.148,Q1,change,hybrid,3,Ridge,42
+Belgium,2014,6.152,4.887742758866954,5.46,Q1,change,hybrid,3,Ridge,42
+Belgium,2015,6.798,4.939490492466595,6.152,Q1,change,hybrid,3,Ridge,42
+Brazil,2011,43.935,43.9713726540731,43.858,Q1,change,hybrid,3,Ridge,42
+Brazil,2012,41.7,42.17534379742299,43.935,Q1,change,hybrid,3,Ridge,42
+Brazil,2013,39.927,40.35141263953268,41.7,Q1,change,hybrid,3,Ridge,42
+Brazil,2014,38.843,39.15609481633084,39.927,Q1,change,hybrid,3,Ridge,42
+Brazil,2015,40.034,39.83492884141719,38.843,Q1,change,hybrid,3,Ridge,42
+Bulgaria,2011,4.928,5.989614936233049,7.689,Q1,change,hybrid,3,Ridge,42
+Bulgaria,2012,7.307,6.603793269447046,4.928,Q1,change,hybrid,3,Ridge,42
+Bulgaria,2013,10.177,8.836658127498787,7.307,Q1,change,hybrid,3,Ridge,42
+Bulgaria,2014,10.105,10.597674006357892,10.177,Q1,change,hybrid,3,Ridge,42
+Bulgaria,2015,11.299,9.709037086149188,10.105,Q1,change,hybrid,3,Ridge,42
+Canada,2011,28.648,28.268483354742663,27.808,Q1,change,hybrid,3,Ridge,42
+Canada,2012,29.004,28.93043753134374,28.648,Q1,change,hybrid,3,Ridge,42
+Canada,2013,28.981,29.20698753649834,29.004,Q1,change,hybrid,3,Ridge,42
+Canada,2014,28.198,28.618667771480393,28.981,Q1,change,hybrid,3,Ridge,42
+Canada,2015,28.815,28.347500903598032,28.198,Q1,change,hybrid,3,Ridge,42
+Chile,2011,18.481,19.17699676161338,19.836,Q1,change,hybrid,3,Ridge,42
+Chile,2012,18.747,18.776221619880406,18.481,Q1,change,hybrid,3,Ridge,42
+Chile,2013,18.797,18.97214985901353,18.747,Q1,change,hybrid,3,Ridge,42
+Chile,2014,20.392,19.923458119855855,18.797,Q1,change,hybrid,3,Ridge,42
+Chile,2015,21.905,21.4471454065048,20.392,Q1,change,hybrid,3,Ridge,42
+China,2011,7.084,7.196012301625892,7.616,Q1,change,hybrid,3,Ridge,42
+China,2012,8.522,7.720783809655148,7.084,Q1,change,hybrid,3,Ridge,42
+China,2013,8.958,8.695860374353042,8.522,Q1,change,hybrid,3,Ridge,42
+China,2014,10.229,9.59737115025123,8.958,Q1,change,hybrid,3,Ridge,42
+China,2015,10.833,10.632219699832447,10.229,Q1,change,hybrid,3,Ridge,42
+Colombia,2011,32.644,31.082485979668874,28.606,Q1,change,hybrid,3,Ridge,42
+Colombia,2012,30.217,30.91246562346752,32.644,Q1,change,hybrid,3,Ridge,42
+Colombia,2013,27.414,28.469873484941303,30.217,Q1,change,hybrid,3,Ridge,42
+Colombia,2014,26.403,26.74511499465284,27.414,Q1,change,hybrid,3,Ridge,42
+Colombia,2015,27.785,27.414013831586587,26.403,Q1,change,hybrid,3,Ridge,42
+Croatia,2011,15.51,20.34260533153285,23.851,Q1,change,hybrid,3,Ridge,42
+Croatia,2012,16.895,16.615616888161583,15.51,Q1,change,hybrid,3,Ridge,42
+Croatia,2013,26.756,22.405217507823576,16.895,Q1,change,hybrid,3,Ridge,42
+Croatia,2014,28.476,27.93532393532454,26.756,Q1,change,hybrid,3,Ridge,42
+Croatia,2015,22.672,25.535798967084542,28.476,Q1,change,hybrid,3,Ridge,42
+Czechia,2011,4.91,4.855967529995237,3.894,Q1,change,hybrid,3,Ridge,42
+Czechia,2012,5.372,5.882733212330344,4.91,Q1,change,hybrid,3,Ridge,42
+Czechia,2013,6.218,6.25128537081951,5.372,Q1,change,hybrid,3,Ridge,42
+Czechia,2014,6.416,6.548134951014647,6.218,Q1,change,hybrid,3,Ridge,42
+Czechia,2015,6.633,5.8781244232169785,6.416,Q1,change,hybrid,3,Ridge,42
+Denmark,2011,19.854,18.354753864514976,16.117,Q1,change,hybrid,3,Ridge,42
+Denmark,2012,22.672,21.72282708077434,19.854,Q1,change,hybrid,3,Ridge,42
+Denmark,2013,23.113,23.08537910634613,22.672,Q1,change,hybrid,3,Ridge,42
+Denmark,2014,26.705,25.398585679014406,23.113,Q1,change,hybrid,3,Ridge,42
+Denmark,2015,28.598,28.10809561139895,26.705,Q1,change,hybrid,3,Ridge,42
+Ecuador,2011,19.213,17.717438047311298,15.956,Q1,change,hybrid,3,Ridge,42
+Ecuador,2012,19.858,19.57800933322473,19.213,Q1,change,hybrid,3,Ridge,42
+Ecuador,2013,17.395,18.58163438108384,19.858,Q1,change,hybrid,3,Ridge,42
+Ecuador,2014,17.305,17.381897981985357,17.395,Q1,change,hybrid,3,Ridge,42
+Ecuador,2015,19.69,18.701562444325134,17.305,Q1,change,hybrid,3,Ridge,42
+Egypt,2011,4.332,4.419639920386404,4.462,Q1,change,hybrid,3,Ridge,42
+Egypt,2012,4.18,4.298655730990864,4.332,Q1,change,hybrid,3,Ridge,42
+Egypt,2013,4.177,4.339890164073634,4.18,Q1,change,hybrid,3,Ridge,42
+Egypt,2014,4.182,4.359790690474358,4.177,Q1,change,hybrid,3,Ridge,42
+Egypt,2015,4.329,4.34515773974267,4.182,Q1,change,hybrid,3,Ridge,42
+Estonia,2011,5.003,4.958477552600635,4.513,Q1,change,hybrid,3,Ridge,42
+Estonia,2012,6.187,5.727992597981637,5.003,Q1,change,hybrid,3,Ridge,42
+Estonia,2013,4.876,5.6355108602443895,6.187,Q1,change,hybrid,3,Ridge,42
+Estonia,2014,5.823,5.634562546372408,4.876,Q1,change,hybrid,3,Ridge,42
+Estonia,2015,6.9,6.719440234410221,5.823,Q1,change,hybrid,3,Ridge,42
+Finland,2011,21.067,21.619432015025847,19.707,Q1,change,hybrid,3,Ridge,42
+Finland,2012,25.105,24.163416949532312,21.067,Q1,change,hybrid,3,Ridge,42
+Finland,2013,22.766,23.697354138488127,25.105,Q1,change,hybrid,3,Ridge,42
+Finland,2014,24.83,24.786884255854222,22.766,Q1,change,hybrid,3,Ridge,42
+Finland,2015,28.262,27.294762565158003,24.83,Q1,change,hybrid,3,Ridge,42
+France,2011,7.218,9.28282552794927,8.22,Q1,change,hybrid,3,Ridge,42
+France,2012,9.078,7.096198098803015,7.218,Q1,change,hybrid,3,Ridge,42
+France,2013,10.291,9.246680375655336,9.078,Q1,change,hybrid,3,Ridge,42
+France,2014,10.269,12.244725172070481,10.291,Q1,change,hybrid,3,Ridge,42
+France,2015,9.986,9.445959641146846,10.269,Q1,change,hybrid,3,Ridge,42
+Germany,2011,10.567,9.032007317188459,8.792,Q1,change,hybrid,3,Ridge,42
+Germany,2012,11.9,11.11048064920046,10.567,Q1,change,hybrid,3,Ridge,42
+Germany,2013,12.063,11.971208887485869,11.9,Q1,change,hybrid,3,Ridge,42
+Germany,2014,13.335,13.189018752818518,12.063,Q1,change,hybrid,3,Ridge,42
+Germany,2015,14.878,14.108386664786025,13.335,Q1,change,hybrid,3,Ridge,42
+Greece,2011,6.399,7.610367772055526,8.132,Q1,change,hybrid,3,Ridge,42
+Greece,2012,8.402,7.631509076153476,6.399,Q1,change,hybrid,3,Ridge,42
+Greece,2013,12.436,10.530666526126172,8.402,Q1,change,hybrid,3,Ridge,42
+Greece,2014,11.32,12.293676929032882,12.436,Q1,change,hybrid,3,Ridge,42
+Greece,2015,13.46,12.528628693024999,11.32,Q1,change,hybrid,3,Ridge,42
+Hong Kong,2011,0.138,0.36395454215307593,0.054,Q1,change,hybrid,3,Ridge,42
+Hong Kong,2012,0.062,0.5608632149247285,0.138,Q1,change,hybrid,3,Ridge,42
+Hong Kong,2013,0.086,0.351453700251029,0.062,Q1,change,hybrid,3,Ridge,42
+Hong Kong,2014,0.073,0.505461721583725,0.086,Q1,change,hybrid,3,Ridge,42
+Hong Kong,2015,0.085,0.35447895278525177,0.073,Q1,change,hybrid,3,Ridge,42
+Hungary,2011,3.755,4.3105675021145355,4.081,Q1,change,hybrid,3,Ridge,42
+Hungary,2012,3.899,4.722396733219423,3.755,Q1,change,hybrid,3,Ridge,42
+Hungary,2013,4.214,4.499042520683585,3.899,Q1,change,hybrid,3,Ridge,42
+Hungary,2014,4.927,4.804182805269109,4.214,Q1,change,hybrid,3,Ridge,42
+Hungary,2015,4.698,4.328375683022683,4.927,Q1,change,hybrid,3,Ridge,42
+India,2011,7.575,7.227746063532171,6.609,Q1,change,hybrid,3,Ridge,42
+India,2012,6.83,7.200752084784479,7.575,Q1,change,hybrid,3,Ridge,42
+India,2013,7.454,7.187871155056808,6.83,Q1,change,hybrid,3,Ridge,42
+India,2014,7.481,7.43602630579732,7.454,Q1,change,hybrid,3,Ridge,42
+India,2015,7.282,7.4903462508504495,7.481,Q1,change,hybrid,3,Ridge,42
+Indonesia,2011,3.479,4.026322534020492,4.403,Q1,change,hybrid,3,Ridge,42
+Indonesia,2012,3.576,3.6535350452396296,3.479,Q1,change,hybrid,3,Ridge,42
+Indonesia,2013,4.456,4.273591757642356,3.576,Q1,change,hybrid,3,Ridge,42
+Indonesia,2014,4.606,4.721134164028231,4.456,Q1,change,hybrid,3,Ridge,42
+Indonesia,2015,3.919,4.493424989291781,4.606,Q1,change,hybrid,3,Ridge,42
+Iran,2011,1.191,1.1395393376396008,1.196,Q1,change,hybrid,3,Ridge,42
+Iran,2012,1.373,1.0972918039794564,1.191,Q1,change,hybrid,3,Ridge,42
+Iran,2013,1.53,1.6637360800207666,1.373,Q1,change,hybrid,3,Ridge,42
+Iran,2014,1.45,1.645624081022516,1.53,Q1,change,hybrid,3,Ridge,42
+Iran,2015,1.316,1.6598929997694292,1.45,Q1,change,hybrid,3,Ridge,42
+Ireland,2011,9.5,8.29269836597702,6.468,Q1,change,hybrid,3,Ridge,42
+Ireland,2012,9.308,9.832273766551006,9.5,Q1,change,hybrid,3,Ridge,42
+Ireland,2013,10.138,10.108254454344873,9.308,Q1,change,hybrid,3,Ridge,42
+Ireland,2014,11.478,11.165946231761353,10.138,Q1,change,hybrid,3,Ridge,42
+Ireland,2015,13.121,12.539522953767378,11.478,Q1,change,hybrid,3,Ridge,42
+Israel,2011,0.368,0.5417362576974238,0.23,Q1,change,hybrid,3,Ridge,42
+Israel,2012,0.526,0.6020199379635371,0.368,Q1,change,hybrid,3,Ridge,42
+Israel,2013,0.614,1.0325959406326253,0.526,Q1,change,hybrid,3,Ridge,42
+Israel,2014,1.052,1.1884579282044052,0.614,Q1,change,hybrid,3,Ridge,42
+Israel,2015,1.35,1.355413902471783,1.052,Q1,change,hybrid,3,Ridge,42
+Italy,2011,12.443,12.119032907320113,11.431,Q1,change,hybrid,3,Ridge,42
+Italy,2012,14.166,13.486108001805764,12.443,Q1,change,hybrid,3,Ridge,42
+Italy,2013,17.611,16.06601128990431,14.166,Q1,change,hybrid,3,Ridge,42
+Italy,2014,19.74,18.929943364381586,17.611,Q1,change,hybrid,3,Ridge,42
+Italy,2015,17.51,18.574516067660987,19.74,Q1,change,hybrid,3,Ridge,42
+Japan,2011,5.777,3.43504523612978,5.724,Q1,change,hybrid,3,Ridge,42
+Japan,2012,5.693,2.8014272801689044,5.777,Q1,change,hybrid,3,Ridge,42
+Japan,2013,6.179,6.228217875678224,5.693,Q1,change,hybrid,3,Ridge,42
+Japan,2014,6.999,6.715038922784111,6.179,Q1,change,hybrid,3,Ridge,42
+Japan,2015,8.143,7.761646657879031,6.999,Q1,change,hybrid,3,Ridge,42
+Kazakhstan,2011,3.119,3.234939500780615,3.624,Q1,change,hybrid,3,Ridge,42
+Kazakhstan,2012,2.857,3.101116699901168,3.119,Q1,change,hybrid,3,Ridge,42
+Kazakhstan,2013,2.863,3.1013084929994608,2.857,Q1,change,hybrid,3,Ridge,42
+Kazakhstan,2014,2.9,3.0028613496217917,2.863,Q1,change,hybrid,3,Ridge,42
+Kazakhstan,2015,3.962,4.022527756277221,2.9,Q1,change,hybrid,3,Ridge,42
+Latvia,2011,19.912,21.033410951032693,20.997,Q1,change,hybrid,3,Ridge,42
+Latvia,2012,25.26,23.036910428278155,19.912,Q1,change,hybrid,3,Ridge,42
+Latvia,2013,22.861,24.31482987405196,25.26,Q1,change,hybrid,3,Ridge,42
+Latvia,2014,19.858,21.842934566639823,22.861,Q1,change,hybrid,3,Ridge,42
+Latvia,2015,19.562,19.948867925371747,19.858,Q1,change,hybrid,3,Ridge,42
+Lithuania,2011,5.338,5.251664461006979,4.735,Q1,change,hybrid,3,Ridge,42
+Lithuania,2012,5.895,5.931036371211239,5.338,Q1,change,hybrid,3,Ridge,42
+Lithuania,2013,7.896,7.28964539044713,5.895,Q1,change,hybrid,3,Ridge,42
+Lithuania,2014,8.228,8.506604946590604,7.896,Q1,change,hybrid,3,Ridge,42
+Lithuania,2015,8.653,8.675768170623021,8.228,Q1,change,hybrid,3,Ridge,42
+Luxembourg,2011,2.554,2.986413484865025,2.5,Q1,change,hybrid,3,Ridge,42
+Luxembourg,2012,2.986,3.1861339824480313,2.554,Q1,change,hybrid,3,Ridge,42
+Luxembourg,2013,3.662,3.8049299786925337,2.986,Q1,change,hybrid,3,Ridge,42
+Luxembourg,2014,4.359,4.467443903745088,3.662,Q1,change,hybrid,3,Ridge,42
+Luxembourg,2015,5.03,5.158170406744478,4.359,Q1,change,hybrid,3,Ridge,42
+Malaysia,2011,2.888,2.763148745045659,2.33,Q1,change,hybrid,3,Ridge,42
+Malaysia,2012,3.035,2.929848186552467,2.888,Q1,change,hybrid,3,Ridge,42
+Malaysia,2013,3.52,3.353100092447294,3.035,Q1,change,hybrid,3,Ridge,42
+Malaysia,2014,3.88,3.882471178996339,3.52,Q1,change,hybrid,3,Ridge,42
+Malaysia,2015,4.051,4.1549836698653095,3.88,Q1,change,hybrid,3,Ridge,42
+Mexico,2011,5.663,6.241769453086116,6.029,Q1,change,hybrid,3,Ridge,42
+Mexico,2012,5.237,5.694850780567059,5.663,Q1,change,hybrid,3,Ridge,42
+Mexico,2013,4.869,5.535068805829706,5.237,Q1,change,hybrid,3,Ridge,42
+Mexico,2014,6.484,5.8441101748931406,4.869,Q1,change,hybrid,3,Ridge,42
+Mexico,2015,5.891,6.66870117880697,6.484,Q1,change,hybrid,3,Ridge,42
+Morocco,2011,3.635,4.894292243726135,5.875,Q1,change,hybrid,3,Ridge,42
+Morocco,2012,3.104,3.5780095035780133,3.635,Q1,change,hybrid,3,Ridge,42
+Morocco,2013,5.095,4.1630988487525595,3.104,Q1,change,hybrid,3,Ridge,42
+Morocco,2014,4.446,4.9895664842238405,5.095,Q1,change,hybrid,3,Ridge,42
+Morocco,2015,5.377,5.054455056612056,4.446,Q1,change,hybrid,3,Ridge,42
+Netherlands,2011,3.662,3.9493329473220324,3.136,Q1,change,hybrid,3,Ridge,42
+Netherlands,2012,3.789,4.180715683196145,3.662,Q1,change,hybrid,3,Ridge,42
+Netherlands,2013,3.741,4.207497121741712,3.789,Q1,change,hybrid,3,Ridge,42
+Netherlands,2014,3.787,4.448894842437258,3.741,Q1,change,hybrid,3,Ridge,42
+Netherlands,2015,4.163,4.349998937151831,3.787,Q1,change,hybrid,3,Ridge,42
+New Zealand,2011,39.608,39.41858132879767,38.803,Q1,change,hybrid,3,Ridge,42
+New Zealand,2012,36.964,37.7854022572395,39.608,Q1,change,hybrid,3,Ridge,42
+New Zealand,2013,36.982,37.04263884020967,36.964,Q1,change,hybrid,3,Ridge,42
+New Zealand,2014,37.563,37.350765677462824,36.982,Q1,change,hybrid,3,Ridge,42
+New Zealand,2015,38.142,38.021383967450326,37.563,Q1,change,hybrid,3,Ridge,42
+North Macedonia,2011,11.624,15.70896439179782,19.775,Q1,change,hybrid,3,Ridge,42
+North Macedonia,2012,9.058,10.953373376989635,11.624,Q1,change,hybrid,3,Ridge,42
+North Macedonia,2013,14.4,11.86990691981047,9.058,Q1,change,hybrid,3,Ridge,42
+North Macedonia,2014,12.526,14.04327849643976,14.4,Q1,change,hybrid,3,Ridge,42
+North Macedonia,2015,18.577,15.788567636282572,12.526,Q1,change,hybrid,3,Ridge,42
+Norway,2011,66.572,66.74563004234679,65.738,Q1,change,hybrid,3,Ridge,42
+Norway,2012,70.37,71.61168110666786,66.572,Q1,change,hybrid,3,Ridge,42
+Norway,2013,67.783,67.02929274765798,70.37,Q1,change,hybrid,3,Ridge,42
+Norway,2014,69.146,69.53986452694838,67.783,Q1,change,hybrid,3,Ridge,42
+Norway,2015,69.148,69.10164791252046,69.146,Q1,change,hybrid,3,Ridge,42
+Pakistan,2011,11.411,11.80024985262696,11.175,Q1,change,hybrid,3,Ridge,42
+Pakistan,2012,4.318,8.532129899901639,11.411,Q1,change,hybrid,3,Ridge,42
+Pakistan,2013,11.523,8.134134258682478,4.318,Q1,change,hybrid,3,Ridge,42
+Pakistan,2014,11.496,11.758571045673085,11.523,Q1,change,hybrid,3,Ridge,42
+Pakistan,2015,11.175,11.398106743098957,11.496,Q1,change,hybrid,3,Ridge,42
+Peru,2011,25.768,25.941073064846464,26.665,Q1,change,hybrid,3,Ridge,42
+Peru,2012,25.905,25.896469682518763,25.768,Q1,change,hybrid,3,Ridge,42
+Peru,2013,26.089,26.086382029018072,25.905,Q1,change,hybrid,3,Ridge,42
+Peru,2014,25.84,26.018187381856645,26.089,Q1,change,hybrid,3,Ridge,42
+Peru,2015,25.961,25.918525179276998,25.84,Q1,change,hybrid,3,Ridge,42
+Philippines,2011,16.142,15.622469155069675,14.876,Q1,change,hybrid,3,Ridge,42
+Philippines,2012,16.418,16.341576773256495,16.142,Q1,change,hybrid,3,Ridge,42
+Philippines,2013,14.806,15.497044170594389,16.418,Q1,change,hybrid,3,Ridge,42
+Philippines,2014,13.994,14.395211884809829,14.806,Q1,change,hybrid,3,Ridge,42
+Philippines,2015,13.525,13.636742076841562,13.994,Q1,change,hybrid,3,Ridge,42
+Poland,2011,4.043,3.8530520367410452,3.454,Q1,change,hybrid,3,Ridge,42
+Poland,2012,5.229,4.78957531570407,4.043,Q1,change,hybrid,3,Ridge,42
+Poland,2013,5.171,5.359001985691394,5.229,Q1,change,hybrid,3,Ridge,42
+Poland,2014,6.056,5.815508934183947,5.171,Q1,change,hybrid,3,Ridge,42
+Poland,2015,6.562,6.427844830989729,6.056,Q1,change,hybrid,3,Ridge,42
+Portugal,2011,24.511,26.062630025203607,27.393,Q1,change,hybrid,3,Ridge,42
+Portugal,2012,21.702,23.475978873190513,24.511,Q1,change,hybrid,3,Ridge,42
+Portugal,2013,29.106,26.02620863716527,21.702,Q1,change,hybrid,3,Ridge,42
+Portugal,2014,30.293,29.91196420817387,29.106,Q1,change,hybrid,3,Ridge,42
+Portugal,2015,24.459,27.011867856791362,30.293,Q1,change,hybrid,3,Ridge,42
+Romania,2011,11.563,12.965299771863654,14.469,Q1,change,hybrid,3,Ridge,42
+Romania,2012,10.953,11.677768872998444,11.563,Q1,change,hybrid,3,Ridge,42
+Romania,2013,15.374,13.890178514279206,10.953,Q1,change,hybrid,3,Ridge,42
+Romania,2014,18.303,17.079636527133502,15.374,Q1,change,hybrid,3,Ridge,42
+Romania,2015,18.997,18.918405682422424,18.303,Q1,change,hybrid,3,Ridge,42
+Russia,2011,5.585,5.660585170315642,5.932,Q1,change,hybrid,3,Ridge,42
+Russia,2012,5.531,5.652984124184458,5.585,Q1,change,hybrid,3,Ridge,42
+Russia,2013,6.163,5.884254963768485,5.531,Q1,change,hybrid,3,Ridge,42
+Russia,2014,5.857,6.186245723129129,6.163,Q1,change,hybrid,3,Ridge,42
+Russia,2015,5.737,6.162643577083264,5.857,Q1,change,hybrid,3,Ridge,42
+Slovakia,2011,7.831,9.335509176236693,8.702,Q1,change,hybrid,3,Ridge,42
+Slovakia,2012,8.703,8.967977634058439,7.831,Q1,change,hybrid,3,Ridge,42
+Slovakia,2013,9.726,9.111385310249796,8.703,Q1,change,hybrid,3,Ridge,42
+Slovakia,2014,10.568,11.076526709287709,9.726,Q1,change,hybrid,3,Ridge,42
+Slovakia,2015,10.29,9.862247936205819,10.568,Q1,change,hybrid,3,Ridge,42
+Slovenia,2011,13.345,15.940193189608282,15.926,Q1,change,hybrid,3,Ridge,42
+Slovenia,2012,15.392,13.836737663716018,13.345,Q1,change,hybrid,3,Ridge,42
+Slovenia,2013,18.214,17.031816469818967,15.392,Q1,change,hybrid,3,Ridge,42
+Slovenia,2014,22.34,23.01880564370582,18.214,Q1,change,hybrid,3,Ridge,42
+Slovenia,2015,16.312,18.50100860794263,22.34,Q1,change,hybrid,3,Ridge,42
+South Africa,2011,0.731,0.7282529206178661,0.326,Q1,change,hybrid,3,Ridge,42
+South Africa,2012,0.354,0.8667345030158349,0.731,Q1,change,hybrid,3,Ridge,42
+South Africa,2013,0.409,0.6900204228503479,0.354,Q1,change,hybrid,3,Ridge,42
+South Africa,2014,0.849,0.7750172832798901,0.409,Q1,change,hybrid,3,Ridge,42
+South Africa,2015,1.356,1.2669328689244237,0.849,Q1,change,hybrid,3,Ridge,42
+South Korea,2011,0.745,0.6215379608398889,0.662,Q1,change,hybrid,3,Ridge,42
+South Korea,2012,0.771,0.5575462328109777,0.745,Q1,change,hybrid,3,Ridge,42
+South Korea,2013,1.001,0.5114418881499072,0.771,Q1,change,hybrid,3,Ridge,42
+South Korea,2014,1.187,1.8029775912519415,1.001,Q1,change,hybrid,3,Ridge,42
+South Korea,2015,1.351,1.5202974725310567,1.187,Q1,change,hybrid,3,Ridge,42
+Spain,2011,15.473,16.019740297293165,16.743,Q1,change,hybrid,3,Ridge,42
+Spain,2012,15.89,16.26492758337664,15.473,Q1,change,hybrid,3,Ridge,42
+Spain,2013,19.901,18.24837939115883,15.89,Q1,change,hybrid,3,Ridge,42
+Spain,2014,20.089,20.392675497332856,19.901,Q1,change,hybrid,3,Ridge,42
+Spain,2015,17.508,18.582834529758877,20.089,Q1,change,hybrid,3,Ridge,42
+Sweden,2011,39.87,41.662741041559805,38.56,Q1,change,hybrid,3,Ridge,42
+Sweden,2012,43.306,43.94441978046977,39.87,Q1,change,hybrid,3,Ridge,42
+Sweden,2013,38.955,41.16728187504885,43.306,Q1,change,hybrid,3,Ridge,42
+Sweden,2014,40.649,40.21808915044118,38.955,Q1,change,hybrid,3,Ridge,42
+Sweden,2015,46.612,42.525211383198574,40.649,Q1,change,hybrid,3,Ridge,42
+Switzerland,2011,28.473,30.05716756366947,29.909,Q1,change,hybrid,3,Ridge,42
+Switzerland,2012,31.886,29.589861858788748,28.473,Q1,change,hybrid,3,Ridge,42
+Switzerland,2013,31.022,31.054931297126,31.886,Q1,change,hybrid,3,Ridge,42
+Switzerland,2014,32.349,34.00748134506082,31.022,Q1,change,hybrid,3,Ridge,42
+Switzerland,2015,33.335,30.74204871751233,32.349,Q1,change,hybrid,3,Ridge,42
+Taiwan,2011,1.669,2.009950033624543,1.593,Q1,change,hybrid,3,Ridge,42
+Taiwan,2012,2.054,2.0588195058244967,1.669,Q1,change,hybrid,3,Ridge,42
+Taiwan,2013,2.045,2.3275138168383926,2.054,Q1,change,hybrid,3,Ridge,42
+Taiwan,2014,1.756,2.137430053508492,2.045,Q1,change,hybrid,3,Ridge,42
+Taiwan,2015,1.833,1.5966526090669562,1.756,Q1,change,hybrid,3,Ridge,42
+Thailand,2011,3.575,3.2479537114853154,2.904,Q1,change,hybrid,3,Ridge,42
+Thailand,2012,3.89,3.6406069759175788,3.575,Q1,change,hybrid,3,Ridge,42
+Thailand,2013,3.981,4.027678522214969,3.89,Q1,change,hybrid,3,Ridge,42
+Thailand,2014,4.389,4.189757460777682,3.981,Q1,change,hybrid,3,Ridge,42
+Thailand,2015,4.316,4.40001876271742,4.389,Q1,change,hybrid,3,Ridge,42
+Trinidad and Tobago,2011,0.005,0.10512211913349101,0.005,Q1,change,hybrid,3,Ridge,42
+Trinidad and Tobago,2012,0.005,0.1054814353961583,0.005,Q1,change,hybrid,3,Ridge,42
+Trinidad and Tobago,2013,0.005,0.004480676359375903,0.005,Q1,change,hybrid,3,Ridge,42
+Trinidad and Tobago,2014,0.006,0.08530565400192405,0.005,Q1,change,hybrid,3,Ridge,42
+Trinidad and Tobago,2015,0.007,0.13891756806308006,0.006,Q1,change,hybrid,3,Ridge,42
+Turkey,2011,11.927,12.059199471930466,12.286,Q1,change,hybrid,3,Ridge,42
+Turkey,2012,12.582,12.22598188262599,11.927,Q1,change,hybrid,3,Ridge,42
+Turkey,2013,13.62,13.22928708177913,12.582,Q1,change,hybrid,3,Ridge,42
+Turkey,2014,9.879,11.775249903327438,13.62,Q1,change,hybrid,3,Ridge,42
+Turkey,2015,14.111,11.935103303476218,9.879,Q1,change,hybrid,3,Ridge,42
+Ukraine,2011,2.099,1.8449589144398575,2.61,Q1,change,hybrid,3,Ridge,42
+Ukraine,2012,2.139,2.149975976230424,2.099,Q1,change,hybrid,3,Ridge,42
+Ukraine,2013,3.047,2.3446221808315575,2.139,Q1,change,hybrid,3,Ridge,42
+Ukraine,2014,2.324,4.3204723817436985,3.047,Q1,change,hybrid,3,Ridge,42
+Ukraine,2015,1.953,4.025997528356369,2.324,Q1,change,hybrid,3,Ridge,42
+United Kingdom,2011,4.92,5.16766834420968,3.671,Q1,change,hybrid,3,Ridge,42
+United Kingdom,2012,5.467,5.423024420975732,4.92,Q1,change,hybrid,3,Ridge,42
+United Kingdom,2013,6.971,6.490879678299017,5.467,Q1,change,hybrid,3,Ridge,42
+United Kingdom,2014,8.895,8.134200230492771,6.971,Q1,change,hybrid,3,Ridge,42
+United Kingdom,2015,10.982,10.496122997275737,8.895,Q1,change,hybrid,3,Ridge,42
+United States,2011,6.897,6.406731747619312,5.841,Q1,change,hybrid,3,Ridge,42
+United States,2012,6.886,7.043254296807575,6.897,Q1,change,hybrid,3,Ridge,42
+United States,2013,7.135,7.007412251957715,6.886,Q1,change,hybrid,3,Ridge,42
+United States,2014,7.263,7.246300099455595,7.135,Q1,change,hybrid,3,Ridge,42
+United States,2015,7.469,7.511680674314632,7.263,Q1,change,hybrid,3,Ridge,42
+Uzbekistan,2011,2.824,3.4620153793029793,4.281,Q1,change,hybrid,3,Ridge,42
+Uzbekistan,2012,3.209,3.101905019889452,2.824,Q1,change,hybrid,3,Ridge,42
+Uzbekistan,2013,3.134,3.211917426163711,3.209,Q1,change,hybrid,3,Ridge,42
+Uzbekistan,2014,2.972,3.0405892353188024,3.134,Q1,change,hybrid,3,Ridge,42
+Uzbekistan,2015,3.013,3.1959757760057173,2.972,Q1,change,hybrid,3,Ridge,42
+Venezuela,2011,23.652,23.07531238552521,22.484,Q1,change,hybrid,3,Ridge,42
+Venezuela,2012,22.079,22.604873964273693,23.652,Q1,change,hybrid,3,Ridge,42
+Venezuela,2013,21.721,21.89213463554609,22.079,Q1,change,hybrid,3,Ridge,42
+Venezuela,2014,22.202,22.12176989800447,21.721,Q1,change,hybrid,3,Ridge,42
+Venezuela,2015,20.806,21.51898893384379,22.202,Q1,change,hybrid,3,Ridge,42
+Vietnam,2011,19.027,16.829616516908267,14.712,Q1,change,hybrid,3,Ridge,42
+Vietnam,2012,23.462,21.33484767016413,19.027,Q1,change,hybrid,3,Ridge,42
+Vietnam,2013,23.955,23.57573011775203,23.462,Q1,change,hybrid,3,Ridge,42
+Vietnam,2014,23.183,23.167193238734395,23.955,Q1,change,hybrid,3,Ridge,42
+Vietnam,2015,18.647,19.905364855229944,23.183,Q1,change,hybrid,3,Ridge,42
