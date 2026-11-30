@@ -1,0 +1,341 @@
+country,year,label_year,actual,predicted,proba,design,fold,featset,model,seed
+Algeria,2011,2016,0,0,0.21457681,Expanding,3,B,TabPFN,45
+Algeria,2012,2017,0,0,0.20282802,Expanding,3,B,TabPFN,45
+Algeria,2013,2018,0,0,0.2786029,Expanding,3,B,TabPFN,45
+Algeria,2014,2019,0,0,0.33068803,Expanding,3,B,TabPFN,45
+Algeria,2015,2020,0,0,0.41724542,Expanding,3,B,TabPFN,45
+Argentina,2011,2016,1,1,0.9301361,Expanding,3,B,TabPFN,45
+Argentina,2012,2017,1,1,0.9205474,Expanding,3,B,TabPFN,45
+Argentina,2013,2018,1,1,0.93361866,Expanding,3,B,TabPFN,45
+Argentina,2014,2019,1,1,0.95107216,Expanding,3,B,TabPFN,45
+Argentina,2015,2020,1,1,0.93438566,Expanding,3,B,TabPFN,45
+Australia,2011,2016,0,0,0.13411596,Expanding,3,B,TabPFN,45
+Australia,2012,2017,0,0,0.18934983,Expanding,3,B,TabPFN,45
+Australia,2013,2018,0,0,0.26683196,Expanding,3,B,TabPFN,45
+Australia,2014,2019,0,0,0.29917374,Expanding,3,B,TabPFN,45
+Australia,2015,2020,0,0,0.29872483,Expanding,3,B,TabPFN,45
+Austria,2011,2016,1,1,0.96853507,Expanding,3,B,TabPFN,45
+Austria,2012,2017,1,1,0.98162305,Expanding,3,B,TabPFN,45
+Austria,2013,2018,1,1,0.960429,Expanding,3,B,TabPFN,45
+Austria,2014,2019,1,1,0.9482915,Expanding,3,B,TabPFN,45
+Austria,2015,2020,1,1,0.90563744,Expanding,3,B,TabPFN,45
+Azerbaijan,2011,2016,0,1,0.6332044,Expanding,3,B,TabPFN,45
+Azerbaijan,2012,2017,0,1,0.7451707,Expanding,3,B,TabPFN,45
+Azerbaijan,2013,2018,0,1,0.6984707,Expanding,3,B,TabPFN,45
+Azerbaijan,2014,2019,0,1,0.7071895,Expanding,3,B,TabPFN,45
+Azerbaijan,2015,2020,0,1,0.6688311,Expanding,3,B,TabPFN,45
+Bangladesh,2011,2016,0,0,0.09216475,Expanding,3,B,TabPFN,45
+Bangladesh,2012,2017,0,0,0.084438555,Expanding,3,B,TabPFN,45
+Bangladesh,2013,2018,0,0,0.110069335,Expanding,3,B,TabPFN,45
+Bangladesh,2014,2019,0,0,0.17816475,Expanding,3,B,TabPFN,45
+Bangladesh,2015,2020,0,0,0.08119937,Expanding,3,B,TabPFN,45
+Belarus,2011,2016,0,0,0.06477702,Expanding,3,B,TabPFN,45
+Belarus,2012,2017,0,0,0.09120924,Expanding,3,B,TabPFN,45
+Belarus,2013,2018,0,0,0.079875834,Expanding,3,B,TabPFN,45
+Belarus,2014,2019,0,0,0.0684105,Expanding,3,B,TabPFN,45
+Belarus,2015,2020,0,0,0.2780479,Expanding,3,B,TabPFN,45
+Belgium,2011,2016,0,0,0.15283825,Expanding,3,B,TabPFN,45
+Belgium,2012,2017,0,0,0.21269064,Expanding,3,B,TabPFN,45
+Belgium,2013,2018,0,0,0.16779415,Expanding,3,B,TabPFN,45
+Belgium,2014,2019,0,0,0.41598144,Expanding,3,B,TabPFN,45
+Belgium,2015,2020,0,0,0.46257278,Expanding,3,B,TabPFN,45
+Brazil,2011,2016,1,1,0.8278452,Expanding,3,B,TabPFN,45
+Brazil,2012,2017,1,1,0.91322666,Expanding,3,B,TabPFN,45
+Brazil,2013,2018,1,1,0.9019066,Expanding,3,B,TabPFN,45
+Brazil,2014,2019,1,1,0.8533725,Expanding,3,B,TabPFN,45
+Brazil,2015,2020,1,1,0.85965365,Expanding,3,B,TabPFN,45
+Bulgaria,2011,2016,0,1,0.549052,Expanding,3,B,TabPFN,45
+Bulgaria,2012,2017,0,1,0.5509305,Expanding,3,B,TabPFN,45
+Bulgaria,2013,2018,1,0,0.4744547,Expanding,3,B,TabPFN,45
+Bulgaria,2014,2019,0,0,0.45673522,Expanding,3,B,TabPFN,45
+Bulgaria,2015,2020,0,0,0.49571073,Expanding,3,B,TabPFN,45
+Canada,2011,2016,1,1,0.95707154,Expanding,3,B,TabPFN,45
+Canada,2012,2017,1,1,0.9479291,Expanding,3,B,TabPFN,45
+Canada,2013,2018,1,1,0.9403753,Expanding,3,B,TabPFN,45
+Canada,2014,2019,1,1,0.92412835,Expanding,3,B,TabPFN,45
+Canada,2015,2020,1,1,0.9167404,Expanding,3,B,TabPFN,45
+Chile,2011,2016,1,1,0.951358,Expanding,3,B,TabPFN,45
+Chile,2012,2017,1,1,0.87037975,Expanding,3,B,TabPFN,45
+Chile,2013,2018,1,1,0.88600564,Expanding,3,B,TabPFN,45
+Chile,2014,2019,1,1,0.91752285,Expanding,3,B,TabPFN,45
+Chile,2015,2020,1,1,0.9190486,Expanding,3,B,TabPFN,45
+China,2011,2016,1,1,0.8003796,Expanding,3,B,TabPFN,45
+China,2012,2017,1,1,0.80047953,Expanding,3,B,TabPFN,45
+China,2013,2018,1,1,0.77811736,Expanding,3,B,TabPFN,45
+China,2014,2019,1,1,0.77058536,Expanding,3,B,TabPFN,45
+China,2015,2020,1,1,0.7498222,Expanding,3,B,TabPFN,45
+Colombia,2011,2016,1,1,0.9209147,Expanding,3,B,TabPFN,45
+Colombia,2012,2017,1,1,0.79139274,Expanding,3,B,TabPFN,45
+Colombia,2013,2018,1,1,0.8203515,Expanding,3,B,TabPFN,45
+Colombia,2014,2019,1,1,0.6829363,Expanding,3,B,TabPFN,45
+Colombia,2015,2020,1,1,0.8119355,Expanding,3,B,TabPFN,45
+Croatia,2011,2016,1,1,0.80741185,Expanding,3,B,TabPFN,45
+Croatia,2012,2017,1,1,0.6957112,Expanding,3,B,TabPFN,45
+Croatia,2013,2018,1,1,0.8278331,Expanding,3,B,TabPFN,45
+Croatia,2014,2019,1,1,0.7792236,Expanding,3,B,TabPFN,45
+Croatia,2015,2020,1,1,0.7692466,Expanding,3,B,TabPFN,45
+Czechia,2011,2016,0,0,0.06639702,Expanding,3,B,TabPFN,45
+Czechia,2012,2017,0,0,0.061823476,Expanding,3,B,TabPFN,45
+Czechia,2013,2018,0,0,0.09871145,Expanding,3,B,TabPFN,45
+Czechia,2014,2019,0,0,0.070845574,Expanding,3,B,TabPFN,45
+Czechia,2015,2020,0,0,0.16483699,Expanding,3,B,TabPFN,45
+Denmark,2011,2016,1,1,0.97726625,Expanding,3,B,TabPFN,45
+Denmark,2012,2017,1,1,0.961102,Expanding,3,B,TabPFN,45
+Denmark,2013,2018,1,1,0.899044,Expanding,3,B,TabPFN,45
+Denmark,2014,2019,1,1,0.952711,Expanding,3,B,TabPFN,45
+Denmark,2015,2020,1,1,0.92569286,Expanding,3,B,TabPFN,45
+Ecuador,2011,2016,1,1,0.93723834,Expanding,3,B,TabPFN,45
+Ecuador,2012,2017,1,1,0.8945792,Expanding,3,B,TabPFN,45
+Ecuador,2013,2018,1,1,0.9211358,Expanding,3,B,TabPFN,45
+Ecuador,2014,2019,1,1,0.8098706,Expanding,3,B,TabPFN,45
+Ecuador,2015,2020,1,1,0.895395,Expanding,3,B,TabPFN,45
+Egypt,2011,2016,0,0,0.3723811,Expanding,3,B,TabPFN,45
+Egypt,2012,2017,0,0,0.46033818,Expanding,3,B,TabPFN,45
+Egypt,2013,2018,0,1,0.51314634,Expanding,3,B,TabPFN,45
+Egypt,2014,2019,0,1,0.53212905,Expanding,3,B,TabPFN,45
+Egypt,2015,2020,0,1,0.5797867,Expanding,3,B,TabPFN,45
+Estonia,2011,2016,0,0,0.024697123,Expanding,3,B,TabPFN,45
+Estonia,2012,2017,0,0,0.050550193,Expanding,3,B,TabPFN,45
+Estonia,2013,2018,0,0,0.047147866,Expanding,3,B,TabPFN,45
+Estonia,2014,2019,0,0,0.037906915,Expanding,3,B,TabPFN,45
+Estonia,2015,2020,1,0,0.02001031,Expanding,3,B,TabPFN,45
+Finland,2011,2016,1,1,0.9938304,Expanding,3,B,TabPFN,45
+Finland,2012,2017,1,1,0.9921222,Expanding,3,B,TabPFN,45
+Finland,2013,2018,1,1,0.97130597,Expanding,3,B,TabPFN,45
+Finland,2014,2019,1,1,0.974504,Expanding,3,B,TabPFN,45
+Finland,2015,2020,1,1,0.9691488,Expanding,3,B,TabPFN,45
+France,2011,2016,1,1,0.94368917,Expanding,3,B,TabPFN,45
+France,2012,2017,1,1,0.92045933,Expanding,3,B,TabPFN,45
+France,2013,2018,1,1,0.90923023,Expanding,3,B,TabPFN,45
+France,2014,2019,1,1,0.92424715,Expanding,3,B,TabPFN,45
+France,2015,2020,1,1,0.88335663,Expanding,3,B,TabPFN,45
+Germany,2011,2016,1,1,0.7789392,Expanding,3,B,TabPFN,45
+Germany,2012,2017,1,1,0.7590061,Expanding,3,B,TabPFN,45
+Germany,2013,2018,1,1,0.7562905,Expanding,3,B,TabPFN,45
+Germany,2014,2019,1,1,0.7653425,Expanding,3,B,TabPFN,45
+Germany,2015,2020,1,1,0.7563126,Expanding,3,B,TabPFN,45
+Greece,2011,2016,1,0,0.4529446,Expanding,3,B,TabPFN,45
+Greece,2012,2017,1,0,0.46071908,Expanding,3,B,TabPFN,45
+Greece,2013,2018,1,1,0.84918374,Expanding,3,B,TabPFN,45
+Greece,2014,2019,1,1,0.96026444,Expanding,3,B,TabPFN,45
+Greece,2015,2020,1,1,0.9779563,Expanding,3,B,TabPFN,45
+Hong Kong,2011,2016,0,1,0.6711694,Expanding,3,B,TabPFN,45
+Hong Kong,2012,2017,0,1,0.77742004,Expanding,3,B,TabPFN,45
+Hong Kong,2013,2018,0,1,0.671384,Expanding,3,B,TabPFN,45
+Hong Kong,2014,2019,0,1,0.7635528,Expanding,3,B,TabPFN,45
+Hong Kong,2015,2020,0,1,0.73345506,Expanding,3,B,TabPFN,45
+Hungary,2011,2016,0,0,0.15199952,Expanding,3,B,TabPFN,45
+Hungary,2012,2017,0,0,0.2953144,Expanding,3,B,TabPFN,45
+Hungary,2013,2018,0,0,0.3772103,Expanding,3,B,TabPFN,45
+Hungary,2014,2019,0,0,0.3913819,Expanding,3,B,TabPFN,45
+Hungary,2015,2020,0,0,0.43277937,Expanding,3,B,TabPFN,45
+India,2011,2016,0,1,0.64658594,Expanding,3,B,TabPFN,45
+India,2012,2017,0,1,0.62574446,Expanding,3,B,TabPFN,45
+India,2013,2018,0,1,0.6347752,Expanding,3,B,TabPFN,45
+India,2014,2019,0,1,0.62276375,Expanding,3,B,TabPFN,45
+India,2015,2020,0,1,0.63071966,Expanding,3,B,TabPFN,45
+Indonesia,2011,2016,0,0,0.07072866,Expanding,3,B,TabPFN,45
+Indonesia,2012,2017,0,0,0.11820012,Expanding,3,B,TabPFN,45
+Indonesia,2013,2018,0,0,0.26160264,Expanding,3,B,TabPFN,45
+Indonesia,2014,2019,0,0,0.22043124,Expanding,3,B,TabPFN,45
+Indonesia,2015,2020,0,0,0.25279835,Expanding,3,B,TabPFN,45
+Iran,2011,2016,0,0,0.12821409,Expanding,3,B,TabPFN,45
+Iran,2012,2017,0,1,0.66858333,Expanding,3,B,TabPFN,45
+Iran,2013,2018,0,1,0.6110545,Expanding,3,B,TabPFN,45
+Iran,2014,2019,0,0,0.31901488,Expanding,3,B,TabPFN,45
+Iran,2015,2020,0,0,0.3840072,Expanding,3,B,TabPFN,45
+Ireland,2011,2016,1,1,0.72998905,Expanding,3,B,TabPFN,45
+Ireland,2012,2017,1,1,0.62101394,Expanding,3,B,TabPFN,45
+Ireland,2013,2018,1,1,0.664696,Expanding,3,B,TabPFN,45
+Ireland,2014,2019,1,1,0.6632141,Expanding,3,B,TabPFN,45
+Ireland,2015,2020,1,1,0.6226194,Expanding,3,B,TabPFN,45
+Israel,2011,2016,0,0,0.23384546,Expanding,3,B,TabPFN,45
+Israel,2012,2017,0,0,0.31925744,Expanding,3,B,TabPFN,45
+Israel,2013,2018,0,1,0.5700845,Expanding,3,B,TabPFN,45
+Israel,2014,2019,0,1,0.7651936,Expanding,3,B,TabPFN,45
+Israel,2015,2020,0,1,0.6705673,Expanding,3,B,TabPFN,45
+Italy,2011,2016,1,1,0.9153354,Expanding,3,B,TabPFN,45
+Italy,2012,2017,1,1,0.94180274,Expanding,3,B,TabPFN,45
+Italy,2013,2018,1,1,0.93587315,Expanding,3,B,TabPFN,45
+Italy,2014,2019,1,1,0.8575737,Expanding,3,B,TabPFN,45
+Italy,2015,2020,1,1,0.8645162,Expanding,3,B,TabPFN,45
+Japan,2011,2016,0,0,0.4745737,Expanding,3,B,TabPFN,45
+Japan,2012,2017,0,1,0.5397281,Expanding,3,B,TabPFN,45
+Japan,2013,2018,0,1,0.53371865,Expanding,3,B,TabPFN,45
+Japan,2014,2019,0,1,0.51371413,Expanding,3,B,TabPFN,45
+Japan,2015,2020,0,1,0.6712541,Expanding,3,B,TabPFN,45
+Kazakhstan,2011,2016,0,0,0.11023877,Expanding,3,B,TabPFN,45
+Kazakhstan,2012,2017,0,0,0.053271137,Expanding,3,B,TabPFN,45
+Kazakhstan,2013,2018,0,0,0.10826668,Expanding,3,B,TabPFN,45
+Kazakhstan,2014,2019,0,0,0.07914875,Expanding,3,B,TabPFN,45
+Kazakhstan,2015,2020,0,1,0.54068804,Expanding,3,B,TabPFN,45
+Latvia,2011,2016,1,1,0.88758,Expanding,3,B,TabPFN,45
+Latvia,2012,2017,1,1,0.93790853,Expanding,3,B,TabPFN,45
+Latvia,2013,2018,1,1,0.8889413,Expanding,3,B,TabPFN,45
+Latvia,2014,2019,1,1,0.85611856,Expanding,3,B,TabPFN,45
+Latvia,2015,2020,1,1,0.79903805,Expanding,3,B,TabPFN,45
+Lithuania,2011,2016,0,1,0.67467505,Expanding,3,B,TabPFN,45
+Lithuania,2012,2017,1,1,0.69914675,Expanding,3,B,TabPFN,45
+Lithuania,2013,2018,1,1,0.76139367,Expanding,3,B,TabPFN,45
+Lithuania,2014,2019,1,1,0.7020656,Expanding,3,B,TabPFN,45
+Lithuania,2015,2020,0,1,0.65232474,Expanding,3,B,TabPFN,45
+Luxembourg,2011,2016,0,0,0.011874584,Expanding,3,B,TabPFN,45
+Luxembourg,2012,2017,0,0,0.015585031,Expanding,3,B,TabPFN,45
+Luxembourg,2013,2018,0,0,0.045509975,Expanding,3,B,TabPFN,45
+Luxembourg,2014,2019,0,0,0.09087528,Expanding,3,B,TabPFN,45
+Luxembourg,2015,2020,0,0,0.12940519,Expanding,3,B,TabPFN,45
+Malaysia,2011,2016,0,0,0.079284705,Expanding,3,B,TabPFN,45
+Malaysia,2012,2017,0,0,0.07243359,Expanding,3,B,TabPFN,45
+Malaysia,2013,2018,0,0,0.12070158,Expanding,3,B,TabPFN,45
+Malaysia,2014,2019,0,0,0.14539292,Expanding,3,B,TabPFN,45
+Malaysia,2015,2020,0,0,0.19722798,Expanding,3,B,TabPFN,45
+Mexico,2011,2016,0,0,0.32834277,Expanding,3,B,TabPFN,45
+Mexico,2012,2017,0,0,0.36993518,Expanding,3,B,TabPFN,45
+Mexico,2013,2018,0,0,0.41964686,Expanding,3,B,TabPFN,45
+Mexico,2014,2019,0,0,0.4809548,Expanding,3,B,TabPFN,45
+Mexico,2015,2020,0,0,0.4885709,Expanding,3,B,TabPFN,45
+Morocco,2011,2016,0,1,0.5644265,Expanding,3,B,TabPFN,45
+Morocco,2012,2017,0,1,0.6188662,Expanding,3,B,TabPFN,45
+Morocco,2013,2018,0,1,0.73810077,Expanding,3,B,TabPFN,45
+Morocco,2014,2019,0,1,0.702374,Expanding,3,B,TabPFN,45
+Morocco,2015,2020,0,1,0.72670543,Expanding,3,B,TabPFN,45
+Netherlands,2011,2016,0,0,0.020714063,Expanding,3,B,TabPFN,45
+Netherlands,2012,2017,0,0,0.026012428,Expanding,3,B,TabPFN,45
+Netherlands,2013,2018,0,0,0.06546694,Expanding,3,B,TabPFN,45
+Netherlands,2014,2019,0,0,0.16541103,Expanding,3,B,TabPFN,45
+Netherlands,2015,2020,0,0,0.16541587,Expanding,3,B,TabPFN,45
+New Zealand,2011,2016,1,1,0.98973703,Expanding,3,B,TabPFN,45
+New Zealand,2012,2017,1,1,0.9885322,Expanding,3,B,TabPFN,45
+New Zealand,2013,2018,1,1,0.9526487,Expanding,3,B,TabPFN,45
+New Zealand,2014,2019,1,1,0.9326258,Expanding,3,B,TabPFN,45
+New Zealand,2015,2020,1,1,0.93841296,Expanding,3,B,TabPFN,45
+North Macedonia,2011,2016,1,1,0.97033244,Expanding,3,B,TabPFN,45
+North Macedonia,2012,2017,1,1,0.97080016,Expanding,3,B,TabPFN,45
+North Macedonia,2013,2018,1,1,0.9545631,Expanding,3,B,TabPFN,45
+North Macedonia,2014,2019,1,1,0.8678026,Expanding,3,B,TabPFN,45
+North Macedonia,2015,2020,1,1,0.9167956,Expanding,3,B,TabPFN,45
+Norway,2011,2016,1,1,0.8991774,Expanding,3,B,TabPFN,45
+Norway,2012,2017,1,1,0.9206422,Expanding,3,B,TabPFN,45
+Norway,2013,2018,1,1,0.8974991,Expanding,3,B,TabPFN,45
+Norway,2014,2019,1,1,0.892513,Expanding,3,B,TabPFN,45
+Norway,2015,2020,1,1,0.8220491,Expanding,3,B,TabPFN,45
+Pakistan,2011,2016,1,1,0.9188461,Expanding,3,B,TabPFN,45
+Pakistan,2012,2017,0,1,0.7734023,Expanding,3,B,TabPFN,45
+Pakistan,2013,2018,0,1,0.8338933,Expanding,3,B,TabPFN,45
+Pakistan,2014,2019,0,1,0.70357996,Expanding,3,B,TabPFN,45
+Pakistan,2015,2020,1,1,0.6936057,Expanding,3,B,TabPFN,45
+Peru,2011,2016,1,1,0.7076061,Expanding,3,B,TabPFN,45
+Peru,2012,2017,1,1,0.74229324,Expanding,3,B,TabPFN,45
+Peru,2013,2018,1,1,0.7128112,Expanding,3,B,TabPFN,45
+Peru,2014,2019,1,1,0.71024436,Expanding,3,B,TabPFN,45
+Peru,2015,2020,1,1,0.5829923,Expanding,3,B,TabPFN,45
+Philippines,2011,2016,1,1,0.8359588,Expanding,3,B,TabPFN,45
+Philippines,2012,2017,1,1,0.6956148,Expanding,3,B,TabPFN,45
+Philippines,2013,2018,1,1,0.66557366,Expanding,3,B,TabPFN,45
+Philippines,2014,2019,1,1,0.6034523,Expanding,3,B,TabPFN,45
+Philippines,2015,2020,1,0,0.48394358,Expanding,3,B,TabPFN,45
+Poland,2011,2016,0,0,0.1842256,Expanding,3,B,TabPFN,45
+Poland,2012,2017,0,0,0.4723905,Expanding,3,B,TabPFN,45
+Poland,2013,2018,0,0,0.3288309,Expanding,3,B,TabPFN,45
+Poland,2014,2019,0,1,0.58742446,Expanding,3,B,TabPFN,45
+Poland,2015,2020,0,1,0.55363804,Expanding,3,B,TabPFN,45
+Portugal,2011,2016,1,1,0.997821,Expanding,3,B,TabPFN,45
+Portugal,2012,2017,1,1,0.9873685,Expanding,3,B,TabPFN,45
+Portugal,2013,2018,1,1,0.99863297,Expanding,3,B,TabPFN,45
+Portugal,2014,2019,1,1,0.99900526,Expanding,3,B,TabPFN,45
+Portugal,2015,2020,1,1,0.9987467,Expanding,3,B,TabPFN,45
+Romania,2011,2016,1,1,0.72704226,Expanding,3,B,TabPFN,45
+Romania,2012,2017,1,1,0.6372822,Expanding,3,B,TabPFN,45
+Romania,2013,2018,1,1,0.7716051,Expanding,3,B,TabPFN,45
+Romania,2014,2019,1,1,0.71429497,Expanding,3,B,TabPFN,45
+Romania,2015,2020,1,1,0.6518919,Expanding,3,B,TabPFN,45
+Russia,2011,2016,0,0,0.10459034,Expanding,3,B,TabPFN,45
+Russia,2012,2017,0,0,0.10052189,Expanding,3,B,TabPFN,45
+Russia,2013,2018,0,0,0.10236679,Expanding,3,B,TabPFN,45
+Russia,2014,2019,0,0,0.098455295,Expanding,3,B,TabPFN,45
+Russia,2015,2020,0,0,0.11092278,Expanding,3,B,TabPFN,45
+Slovakia,2011,2016,1,1,0.87580305,Expanding,3,B,TabPFN,45
+Slovakia,2012,2017,1,1,0.8668469,Expanding,3,B,TabPFN,45
+Slovakia,2013,2018,0,1,0.8521139,Expanding,3,B,TabPFN,45
+Slovakia,2014,2019,1,1,0.81424975,Expanding,3,B,TabPFN,45
+Slovakia,2015,2020,0,1,0.7772966,Expanding,3,B,TabPFN,45
+Slovenia,2011,2016,1,1,0.9823731,Expanding,3,B,TabPFN,45
+Slovenia,2012,2017,1,1,0.98266363,Expanding,3,B,TabPFN,45
+Slovenia,2013,2018,1,1,0.97949636,Expanding,3,B,TabPFN,45
+Slovenia,2014,2019,1,1,0.9840177,Expanding,3,B,TabPFN,45
+Slovenia,2015,2020,1,1,0.867774,Expanding,3,B,TabPFN,45
+South Africa,2011,2016,0,0,0.0710215,Expanding,3,B,TabPFN,45
+South Africa,2012,2017,0,0,0.11668729,Expanding,3,B,TabPFN,45
+South Africa,2013,2018,0,0,0.1469442,Expanding,3,B,TabPFN,45
+South Africa,2014,2019,0,0,0.21060285,Expanding,3,B,TabPFN,45
+South Africa,2015,2020,0,0,0.18460955,Expanding,3,B,TabPFN,45
+South Korea,2011,2016,0,0,0.0977629,Expanding,3,B,TabPFN,45
+South Korea,2012,2017,0,0,0.13947669,Expanding,3,B,TabPFN,45
+South Korea,2013,2018,0,0,0.19273295,Expanding,3,B,TabPFN,45
+South Korea,2014,2019,0,0,0.23779362,Expanding,3,B,TabPFN,45
+South Korea,2015,2020,0,0,0.21718892,Expanding,3,B,TabPFN,45
+Spain,2011,2016,1,1,0.86215216,Expanding,3,B,TabPFN,45
+Spain,2012,2017,1,1,0.8368838,Expanding,3,B,TabPFN,45
+Spain,2013,2018,1,1,0.8967885,Expanding,3,B,TabPFN,45
+Spain,2014,2019,1,1,0.7106598,Expanding,3,B,TabPFN,45
+Spain,2015,2020,1,1,0.8203993,Expanding,3,B,TabPFN,45
+Sweden,2011,2016,1,1,0.90928185,Expanding,3,B,TabPFN,45
+Sweden,2012,2017,1,1,0.9107237,Expanding,3,B,TabPFN,45
+Sweden,2013,2018,1,1,0.8185444,Expanding,3,B,TabPFN,45
+Sweden,2014,2019,1,1,0.73158026,Expanding,3,B,TabPFN,45
+Sweden,2015,2020,1,1,0.7236588,Expanding,3,B,TabPFN,45
+Switzerland,2011,2016,1,1,0.93461037,Expanding,3,B,TabPFN,45
+Switzerland,2012,2017,1,1,0.9388969,Expanding,3,B,TabPFN,45
+Switzerland,2013,2018,1,1,0.9224312,Expanding,3,B,TabPFN,45
+Switzerland,2014,2019,1,1,0.91471606,Expanding,3,B,TabPFN,45
+Switzerland,2015,2020,1,1,0.8948245,Expanding,3,B,TabPFN,45
+Taiwan,2011,2016,0,0,0.09862724,Expanding,3,B,TabPFN,45
+Taiwan,2012,2017,0,0,0.122355245,Expanding,3,B,TabPFN,45
+Taiwan,2013,2018,0,0,0.09613126,Expanding,3,B,TabPFN,45
+Taiwan,2014,2019,0,0,0.14369822,Expanding,3,B,TabPFN,45
+Taiwan,2015,2020,0,0,0.20351312,Expanding,3,B,TabPFN,45
+Thailand,2011,2016,0,0,0.038700406,Expanding,3,B,TabPFN,45
+Thailand,2012,2017,0,0,0.06092713,Expanding,3,B,TabPFN,45
+Thailand,2013,2018,0,0,0.10344655,Expanding,3,B,TabPFN,45
+Thailand,2014,2019,0,0,0.07656005,Expanding,3,B,TabPFN,45
+Thailand,2015,2020,0,0,0.12294324,Expanding,3,B,TabPFN,45
+Trinidad and Tobago,2011,2016,0,0,0.121009216,Expanding,3,B,TabPFN,45
+Trinidad and Tobago,2012,2017,0,0,0.124664344,Expanding,3,B,TabPFN,45
+Trinidad and Tobago,2013,2018,0,0,0.12635344,Expanding,3,B,TabPFN,45
+Trinidad and Tobago,2014,2019,0,0,0.12281272,Expanding,3,B,TabPFN,45
+Trinidad and Tobago,2015,2020,0,0,0.123595,Expanding,3,B,TabPFN,45
+Turkey,2011,2016,1,1,0.9183115,Expanding,3,B,TabPFN,45
+Turkey,2012,2017,1,1,0.8768607,Expanding,3,B,TabPFN,45
+Turkey,2013,2018,1,1,0.89078635,Expanding,3,B,TabPFN,45
+Turkey,2014,2019,1,1,0.91699994,Expanding,3,B,TabPFN,45
+Turkey,2015,2020,1,1,0.8528902,Expanding,3,B,TabPFN,45
+Ukraine,2011,2016,0,0,0.012020969,Expanding,3,B,TabPFN,45
+Ukraine,2012,2017,0,0,0.011947293,Expanding,3,B,TabPFN,45
+Ukraine,2013,2018,0,0,0.016888626,Expanding,3,B,TabPFN,45
+Ukraine,2014,2019,0,0,0.024002934,Expanding,3,B,TabPFN,45
+Ukraine,2015,2020,0,0,0.07344279,Expanding,3,B,TabPFN,45
+United Kingdom,2011,2016,1,0,0.38933048,Expanding,3,B,TabPFN,45
+United Kingdom,2012,2017,1,0,0.3230185,Expanding,3,B,TabPFN,45
+United Kingdom,2013,2018,1,1,0.5361261,Expanding,3,B,TabPFN,45
+United Kingdom,2014,2019,1,1,0.55168426,Expanding,3,B,TabPFN,45
+United Kingdom,2015,2020,1,1,0.6689407,Expanding,3,B,TabPFN,45
+United States,2011,2016,0,0,0.11785905,Expanding,3,B,TabPFN,45
+United States,2012,2017,0,0,0.15187322,Expanding,3,B,TabPFN,45
+United States,2013,2018,0,0,0.11910783,Expanding,3,B,TabPFN,45
+United States,2014,2019,0,0,0.13279563,Expanding,3,B,TabPFN,45
+United States,2015,2020,0,0,0.18940502,Expanding,3,B,TabPFN,45
+Uzbekistan,2011,2016,0,0,0.29208824,Expanding,3,B,TabPFN,45
+Uzbekistan,2012,2017,0,0,0.1912307,Expanding,3,B,TabPFN,45
+Uzbekistan,2013,2018,0,0,0.2023952,Expanding,3,B,TabPFN,45
+Uzbekistan,2014,2019,0,0,0.17101365,Expanding,3,B,TabPFN,45
+Uzbekistan,2015,2020,0,0,0.20726496,Expanding,3,B,TabPFN,45
+Venezuela,2011,2016,1,0,0.1526324,Expanding,3,B,TabPFN,45
+Venezuela,2012,2017,1,0,0.4118167,Expanding,3,B,TabPFN,45
+Venezuela,2013,2018,1,0,0.23313925,Expanding,3,B,TabPFN,45
+Venezuela,2014,2019,1,0,0.28537604,Expanding,3,B,TabPFN,45
+Venezuela,2015,2020,1,0,0.4855673,Expanding,3,B,TabPFN,45
+Vietnam,2011,2016,1,1,0.7632728,Expanding,3,B,TabPFN,45
+Vietnam,2012,2017,1,1,0.7578387,Expanding,3,B,TabPFN,45
+Vietnam,2013,2018,1,1,0.55673164,Expanding,3,B,TabPFN,45
+Vietnam,2014,2019,1,0,0.40445885,Expanding,3,B,TabPFN,45
+Vietnam,2015,2020,1,1,0.57273614,Expanding,3,B,TabPFN,45

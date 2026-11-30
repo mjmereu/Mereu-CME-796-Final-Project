@@ -1,0 +1,1 @@
+{"Q": "Q1", "design": "Expanding", "fold": 2, "featset": "B", "model": "TabPFN", "seed": 46, "n_train": 1075, "n_test": 336, "n_features_in": 18, "seconds": 14.782342195510864, "tabpfn_version": "10.3.0", "RMSE": 4.747982525031108, "MAE": 1.9124534841956484, "R2": 0.8679939142294476, "Clipped": 0}

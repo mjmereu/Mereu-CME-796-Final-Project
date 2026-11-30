@@ -1,0 +1,13 @@
+setting,value,source
+seeds_per_tree_model,5,SEEDS in notebook cell 45 (42-46)
+search_iterations,20,"N_ITER, notebook cell 45"
+inner_cv_splits_country_grouped,5,"GroupKFold n_splits, notebook cell 48 (MAIN tuning)"
+horizon_years_q2,5,"HORIZON, notebook cell 2; also the Q2 gap"
+q1_last_year,2018,notebook cell 18
+n_features_set_A,15,"FEAT_A, notebook cell 9 (leaky)"
+n_features_set_B,11,"FEAT_B, notebook cell 9"
+n_log1p_columns_set_B,4,"LOG_COLS within FEAT_B, notebook cell 46"
+ridge_logit_search_range,1e-5 to 1e5 (log-uniform),"SPACES / SPACES_Q2, notebook cells 47 and 60 (Q2 setup)"
+target_column,renewables_share_energy,notebook cell 2
+set_B_features,"energy_per_gdp, energy_per_capita, gdp, population, nuclear_share_elec, energy_cons_change_pct, fossil_cons_change_pct, coal_cons_change_pct, gas_cons_change_pct, oil_cons_change_pct, nuclear_cons_change_pct",FEAT_B
+log1p_columns,"gdp, population, energy_per_capita, energy_per_gdp, fossil_fuel_consumption",LOG_COLS (fossil_fuel_consumption is Set A only)

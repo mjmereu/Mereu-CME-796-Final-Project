@@ -1,0 +1,207 @@
+country,year,actual,predicted,design,fold,featset,model,seed
+Algeria,2016,0.146,13.814761,Expanding,4,B,XGB,45
+Algeria,2017,0.247,14.250752,Expanding,4,B,XGB,45
+Algeria,2018,0.288,12.836745,Expanding,4,B,XGB,45
+Argentina,2016,10.172,13.474921,Expanding,4,B,XGB,45
+Argentina,2017,10.979,11.59641,Expanding,4,B,XGB,45
+Argentina,2018,11.332,10.816933,Expanding,4,B,XGB,45
+Australia,2016,7.186,10.085815,Expanding,4,B,XGB,45
+Australia,2017,6.743,9.949273,Expanding,4,B,XGB,45
+Australia,2018,8.278,12.045605,Expanding,4,B,XGB,45
+Austria,2016,35.699,23.527279,Expanding,4,B,XGB,45
+Austria,2017,34.538,23.108135,Expanding,4,B,XGB,45
+Austria,2018,34.528,24.136148,Expanding,4,B,XGB,45
+Azerbaijan,2016,3.331,10.0108595,Expanding,4,B,XGB,45
+Azerbaijan,2017,3.035,9.992394,Expanding,4,B,XGB,45
+Azerbaijan,2018,3.066,8.188342,Expanding,4,B,XGB,45
+Bangladesh,2016,0.773,9.102092,Expanding,4,B,XGB,45
+Bangladesh,2017,0.852,6.393898,Expanding,4,B,XGB,45
+Bangladesh,2018,0.707,8.0248375,Expanding,4,B,XGB,45
+Belarus,2016,0.422,3.175116,Expanding,4,B,XGB,45
+Belarus,2017,0.763,2.7455122,Expanding,4,B,XGB,45
+Belarus,2018,0.626,5.3609223,Expanding,4,B,XGB,45
+Belgium,2016,6.483,11.796064,Expanding,4,B,XGB,45
+Belgium,2017,7.061,7.710101,Expanding,4,B,XGB,45
+Belgium,2018,7.538,12.880031,Expanding,4,B,XGB,45
+Brazil,2016,42.978,33.749523,Expanding,4,B,XGB,45
+Brazil,2017,42.651,23.068914,Expanding,4,B,XGB,45
+Brazil,2018,45.428,27.695585,Expanding,4,B,XGB,45
+Bulgaria,2016,9.809,6.899531,Expanding,4,B,XGB,45
+Bulgaria,2017,8.443,5.9198375,Expanding,4,B,XGB,45
+Bulgaria,2018,12.589,12.222664,Expanding,4,B,XGB,45
+Canada,2016,29.699,30.480768,Expanding,4,B,XGB,45
+Canada,2017,29.773,35.148018,Expanding,4,B,XGB,45
+Canada,2018,28.892,26.636713,Expanding,4,B,XGB,45
+Chile,2016,20.18,14.466361,Expanding,4,B,XGB,45
+Chile,2017,22.318,15.084364,Expanding,4,B,XGB,45
+Chile,2018,24.334,13.360146,Expanding,4,B,XGB,45
+China,2016,11.726,7.7966776,Expanding,4,B,XGB,45
+China,2017,12.292,5.056135,Expanding,4,B,XGB,45
+China,2018,12.862,5.1723866,Expanding,4,B,XGB,45
+Colombia,2016,25.639,13.327466,Expanding,4,B,XGB,45
+Colombia,2017,30.292,17.98469,Expanding,4,B,XGB,45
+Colombia,2018,29.727,13.226313,Expanding,4,B,XGB,45
+Croatia,2016,23.881,17.951872,Expanding,4,B,XGB,45
+Croatia,2017,20.28,19.495153,Expanding,4,B,XGB,45
+Croatia,2018,27.056,28.005049,Expanding,4,B,XGB,45
+Czechia,2016,6.7,6.487538,Expanding,4,B,XGB,45
+Czechia,2017,6.5,5.970138,Expanding,4,B,XGB,45
+Czechia,2018,6.36,10.439799,Expanding,4,B,XGB,45
+Denmark,2016,27.455,18.841253,Expanding,4,B,XGB,45
+Denmark,2017,32.162,27.225422,Expanding,4,B,XGB,45
+Denmark,2018,30.938,20.702497,Expanding,4,B,XGB,45
+Ecuador,2016,23.698,21.338783,Expanding,4,B,XGB,45
+Ecuador,2017,28.489,20.908186,Expanding,4,B,XGB,45
+Ecuador,2018,27.487,18.231174,Expanding,4,B,XGB,45
+Egypt,2016,4.131,9.272287,Expanding,4,B,XGB,45
+Egypt,2017,3.87,7.7747107,Expanding,4,B,XGB,45
+Egypt,2018,4.082,14.528686,Expanding,4,B,XGB,45
+Estonia,2016,6.731,8.256829,Expanding,4,B,XGB,45
+Estonia,2017,7.134,5.75113,Expanding,4,B,XGB,45
+Estonia,2018,8.033,7.0136867,Expanding,4,B,XGB,45
+Finland,2016,26.694,20.61676,Expanding,4,B,XGB,45
+Finland,2017,28.758,25.761208,Expanding,4,B,XGB,45
+Finland,2018,28.736,19.411734,Expanding,4,B,XGB,45
+France,2016,10.783,9.013051,Expanding,4,B,XGB,45
+France,2017,10.245,9.005811,Expanding,4,B,XGB,45
+France,2018,11.961,13.289352,Expanding,4,B,XGB,45
+Germany,2016,14.66,10.396491,Expanding,4,B,XGB,45
+Germany,2017,16.246,12.949919,Expanding,4,B,XGB,45
+Germany,2018,17.135,8.327126,Expanding,4,B,XGB,45
+Greece,2016,13.663,9.792433,Expanding,4,B,XGB,45
+Greece,2017,12.054,10.727872,Expanding,4,B,XGB,45
+Greece,2018,13.841,10.49413,Expanding,4,B,XGB,45
+Hong Kong,2016,0.102,14.22018,Expanding,4,B,XGB,45
+Hong Kong,2017,0.114,22.918451,Expanding,4,B,XGB,45
+Hong Kong,2018,0.123,24.900908,Expanding,4,B,XGB,45
+Hungary,2016,4.676,11.621134,Expanding,4,B,XGB,45
+Hungary,2017,4.567,12.861533,Expanding,4,B,XGB,45
+Hungary,2018,4.958,14.772203,Expanding,4,B,XGB,45
+India,2016,7.096,4.3385477,Expanding,4,B,XGB,45
+India,2017,7.605,2.859069,Expanding,4,B,XGB,45
+India,2018,8.069,4.2804174,Expanding,4,B,XGB,45
+Indonesia,2016,5.7,6.1218033,Expanding,4,B,XGB,45
+Indonesia,2017,5.551,8.606199,Expanding,4,B,XGB,45
+Indonesia,2018,7.851,16.547245,Expanding,4,B,XGB,45
+Iran,2016,1.452,0.105663575,Expanding,4,B,XGB,45
+Iran,2017,1.574,1.8738568,Expanding,4,B,XGB,45
+Iran,2018,0.929,2.8793402,Expanding,4,B,XGB,45
+Iraq,2017,0.994,18.74964,Expanding,4,B,XGB,45
+Iraq,2018,0.96,13.444863,Expanding,4,B,XGB,45
+Ireland,2016,11.984,19.489119,Expanding,4,B,XGB,45
+Ireland,2017,14.194,23.403631,Expanding,4,B,XGB,45
+Ireland,2018,15.684,30.171791,Expanding,4,B,XGB,45
+Israel,2016,1.841,16.556122,Expanding,4,B,XGB,45
+Israel,2017,1.838,16.677994,Expanding,4,B,XGB,45
+Israel,2018,1.996,17.34278,Expanding,4,B,XGB,45
+Italy,2016,17.232,11.295566,Expanding,4,B,XGB,45
+Italy,2017,16.371,9.373377,Expanding,4,B,XGB,45
+Italy,2018,17.727,10.66935,Expanding,4,B,XGB,45
+Japan,2016,8.07,6.1822367,Expanding,4,B,XGB,45
+Japan,2017,8.739,9.180226,Expanding,4,B,XGB,45
+Japan,2018,9.424,5.051787,Expanding,4,B,XGB,45
+Kazakhstan,2016,4.448,5.559757,Expanding,4,B,XGB,45
+Kazakhstan,2017,3.99,4.2796946,Expanding,4,B,XGB,45
+Kazakhstan,2018,3.593,6.4247055,Expanding,4,B,XGB,45
+Latvia,2016,22.236,7.4906626,Expanding,4,B,XGB,45
+Latvia,2017,30.942,15.864638,Expanding,4,B,XGB,45
+Latvia,2018,23.443,0.0,Expanding,4,B,XGB,45
+Lithuania,2016,9.966,15.590399,Expanding,4,B,XGB,45
+Lithuania,2017,11.26,8.323403,Expanding,4,B,XGB,45
+Lithuania,2018,10.193,4.87054,Expanding,4,B,XGB,45
+Luxembourg,2016,5.434,8.006867,Expanding,4,B,XGB,45
+Luxembourg,2017,6.696,6.758475,Expanding,4,B,XGB,45
+Luxembourg,2018,7.141,5.95947,Expanding,4,B,XGB,45
+Malaysia,2016,5.234,1.4673316,Expanding,4,B,XGB,45
+Malaysia,2017,6.662,1.4013371,Expanding,4,B,XGB,45
+Malaysia,2018,6.672,0.0,Expanding,4,B,XGB,45
+Mexico,2016,5.911,10.811948,Expanding,4,B,XGB,45
+Mexico,2017,6.116,11.580385,Expanding,4,B,XGB,45
+Mexico,2018,6.611,11.454658,Expanding,4,B,XGB,45
+Morocco,2016,5.583,15.068443,Expanding,4,B,XGB,45
+Morocco,2017,5.276,19.54932,Expanding,4,B,XGB,45
+Morocco,2018,7.095,21.459696,Expanding,4,B,XGB,45
+Netherlands,2016,4.318,6.9795456,Expanding,4,B,XGB,45
+Netherlands,2017,5.011,8.925242,Expanding,4,B,XGB,45
+Netherlands,2018,5.75,7.2948074,Expanding,4,B,XGB,45
+New Zealand,2016,38.975,30.230366,Expanding,4,B,XGB,45
+New Zealand,2017,37.033,27.816069,Expanding,4,B,XGB,45
+New Zealand,2018,38.037,28.309155,Expanding,4,B,XGB,45
+North Macedonia,2016,18.149,11.873413,Expanding,4,B,XGB,45
+North Macedonia,2017,11.817,15.499837,Expanding,4,B,XGB,45
+North Macedonia,2018,17.791,19.653925,Expanding,4,B,XGB,45
+Norway,2016,70.526,72.38811,Expanding,4,B,XGB,45
+Norway,2017,70.312,66.25694,Expanding,4,B,XGB,45
+Norway,2018,69.601,63.031666,Expanding,4,B,XGB,45
+Pakistan,2016,11.015,0.0,Expanding,4,B,XGB,45
+Pakistan,2017,9.592,0.0,Expanding,4,B,XGB,45
+Pakistan,2018,9.339,2.4013057,Expanding,4,B,XGB,45
+Peru,2016,24.635,16.105228,Expanding,4,B,XGB,45
+Peru,2017,28.802,25.320423,Expanding,4,B,XGB,45
+Peru,2018,29.432,16.185152,Expanding,4,B,XGB,45
+Philippines,2016,13.009,11.02855,Expanding,4,B,XGB,45
+Philippines,2017,12.526,10.9514,Expanding,4,B,XGB,45
+Philippines,2018,12.231,13.147487,Expanding,4,B,XGB,45
+Poland,2016,6.05,5.896996,Expanding,4,B,XGB,45
+Poland,2017,6.191,8.912731,Expanding,4,B,XGB,45
+Poland,2018,5.851,8.05697,Expanding,4,B,XGB,45
+Portugal,2016,29.276,18.077448,Expanding,4,B,XGB,45
+Portugal,2017,21.442,12.342212,Expanding,4,B,XGB,45
+Portugal,2018,26.878,22.8269,Expanding,4,B,XGB,45
+Romania,2016,19.693,16.423788,Expanding,4,B,XGB,45
+Romania,2017,17.503,14.705156,Expanding,4,B,XGB,45
+Romania,2018,18.401,15.742981,Expanding,4,B,XGB,45
+Russia,2016,6.147,9.435355,Expanding,4,B,XGB,45
+Russia,2017,6.101,9.031755,Expanding,4,B,XGB,45
+Russia,2018,6.031,9.89071,Expanding,4,B,XGB,45
+Slovakia,2016,10.976,6.5162444,Expanding,4,B,XGB,45
+Slovakia,2017,10.269,2.9251804,Expanding,4,B,XGB,45
+Slovakia,2018,9.377,6.9398813,Expanding,4,B,XGB,45
+Slovenia,2016,17.387,12.641984,Expanding,4,B,XGB,45
+Slovenia,2017,15.197,13.633934,Expanding,4,B,XGB,45
+Slovenia,2018,18.003,13.778839,Expanding,4,B,XGB,45
+South Africa,2016,1.571,0.0,Expanding,4,B,XGB,45
+South Africa,2017,2.29,0.0,Expanding,4,B,XGB,45
+South Africa,2018,2.408,0.20663828,Expanding,4,B,XGB,45
+South Korea,2016,1.541,2.4358742,Expanding,4,B,XGB,45
+South Korea,2017,1.835,0.8342949,Expanding,4,B,XGB,45
+South Korea,2018,2.304,0.123763695,Expanding,4,B,XGB,45
+Spain,2016,18.61,12.924988,Expanding,4,B,XGB,45
+Spain,2017,15.682,12.77883,Expanding,4,B,XGB,45
+Spain,2018,18.231,15.576297,Expanding,4,B,XGB,45
+Sweden,2016,42.112,13.099751,Expanding,4,B,XGB,45
+Sweden,2017,43.363,18.242579,Expanding,4,B,XGB,45
+Sweden,2018,42.241,15.443828,Expanding,4,B,XGB,45
+Switzerland,2016,32.582,30.613235,Expanding,4,B,XGB,45
+Switzerland,2017,32.481,25.969252,Expanding,4,B,XGB,45
+Switzerland,2018,32.541,37.5491,Expanding,4,B,XGB,45
+Taiwan,2016,2.256,8.788882,Expanding,4,B,XGB,45
+Taiwan,2017,2.183,9.513613,Expanding,4,B,XGB,45
+Taiwan,2018,2.179,12.174826,Expanding,4,B,XGB,45
+Thailand,2016,4.727,5.840526,Expanding,4,B,XGB,45
+Thailand,2017,5.459,7.6986637,Expanding,4,B,XGB,45
+Thailand,2018,6.558,7.4768195,Expanding,4,B,XGB,45
+Trinidad and Tobago,2016,0.008,4.704278,Expanding,4,B,XGB,45
+Trinidad and Tobago,2017,0.007,3.8277516,Expanding,4,B,XGB,45
+Trinidad and Tobago,2018,0.007,12.869441,Expanding,4,B,XGB,45
+Turkey,2016,14.547,10.42156,Expanding,4,B,XGB,45
+Turkey,2017,13.24,11.5938425,Expanding,4,B,XGB,45
+Turkey,2018,14.941,16.234203,Expanding,4,B,XGB,45
+Ukraine,2016,2.408,7.5425935,Expanding,4,B,XGB,45
+Ukraine,2017,3.029,7.0966496,Expanding,4,B,XGB,45
+Ukraine,2018,3.462,5.10765,Expanding,4,B,XGB,45
+United Kingdom,2016,11.043,14.361045,Expanding,4,B,XGB,45
+United Kingdom,2017,12.913,12.316669,Expanding,4,B,XGB,45
+United Kingdom,2018,14.488,10.2036,Expanding,4,B,XGB,45
+United States,2016,8.285,7.2239556,Expanding,4,B,XGB,45
+United States,2017,9.082,6.893612,Expanding,4,B,XGB,45
+United States,2018,8.964,7.00354,Expanding,4,B,XGB,45
+Uzbekistan,2016,3.568,4.804908,Expanding,4,B,XGB,45
+Uzbekistan,2017,3.972,3.907717,Expanding,4,B,XGB,45
+Uzbekistan,2018,2.927,5.7031193,Expanding,4,B,XGB,45
+Venezuela,2016,20.002,1.961091,Expanding,4,B,XGB,45
+Venezuela,2017,21.94,8.780104,Expanding,4,B,XGB,45
+Venezuela,2018,24.067,12.562445,Expanding,4,B,XGB,45
+Vietnam,2016,19.182,3.922802,Expanding,4,B,XGB,45
+Vietnam,2017,24.208,6.094644,Expanding,4,B,XGB,45
+Vietnam,2018,20.762,6.54427,Expanding,4,B,XGB,45

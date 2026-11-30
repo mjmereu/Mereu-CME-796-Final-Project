@@ -1,0 +1,13 @@
+design,model,RMSE_mean,RMSE_sd,MAE_mean,MAE_sd,R2_mean,R2_sd,RMSE_sd_over_seeds_of_mean
+Expanding,Ridge,12.961,0.301,9.318,0.069,-0.02,0.022,
+Expanding,RF,11.0,0.478,8.093,0.298,0.263,0.061,
+Expanding,XGB,10.128,0.303,7.408,0.384,0.376,0.03,
+Expanding,Last known share,2.884,1.176,1.559,0.315,0.944,0.045,
+Expanding,Training mean,12.985,0.311,9.337,0.071,-0.023,0.024,
+Expanding,TabPFN (SUPPLEMENTARY),3.257,1.088,1.723,0.366,0.931,0.043,0.068
+Rolling,Ridge,12.858,0.199,9.483,0.114,-0.004,0.005,
+Rolling,RF,10.83,0.229,8.003,0.173,0.286,0.036,
+Rolling,XGB,10.224,0.785,7.348,0.345,0.359,0.113,
+Rolling,Last known share,2.836,0.868,1.556,0.286,0.948,0.032,
+Rolling,Training mean,12.865,0.2,9.491,0.113,-0.005,0.005,
+Rolling,TabPFN (SUPPLEMENTARY),4.451,1.657,2.115,0.578,0.865,0.09,0.066

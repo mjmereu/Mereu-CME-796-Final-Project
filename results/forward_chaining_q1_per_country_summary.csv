@@ -1,0 +1,9 @@
+model,n_countries,MAE_median,MAE_mean,median_diff_vs_last_known,mean_diff_vs_last_known,n_better_than_last_known,p_raw,p_holm_FC_family
+Ridge (MAIN),71,7.06374,10.01872,5.76919,7.36616,3,0.0,
+Ridge (FC),71,7.96391,9.71726,6.24924,7.0647,3,0.0,0.0
+RF (MAIN),71,6.14904,8.714,4.3851,6.06144,4,0.0,
+RF (FC),71,3.62595,5.92878,2.13441,3.27622,5,0.0,0.0
+XGB (MAIN),71,5.46855,8.24083,3.77567,5.58826,3,0.0,
+XGB (FC),71,4.70604,6.89049,2.59893,4.23792,2,0.0,0.0
+Last known share,71,1.28839,2.65257,0.0,0.0,0,,
+TabPFN (SUPPLEMENTARY),71,1.44331,2.61062,0.00038,-0.04195,35,0.94062,

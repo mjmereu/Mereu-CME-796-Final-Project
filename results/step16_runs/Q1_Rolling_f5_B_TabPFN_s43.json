@@ -1,0 +1,1 @@
+{"Q": "Q1", "design": "Rolling", "fold": 5, "featset": "B", "model": "TabPFN", "seed": 43, "n_train": 340, "n_test": 274, "n_features_in": 14, "seconds": 3.780590295791626, "tabpfn_version": "10.3.0", "RMSE": 2.1691135368353303, "MAE": 1.381700873282795, "R2": 0.9718478028823332, "Clipped": 0}

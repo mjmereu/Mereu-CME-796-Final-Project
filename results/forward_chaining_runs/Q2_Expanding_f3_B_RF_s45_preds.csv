@@ -1,0 +1,341 @@
+country,year,label_year,actual,predicted,proba,design,fold,featset,model,seed
+Algeria,2011,2016,0,1,0.792,Expanding,3,B,RF,45
+Algeria,2012,2017,0,1,0.7,Expanding,3,B,RF,45
+Algeria,2013,2018,0,1,0.758,Expanding,3,B,RF,45
+Algeria,2014,2019,0,1,0.702,Expanding,3,B,RF,45
+Algeria,2015,2020,0,1,0.726,Expanding,3,B,RF,45
+Argentina,2011,2016,1,1,0.854,Expanding,3,B,RF,45
+Argentina,2012,2017,1,1,0.87,Expanding,3,B,RF,45
+Argentina,2013,2018,1,1,0.808,Expanding,3,B,RF,45
+Argentina,2014,2019,1,1,0.796,Expanding,3,B,RF,45
+Argentina,2015,2020,1,1,0.848,Expanding,3,B,RF,45
+Australia,2011,2016,0,0,0.402,Expanding,3,B,RF,45
+Australia,2012,2017,0,1,0.664,Expanding,3,B,RF,45
+Australia,2013,2018,0,1,0.692,Expanding,3,B,RF,45
+Australia,2014,2019,0,1,0.802,Expanding,3,B,RF,45
+Australia,2015,2020,0,1,0.808,Expanding,3,B,RF,45
+Austria,2011,2016,1,1,0.85,Expanding,3,B,RF,45
+Austria,2012,2017,1,1,0.89,Expanding,3,B,RF,45
+Austria,2013,2018,1,1,0.88,Expanding,3,B,RF,45
+Austria,2014,2019,1,1,0.848,Expanding,3,B,RF,45
+Austria,2015,2020,1,1,0.9,Expanding,3,B,RF,45
+Azerbaijan,2011,2016,0,1,0.736,Expanding,3,B,RF,45
+Azerbaijan,2012,2017,0,1,0.856,Expanding,3,B,RF,45
+Azerbaijan,2013,2018,0,1,0.858,Expanding,3,B,RF,45
+Azerbaijan,2014,2019,0,1,0.834,Expanding,3,B,RF,45
+Azerbaijan,2015,2020,0,1,0.84,Expanding,3,B,RF,45
+Bangladesh,2011,2016,0,0,0.206,Expanding,3,B,RF,45
+Bangladesh,2012,2017,0,0,0.232,Expanding,3,B,RF,45
+Bangladesh,2013,2018,0,0,0.246,Expanding,3,B,RF,45
+Bangladesh,2014,2019,0,0,0.272,Expanding,3,B,RF,45
+Bangladesh,2015,2020,0,0,0.204,Expanding,3,B,RF,45
+Belarus,2011,2016,0,0,0.152,Expanding,3,B,RF,45
+Belarus,2012,2017,0,0,0.392,Expanding,3,B,RF,45
+Belarus,2013,2018,0,0,0.284,Expanding,3,B,RF,45
+Belarus,2014,2019,0,0,0.136,Expanding,3,B,RF,45
+Belarus,2015,2020,0,0,0.352,Expanding,3,B,RF,45
+Belgium,2011,2016,0,0,0.278,Expanding,3,B,RF,45
+Belgium,2012,2017,0,0,0.33,Expanding,3,B,RF,45
+Belgium,2013,2018,0,0,0.086,Expanding,3,B,RF,45
+Belgium,2014,2019,0,0,0.358,Expanding,3,B,RF,45
+Belgium,2015,2020,0,0,0.32,Expanding,3,B,RF,45
+Brazil,2011,2016,1,1,0.686,Expanding,3,B,RF,45
+Brazil,2012,2017,1,1,0.784,Expanding,3,B,RF,45
+Brazil,2013,2018,1,1,0.774,Expanding,3,B,RF,45
+Brazil,2014,2019,1,1,0.786,Expanding,3,B,RF,45
+Brazil,2015,2020,1,1,0.762,Expanding,3,B,RF,45
+Bulgaria,2011,2016,0,0,0.33,Expanding,3,B,RF,45
+Bulgaria,2012,2017,0,0,0.332,Expanding,3,B,RF,45
+Bulgaria,2013,2018,1,0,0.306,Expanding,3,B,RF,45
+Bulgaria,2014,2019,0,0,0.358,Expanding,3,B,RF,45
+Bulgaria,2015,2020,0,0,0.394,Expanding,3,B,RF,45
+Canada,2011,2016,1,1,0.898,Expanding,3,B,RF,45
+Canada,2012,2017,1,1,0.92,Expanding,3,B,RF,45
+Canada,2013,2018,1,1,0.874,Expanding,3,B,RF,45
+Canada,2014,2019,1,1,0.852,Expanding,3,B,RF,45
+Canada,2015,2020,1,1,0.888,Expanding,3,B,RF,45
+Chile,2011,2016,1,1,0.806,Expanding,3,B,RF,45
+Chile,2012,2017,1,1,0.684,Expanding,3,B,RF,45
+Chile,2013,2018,1,1,0.808,Expanding,3,B,RF,45
+Chile,2014,2019,1,1,0.776,Expanding,3,B,RF,45
+Chile,2015,2020,1,1,0.828,Expanding,3,B,RF,45
+China,2011,2016,1,0,0.414,Expanding,3,B,RF,45
+China,2012,2017,1,0,0.426,Expanding,3,B,RF,45
+China,2013,2018,1,0,0.436,Expanding,3,B,RF,45
+China,2014,2019,1,0,0.39,Expanding,3,B,RF,45
+China,2015,2020,1,0,0.358,Expanding,3,B,RF,45
+Colombia,2011,2016,1,1,0.64,Expanding,3,B,RF,45
+Colombia,2012,2017,1,0,0.308,Expanding,3,B,RF,45
+Colombia,2013,2018,1,0,0.466,Expanding,3,B,RF,45
+Colombia,2014,2019,1,0,0.444,Expanding,3,B,RF,45
+Colombia,2015,2020,1,1,0.676,Expanding,3,B,RF,45
+Croatia,2011,2016,1,1,0.598,Expanding,3,B,RF,45
+Croatia,2012,2017,1,1,0.764,Expanding,3,B,RF,45
+Croatia,2013,2018,1,1,0.6,Expanding,3,B,RF,45
+Croatia,2014,2019,1,1,0.558,Expanding,3,B,RF,45
+Croatia,2015,2020,1,1,0.732,Expanding,3,B,RF,45
+Czechia,2011,2016,0,0,0.154,Expanding,3,B,RF,45
+Czechia,2012,2017,0,0,0.112,Expanding,3,B,RF,45
+Czechia,2013,2018,0,0,0.16,Expanding,3,B,RF,45
+Czechia,2014,2019,0,0,0.13,Expanding,3,B,RF,45
+Czechia,2015,2020,0,0,0.254,Expanding,3,B,RF,45
+Denmark,2011,2016,1,1,0.76,Expanding,3,B,RF,45
+Denmark,2012,2017,1,1,0.738,Expanding,3,B,RF,45
+Denmark,2013,2018,1,1,0.518,Expanding,3,B,RF,45
+Denmark,2014,2019,1,1,0.728,Expanding,3,B,RF,45
+Denmark,2015,2020,1,1,0.808,Expanding,3,B,RF,45
+Ecuador,2011,2016,1,1,0.862,Expanding,3,B,RF,45
+Ecuador,2012,2017,1,1,0.846,Expanding,3,B,RF,45
+Ecuador,2013,2018,1,1,0.906,Expanding,3,B,RF,45
+Ecuador,2014,2019,1,1,0.864,Expanding,3,B,RF,45
+Ecuador,2015,2020,1,1,0.846,Expanding,3,B,RF,45
+Egypt,2011,2016,0,1,0.646,Expanding,3,B,RF,45
+Egypt,2012,2017,0,1,0.638,Expanding,3,B,RF,45
+Egypt,2013,2018,0,1,0.658,Expanding,3,B,RF,45
+Egypt,2014,2019,0,1,0.522,Expanding,3,B,RF,45
+Egypt,2015,2020,0,0,0.466,Expanding,3,B,RF,45
+Estonia,2011,2016,0,0,0.192,Expanding,3,B,RF,45
+Estonia,2012,2017,0,0,0.186,Expanding,3,B,RF,45
+Estonia,2013,2018,0,0,0.188,Expanding,3,B,RF,45
+Estonia,2014,2019,0,0,0.318,Expanding,3,B,RF,45
+Estonia,2015,2020,1,0,0.314,Expanding,3,B,RF,45
+Finland,2011,2016,1,1,0.814,Expanding,3,B,RF,45
+Finland,2012,2017,1,1,0.818,Expanding,3,B,RF,45
+Finland,2013,2018,1,1,0.81,Expanding,3,B,RF,45
+Finland,2014,2019,1,1,0.792,Expanding,3,B,RF,45
+Finland,2015,2020,1,1,0.762,Expanding,3,B,RF,45
+France,2011,2016,1,1,0.642,Expanding,3,B,RF,45
+France,2012,2017,1,1,0.706,Expanding,3,B,RF,45
+France,2013,2018,1,1,0.7,Expanding,3,B,RF,45
+France,2014,2019,1,1,0.684,Expanding,3,B,RF,45
+France,2015,2020,1,1,0.726,Expanding,3,B,RF,45
+Germany,2011,2016,1,1,0.526,Expanding,3,B,RF,45
+Germany,2012,2017,1,0,0.444,Expanding,3,B,RF,45
+Germany,2013,2018,1,1,0.606,Expanding,3,B,RF,45
+Germany,2014,2019,1,1,0.554,Expanding,3,B,RF,45
+Germany,2015,2020,1,1,0.594,Expanding,3,B,RF,45
+Greece,2011,2016,1,1,0.74,Expanding,3,B,RF,45
+Greece,2012,2017,1,1,0.664,Expanding,3,B,RF,45
+Greece,2013,2018,1,1,0.724,Expanding,3,B,RF,45
+Greece,2014,2019,1,1,0.748,Expanding,3,B,RF,45
+Greece,2015,2020,1,1,0.92,Expanding,3,B,RF,45
+Hong Kong,2011,2016,0,1,0.74,Expanding,3,B,RF,45
+Hong Kong,2012,2017,0,1,0.818,Expanding,3,B,RF,45
+Hong Kong,2013,2018,0,1,0.802,Expanding,3,B,RF,45
+Hong Kong,2014,2019,0,1,0.884,Expanding,3,B,RF,45
+Hong Kong,2015,2020,0,1,0.818,Expanding,3,B,RF,45
+Hungary,2011,2016,0,1,0.758,Expanding,3,B,RF,45
+Hungary,2012,2017,0,1,0.702,Expanding,3,B,RF,45
+Hungary,2013,2018,0,1,0.77,Expanding,3,B,RF,45
+Hungary,2014,2019,0,1,0.718,Expanding,3,B,RF,45
+Hungary,2015,2020,0,1,0.822,Expanding,3,B,RF,45
+India,2011,2016,0,1,0.686,Expanding,3,B,RF,45
+India,2012,2017,0,1,0.526,Expanding,3,B,RF,45
+India,2013,2018,0,1,0.626,Expanding,3,B,RF,45
+India,2014,2019,0,0,0.476,Expanding,3,B,RF,45
+India,2015,2020,0,1,0.562,Expanding,3,B,RF,45
+Indonesia,2011,2016,0,0,0.236,Expanding,3,B,RF,45
+Indonesia,2012,2017,0,0,0.326,Expanding,3,B,RF,45
+Indonesia,2013,2018,0,0,0.452,Expanding,3,B,RF,45
+Indonesia,2014,2019,0,0,0.424,Expanding,3,B,RF,45
+Indonesia,2015,2020,0,0,0.406,Expanding,3,B,RF,45
+Iran,2011,2016,0,0,0.33,Expanding,3,B,RF,45
+Iran,2012,2017,0,1,0.53,Expanding,3,B,RF,45
+Iran,2013,2018,0,1,0.542,Expanding,3,B,RF,45
+Iran,2014,2019,0,0,0.436,Expanding,3,B,RF,45
+Iran,2015,2020,0,0,0.498,Expanding,3,B,RF,45
+Ireland,2011,2016,1,1,0.59,Expanding,3,B,RF,45
+Ireland,2012,2017,1,1,0.61,Expanding,3,B,RF,45
+Ireland,2013,2018,1,1,0.672,Expanding,3,B,RF,45
+Ireland,2014,2019,1,1,0.622,Expanding,3,B,RF,45
+Ireland,2015,2020,1,0,0.452,Expanding,3,B,RF,45
+Israel,2011,2016,0,1,0.712,Expanding,3,B,RF,45
+Israel,2012,2017,0,1,0.54,Expanding,3,B,RF,45
+Israel,2013,2018,0,1,0.744,Expanding,3,B,RF,45
+Israel,2014,2019,0,1,0.83,Expanding,3,B,RF,45
+Israel,2015,2020,0,1,0.794,Expanding,3,B,RF,45
+Italy,2011,2016,1,1,0.708,Expanding,3,B,RF,45
+Italy,2012,2017,1,1,0.73,Expanding,3,B,RF,45
+Italy,2013,2018,1,1,0.712,Expanding,3,B,RF,45
+Italy,2014,2019,1,1,0.642,Expanding,3,B,RF,45
+Italy,2015,2020,1,1,0.748,Expanding,3,B,RF,45
+Japan,2011,2016,0,0,0.464,Expanding,3,B,RF,45
+Japan,2012,2017,0,0,0.476,Expanding,3,B,RF,45
+Japan,2013,2018,0,1,0.55,Expanding,3,B,RF,45
+Japan,2014,2019,0,1,0.582,Expanding,3,B,RF,45
+Japan,2015,2020,0,1,0.604,Expanding,3,B,RF,45
+Kazakhstan,2011,2016,0,0,0.168,Expanding,3,B,RF,45
+Kazakhstan,2012,2017,0,0,0.076,Expanding,3,B,RF,45
+Kazakhstan,2013,2018,0,0,0.038,Expanding,3,B,RF,45
+Kazakhstan,2014,2019,0,0,0.03,Expanding,3,B,RF,45
+Kazakhstan,2015,2020,0,0,0.39,Expanding,3,B,RF,45
+Latvia,2011,2016,1,1,0.72,Expanding,3,B,RF,45
+Latvia,2012,2017,1,1,0.726,Expanding,3,B,RF,45
+Latvia,2013,2018,1,1,0.766,Expanding,3,B,RF,45
+Latvia,2014,2019,1,1,0.828,Expanding,3,B,RF,45
+Latvia,2015,2020,1,1,0.864,Expanding,3,B,RF,45
+Lithuania,2011,2016,0,1,0.552,Expanding,3,B,RF,45
+Lithuania,2012,2017,1,1,0.588,Expanding,3,B,RF,45
+Lithuania,2013,2018,1,1,0.654,Expanding,3,B,RF,45
+Lithuania,2014,2019,1,1,0.768,Expanding,3,B,RF,45
+Lithuania,2015,2020,0,1,0.622,Expanding,3,B,RF,45
+Luxembourg,2011,2016,0,0,0.172,Expanding,3,B,RF,45
+Luxembourg,2012,2017,0,0,0.134,Expanding,3,B,RF,45
+Luxembourg,2013,2018,0,0,0.24,Expanding,3,B,RF,45
+Luxembourg,2014,2019,0,0,0.348,Expanding,3,B,RF,45
+Luxembourg,2015,2020,0,0,0.354,Expanding,3,B,RF,45
+Malaysia,2011,2016,0,0,0.116,Expanding,3,B,RF,45
+Malaysia,2012,2017,0,0,0.17,Expanding,3,B,RF,45
+Malaysia,2013,2018,0,0,0.14,Expanding,3,B,RF,45
+Malaysia,2014,2019,0,0,0.106,Expanding,3,B,RF,45
+Malaysia,2015,2020,0,0,0.224,Expanding,3,B,RF,45
+Mexico,2011,2016,0,1,0.716,Expanding,3,B,RF,45
+Mexico,2012,2017,0,1,0.772,Expanding,3,B,RF,45
+Mexico,2013,2018,0,1,0.742,Expanding,3,B,RF,45
+Mexico,2014,2019,0,1,0.732,Expanding,3,B,RF,45
+Mexico,2015,2020,0,1,0.754,Expanding,3,B,RF,45
+Morocco,2011,2016,0,0,0.494,Expanding,3,B,RF,45
+Morocco,2012,2017,0,1,0.816,Expanding,3,B,RF,45
+Morocco,2013,2018,0,1,0.722,Expanding,3,B,RF,45
+Morocco,2014,2019,0,1,0.702,Expanding,3,B,RF,45
+Morocco,2015,2020,0,1,0.74,Expanding,3,B,RF,45
+Netherlands,2011,2016,0,0,0.32,Expanding,3,B,RF,45
+Netherlands,2012,2017,0,0,0.356,Expanding,3,B,RF,45
+Netherlands,2013,2018,0,0,0.442,Expanding,3,B,RF,45
+Netherlands,2014,2019,0,1,0.668,Expanding,3,B,RF,45
+Netherlands,2015,2020,0,1,0.694,Expanding,3,B,RF,45
+New Zealand,2011,2016,1,1,0.774,Expanding,3,B,RF,45
+New Zealand,2012,2017,1,1,0.812,Expanding,3,B,RF,45
+New Zealand,2013,2018,1,1,0.772,Expanding,3,B,RF,45
+New Zealand,2014,2019,1,1,0.738,Expanding,3,B,RF,45
+New Zealand,2015,2020,1,1,0.724,Expanding,3,B,RF,45
+North Macedonia,2011,2016,1,1,0.844,Expanding,3,B,RF,45
+North Macedonia,2012,2017,1,1,0.87,Expanding,3,B,RF,45
+North Macedonia,2013,2018,1,1,0.874,Expanding,3,B,RF,45
+North Macedonia,2014,2019,1,1,0.81,Expanding,3,B,RF,45
+North Macedonia,2015,2020,1,1,0.892,Expanding,3,B,RF,45
+Norway,2011,2016,1,1,0.77,Expanding,3,B,RF,45
+Norway,2012,2017,1,1,0.762,Expanding,3,B,RF,45
+Norway,2013,2018,1,1,0.79,Expanding,3,B,RF,45
+Norway,2014,2019,1,1,0.808,Expanding,3,B,RF,45
+Norway,2015,2020,1,1,0.872,Expanding,3,B,RF,45
+Pakistan,2011,2016,1,1,0.714,Expanding,3,B,RF,45
+Pakistan,2012,2017,0,1,0.638,Expanding,3,B,RF,45
+Pakistan,2013,2018,0,1,0.604,Expanding,3,B,RF,45
+Pakistan,2014,2019,0,0,0.462,Expanding,3,B,RF,45
+Pakistan,2015,2020,1,0,0.492,Expanding,3,B,RF,45
+Peru,2011,2016,1,0,0.408,Expanding,3,B,RF,45
+Peru,2012,2017,1,1,0.566,Expanding,3,B,RF,45
+Peru,2013,2018,1,1,0.6,Expanding,3,B,RF,45
+Peru,2014,2019,1,1,0.636,Expanding,3,B,RF,45
+Peru,2015,2020,1,0,0.462,Expanding,3,B,RF,45
+Philippines,2011,2016,1,1,0.502,Expanding,3,B,RF,45
+Philippines,2012,2017,1,0,0.332,Expanding,3,B,RF,45
+Philippines,2013,2018,1,0,0.218,Expanding,3,B,RF,45
+Philippines,2014,2019,1,0,0.198,Expanding,3,B,RF,45
+Philippines,2015,2020,1,0,0.198,Expanding,3,B,RF,45
+Poland,2011,2016,0,1,0.836,Expanding,3,B,RF,45
+Poland,2012,2017,0,1,0.882,Expanding,3,B,RF,45
+Poland,2013,2018,0,1,0.824,Expanding,3,B,RF,45
+Poland,2014,2019,0,1,0.886,Expanding,3,B,RF,45
+Poland,2015,2020,0,1,0.87,Expanding,3,B,RF,45
+Portugal,2011,2016,1,1,0.88,Expanding,3,B,RF,45
+Portugal,2012,2017,1,1,0.76,Expanding,3,B,RF,45
+Portugal,2013,2018,1,1,0.83,Expanding,3,B,RF,45
+Portugal,2014,2019,1,1,0.914,Expanding,3,B,RF,45
+Portugal,2015,2020,1,1,0.932,Expanding,3,B,RF,45
+Romania,2011,2016,1,1,0.88,Expanding,3,B,RF,45
+Romania,2012,2017,1,1,0.866,Expanding,3,B,RF,45
+Romania,2013,2018,1,1,0.838,Expanding,3,B,RF,45
+Romania,2014,2019,1,1,0.848,Expanding,3,B,RF,45
+Romania,2015,2020,1,1,0.88,Expanding,3,B,RF,45
+Russia,2011,2016,0,0,0.42,Expanding,3,B,RF,45
+Russia,2012,2017,0,0,0.342,Expanding,3,B,RF,45
+Russia,2013,2018,0,0,0.21,Expanding,3,B,RF,45
+Russia,2014,2019,0,0,0.146,Expanding,3,B,RF,45
+Russia,2015,2020,0,0,0.432,Expanding,3,B,RF,45
+Slovakia,2011,2016,1,1,0.622,Expanding,3,B,RF,45
+Slovakia,2012,2017,1,1,0.602,Expanding,3,B,RF,45
+Slovakia,2013,2018,0,1,0.552,Expanding,3,B,RF,45
+Slovakia,2014,2019,1,1,0.518,Expanding,3,B,RF,45
+Slovakia,2015,2020,0,1,0.55,Expanding,3,B,RF,45
+Slovenia,2011,2016,1,1,0.744,Expanding,3,B,RF,45
+Slovenia,2012,2017,1,1,0.818,Expanding,3,B,RF,45
+Slovenia,2013,2018,1,1,0.828,Expanding,3,B,RF,45
+Slovenia,2014,2019,1,1,0.754,Expanding,3,B,RF,45
+Slovenia,2015,2020,1,1,0.644,Expanding,3,B,RF,45
+South Africa,2011,2016,0,0,0.07,Expanding,3,B,RF,45
+South Africa,2012,2017,0,0,0.02,Expanding,3,B,RF,45
+South Africa,2013,2018,0,0,0.054,Expanding,3,B,RF,45
+South Africa,2014,2019,0,0,0.058,Expanding,3,B,RF,45
+South Africa,2015,2020,0,0,0.084,Expanding,3,B,RF,45
+South Korea,2011,2016,0,0,0.188,Expanding,3,B,RF,45
+South Korea,2012,2017,0,0,0.126,Expanding,3,B,RF,45
+South Korea,2013,2018,0,0,0.108,Expanding,3,B,RF,45
+South Korea,2014,2019,0,0,0.168,Expanding,3,B,RF,45
+South Korea,2015,2020,0,0,0.17,Expanding,3,B,RF,45
+Spain,2011,2016,1,1,0.716,Expanding,3,B,RF,45
+Spain,2012,2017,1,1,0.738,Expanding,3,B,RF,45
+Spain,2013,2018,1,1,0.754,Expanding,3,B,RF,45
+Spain,2014,2019,1,1,0.692,Expanding,3,B,RF,45
+Spain,2015,2020,1,1,0.804,Expanding,3,B,RF,45
+Sweden,2011,2016,1,1,0.598,Expanding,3,B,RF,45
+Sweden,2012,2017,1,0,0.372,Expanding,3,B,RF,45
+Sweden,2013,2018,1,0,0.34,Expanding,3,B,RF,45
+Sweden,2014,2019,1,0,0.394,Expanding,3,B,RF,45
+Sweden,2015,2020,1,0,0.366,Expanding,3,B,RF,45
+Switzerland,2011,2016,1,1,0.792,Expanding,3,B,RF,45
+Switzerland,2012,2017,1,1,0.806,Expanding,3,B,RF,45
+Switzerland,2013,2018,1,1,0.774,Expanding,3,B,RF,45
+Switzerland,2014,2019,1,1,0.688,Expanding,3,B,RF,45
+Switzerland,2015,2020,1,1,0.796,Expanding,3,B,RF,45
+Taiwan,2011,2016,0,1,0.522,Expanding,3,B,RF,45
+Taiwan,2012,2017,0,1,0.692,Expanding,3,B,RF,45
+Taiwan,2013,2018,0,1,0.668,Expanding,3,B,RF,45
+Taiwan,2014,2019,0,1,0.81,Expanding,3,B,RF,45
+Taiwan,2015,2020,0,1,0.774,Expanding,3,B,RF,45
+Thailand,2011,2016,0,1,0.622,Expanding,3,B,RF,45
+Thailand,2012,2017,0,0,0.446,Expanding,3,B,RF,45
+Thailand,2013,2018,0,1,0.658,Expanding,3,B,RF,45
+Thailand,2014,2019,0,0,0.416,Expanding,3,B,RF,45
+Thailand,2015,2020,0,1,0.64,Expanding,3,B,RF,45
+Trinidad and Tobago,2011,2016,0,0,0.36,Expanding,3,B,RF,45
+Trinidad and Tobago,2012,2017,0,0,0.362,Expanding,3,B,RF,45
+Trinidad and Tobago,2013,2018,0,0,0.368,Expanding,3,B,RF,45
+Trinidad and Tobago,2014,2019,0,0,0.352,Expanding,3,B,RF,45
+Trinidad and Tobago,2015,2020,0,0,0.396,Expanding,3,B,RF,45
+Turkey,2011,2016,1,1,0.69,Expanding,3,B,RF,45
+Turkey,2012,2017,1,1,0.604,Expanding,3,B,RF,45
+Turkey,2013,2018,1,1,0.696,Expanding,3,B,RF,45
+Turkey,2014,2019,1,1,0.584,Expanding,3,B,RF,45
+Turkey,2015,2020,1,1,0.582,Expanding,3,B,RF,45
+Ukraine,2011,2016,0,0,0.102,Expanding,3,B,RF,45
+Ukraine,2012,2017,0,0,0.084,Expanding,3,B,RF,45
+Ukraine,2013,2018,0,0,0.142,Expanding,3,B,RF,45
+Ukraine,2014,2019,0,0,0.228,Expanding,3,B,RF,45
+Ukraine,2015,2020,0,0,0.314,Expanding,3,B,RF,45
+United Kingdom,2011,2016,1,1,0.572,Expanding,3,B,RF,45
+United Kingdom,2012,2017,1,1,0.56,Expanding,3,B,RF,45
+United Kingdom,2013,2018,1,1,0.604,Expanding,3,B,RF,45
+United Kingdom,2014,2019,1,1,0.52,Expanding,3,B,RF,45
+United Kingdom,2015,2020,1,1,0.692,Expanding,3,B,RF,45
+United States,2011,2016,0,0,0.354,Expanding,3,B,RF,45
+United States,2012,2017,0,0,0.372,Expanding,3,B,RF,45
+United States,2013,2018,0,0,0.162,Expanding,3,B,RF,45
+United States,2014,2019,0,0,0.154,Expanding,3,B,RF,45
+United States,2015,2020,0,0,0.264,Expanding,3,B,RF,45
+Uzbekistan,2011,2016,0,0,0.194,Expanding,3,B,RF,45
+Uzbekistan,2012,2017,0,0,0.306,Expanding,3,B,RF,45
+Uzbekistan,2013,2018,0,0,0.27,Expanding,3,B,RF,45
+Uzbekistan,2014,2019,0,0,0.238,Expanding,3,B,RF,45
+Uzbekistan,2015,2020,0,0,0.31,Expanding,3,B,RF,45
+Venezuela,2011,2016,1,0,0.184,Expanding,3,B,RF,45
+Venezuela,2012,2017,1,0,0.252,Expanding,3,B,RF,45
+Venezuela,2013,2018,1,0,0.29,Expanding,3,B,RF,45
+Venezuela,2014,2019,1,0,0.302,Expanding,3,B,RF,45
+Venezuela,2015,2020,1,0,0.314,Expanding,3,B,RF,45
+Vietnam,2011,2016,1,1,0.696,Expanding,3,B,RF,45
+Vietnam,2012,2017,1,1,0.744,Expanding,3,B,RF,45
+Vietnam,2013,2018,1,1,0.544,Expanding,3,B,RF,45
+Vietnam,2014,2019,1,0,0.422,Expanding,3,B,RF,45
+Vietnam,2015,2020,1,0,0.374,Expanding,3,B,RF,45
