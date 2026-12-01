@@ -1,0 +1,21 @@
+question,model,hyperparameter,search_space,last_expanding_fold,chosen_last_fold_seed42,chosen_last_fold_all_seeds,typical_across_folds,typical_basis,n_runs,tuning
+Q1,Ridge,alpha,log-uniform 1e-05 to 100000,4,5.001e+04,single run,5.001e+04,median,4,20 random draws; 5-fold country-grouped CV in the training window; score RMSE
+Q1,RF,n_estimators,"{200, 500}",4,200,200 x4; 500 x1,200 (15 of 20 runs),most common,20,20 random draws; 5-fold country-grouped CV in the training window; score RMSE
+Q1,RF,max_depth,"{3, 5, 8, 12, None}",4,3,3 x4; 5 x1,3 (17 of 20 runs),most common,20,20 random draws; 5-fold country-grouped CV in the training window; score RMSE
+Q1,RF,min_samples_leaf,"{1, 3, 5, 10}",4,5,1 x3; 5 x1; 10 x1,1 (10 of 20 runs),most common,20,20 random draws; 5-fold country-grouped CV in the training window; score RMSE
+Q1,RF,max_features,"{sqrt, 0.5, 1.0}",4,sqrt,sqrt x5,sqrt (19 of 20 runs),most common,20,20 random draws; 5-fold country-grouped CV in the training window; score RMSE
+Q1,XGB,n_estimators,integers 100 to 600,4,148,median 281 (range 148 to 412),236.5,median,20,20 random draws; 5-fold country-grouped CV in the training window; score RMSE
+Q1,XGB,learning_rate,log-uniform 0.01 to 0.3,4,0.01024,median 0.01289 (range 0.01007 to 0.02773),0.01289,median,20,20 random draws; 5-fold country-grouped CV in the training window; score RMSE
+Q1,XGB,max_depth,integers 2 to 6,4,2,2 x5,2 (18 of 20 runs),most common,20,20 random draws; 5-fold country-grouped CV in the training window; score RMSE
+Q1,XGB,subsample,uniform 0.6 to 1,4,0.8099,median 0.8099 (range 0.6847 to 0.9703),0.7794,median,20,20 random draws; 5-fold country-grouped CV in the training window; score RMSE
+Q1,XGB,colsample_bytree,uniform 0.6 to 1,4,0.8447,median 0.7657 (range 0.6144 to 0.9244),0.8052,median,20,20 random draws; 5-fold country-grouped CV in the training window; score RMSE
+Q2,Logit,C,log-uniform 1e-05 to 100000,4,0.2087,single run,0.05564,median,4,20 random draws; 5-fold country-grouped CV in the training window; score F1
+Q2,RF,n_estimators,"{200, 500}",4,200,500 x3; 200 x2,500 (11 of 20 runs),most common,20,20 random draws; 5-fold country-grouped CV in the training window; score F1
+Q2,RF,max_depth,"{3, 5, 8, 12, None}",4,3,3 x4; 5 x1,3 (9 of 20 runs),most common,20,20 random draws; 5-fold country-grouped CV in the training window; score F1
+Q2,RF,min_samples_leaf,"{1, 3, 5, 10}",4,3,3 x3; 1 x1; 5 x1,3 (9 of 20 runs),most common,20,20 random draws; 5-fold country-grouped CV in the training window; score F1
+Q2,RF,max_features,"{sqrt, 0.5, 1.0}",4,1.0,1.0 x3; 0.5 x2,1.0 (11 of 20 runs),most common,20,20 random draws; 5-fold country-grouped CV in the training window; score F1
+Q2,XGB,n_estimators,integers 100 to 600,4,127,median 192 (range 127 to 412),236.5,median,20,20 random draws; 5-fold country-grouped CV in the training window; score F1
+Q2,XGB,learning_rate,log-uniform 0.01 to 0.3,4,0.03385,median 0.01289 (range 0.01007 to 0.03385),0.01289,median,20,20 random draws; 5-fold country-grouped CV in the training window; score F1
+Q2,XGB,max_depth,integers 2 to 6,4,2,2 x4; 4 x1,2 (12 of 20 runs),most common,20,20 random draws; 5-fold country-grouped CV in the training window; score F1
+Q2,XGB,subsample,uniform 0.6 to 1,4,0.9452,median 0.7489 (range 0.6654 to 0.9452),0.8099,median,20,20 random draws; 5-fold country-grouped CV in the training window; score F1
+Q2,XGB,colsample_bytree,uniform 0.6 to 1,4,0.6296,median 0.7657 (range 0.6144 to 0.9275),0.8447,median,20,20 random draws; 5-fold country-grouped CV in the training window; score F1
